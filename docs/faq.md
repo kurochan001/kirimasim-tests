@@ -32,7 +32,7 @@
 
 ### Q1. このリポジトリは何を検査するものですか
 
-SystemVerilogのシミュレータがIEEE 1800-2023の規定どおりに動くかを調べるテスト集です。小さな設計に入力を与え、出力や診断・終了条件を期待結果と比較します。名前にkirimasimが付いていますが、Icarus Verilog、Verilator、Lyra、Ghost、Xezimのランナーと、SymbiYosysによるフォーマル検証のランナーもあります。製品RTLの機能を網羅的に検証するテストベンチや、シミュレータ本体を配布するリポジトリではありません。[全体説明](../README.ja.md)と[実行方法](../README.ja.md#running-the-suite)を参照してください。
+IEEE 1800-2023 に基づき、SystemVerilog の記述から何を観測できるかをテストします。Nightly では Icarus Verilog、Verilator、kirimasim、Lyra、Xezim を使います。要求の確認状況は[集計概要](behavior-coverage-summary.md)で確認できます。
 
 <a id="q2-where-should-i-start"></a>
 
@@ -62,8 +62,6 @@ python3 tools/run_icarus.py --iverilog-bin "$IVERILOG13_BIN" \
 ```
 
 ランナーにはPython 3.10以上が必要です。複数本の指定、並列数の`-j N`、記録先の`--json FILE`も使えます。シミュレータやCコードのビルドに必要なものはツールごとに異なります。全件を回す前に[各ランナーの前提条件](../README.ja.md#running-the-suite)を確認してください。
-
-Icarus・Verilator・kirimasim・Lyra・Ghost・[Xezim](../README.ja.md#xezim)は、明示指定した場合も`:type: formal`を除外します。テストを指定しない場合、Verilator以外の5つはformal以外の全件を選びます。Verilatorは通常、`:oracle:`に`verilator@5.052`があるテストを選び、`--all`でformal以外の全件を選びます。formalは`:formal_case:`を指定したモデル検査で、`tools/run_sby.py`を使います。[SymbiYosysの実行方法](../README.ja.md#symbiyosys)を参照してください。
 
 初めてコードを読む場合は、[Q49の実在テストの読み解き](#q49-read-a-real-test)で、入力・観測・期待値の順に確認できます。
 
@@ -99,7 +97,6 @@ Icarus・Verilator・kirimasim・Lyra・Ghost・[Xezim](../README.ja.md#xezim)�
 | --- | --- | --- |
 | 調べること | 期待結果を確かめた固定版と、スイートが今も合うか | 各シミュレータの今の対応状況 |
 | 開始 | スイートを変える`main`へのpushとpull request、または手動 | 毎日04:23（日本時間）、または手動 |
-| シミュレータ | Icarus VerilogとVerilatorの固定版 | Icarus Verilog・Verilator・kirimasim・Lyra・Xezimの最新の開発版と、Ghostの非公開ビルド |
 | テスト | Icarus Verilogはformal以外の全テスト、Verilatorはそのリリースを`:oracle:`に持つテスト | formal以外の全テスト |
 | 失敗する条件 | そのリリースを`:oracle:`に持つテストの不一致、[整合性の検査](changing-the-suite.ja.md#run-the-checks)か単体テストの失敗 | kirimasimで前回一致したテストの不一致・未対応、ランダム比較で有効な合格でないケース、結果を出さずに止まったジョブ |
 | 結果の場所 | 実行のログと要約 | [`results`ブランチ](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) |
@@ -137,8 +134,6 @@ Matchは期待結果との一致、Differは判定条件の不一致です。Ica
 進捗図の[規格適合テスト一致率](#q16-how-do-design-and-execution-coverage-differ)は、分母が違います。
 
 Matchには規格違反のコードを適切に拒否した結果も含みます。また、Icarus・Verilatorの端末の要約は、その固定バージョンoracleが付いたテストを分母にします。`--json`ではoracle未登録でも判定に一致すれば`pass`となり、Nightlyはその結果も数えます。`NOW MATCHES`はIcarusランナーがこの一致を知らせる表示で、oracleの自動認定ではありません。
-
-表から原因へ進むには、まず行の日時・suite commit・シミュレータ版を確認し、[公開レポートの`latest/kirimasim.json`](https://github.com/kurochan001/kirimasim-tests/blob/results/latest/kirimasim.json)等でテストID別の区分を調べます。この公開JSONは区分の索引です。理由は同じworkflow runの`results-kirimasim` artifactにある`kirimasim.json`の`reason`と`kirimasim.log`で確認します。Ghostの非公開診断を求めたり投稿したりする手順には読み替えません。
 
 <a id="q10-is-the-differ-count-the-simulators-bug-count"></a>
 
@@ -205,8 +200,6 @@ mainは現在のテスト・ツールと保存済み証跡、resultsはNightly�
 | Nightlyの一致率 | テスト | 一致したテスト | その回に結果があるテスト | [Nightlyの報告](https://github.com/kurochan001/kirimasim-tests/blob/results/README.ja.md) |
 | 規格適合テスト一致率 | テストと二つのVPIプローブ | 一致したもの | 解釈が分かれるテストと、適用されないツール固有のケースを除いたもの | [進捗図](../README.ja.md#テストの進捗) |
 | 引用の深さ | 節ごとのテスト数 | – | 対象の節 | [深さの報告](coverage-depth.ja.md) |
-
-[集計概要](behavior-coverage-summary.md)には、Icarus Verilog・Verilator・SymbiYosysに限定した実行確認率と、全環境での実行確認率を併記します。前者はkirimasim、Lyra、Xezim、Ghostを含みません。どちらも同じ要求を重複して数えず、分母は共通です。SymbiYosysのformal検査は参照モデルとRTLモデルを比較するため、formalだけで確認した要求はシミュレータで確認した要求と分けて示します。
 
 [READMEの進捗図](../README.ja.md#テストの進捗)は、その回のNightlyで結果を得た全環境の成功を集計します。複数回の保存結果を使う集計概要とは対象期間が異なります。
 
@@ -531,13 +524,6 @@ python3 tools/interaction_coverage.py --model interface_header_import \
 リバースエンジニアリングに当たるという断定ではありません。個別契約の解釈とは分けて、
 このプロジェクトの運用方針を定めています。
 
-期待結果はIEEE 1800-2023の引用条項と独立した参照モデルに基づいて定め、固定バージョンの
-Icarus Verilog・Verilatorで確認できた範囲を`:oracle:`へ記録します。kirimasim・Lyra・Ghost・Xezimなどの
-保存結果も、記録した版と実行条件での結果です。商用シミュレータでの実行可否や期待結果との一致は未確認です。
-確認方法は
-[期待値の決め方](../README.ja.md#where-the-expected-outputs-come-from)と
-[保存実行の概要](interaction-verification.md#保存実行の概要)を参照してください。
-
 <a id="q45-may-i-post-commercial-simulator-output-or-diagnostics-in-an-issue"></a>
 
 ### Q45. Issueに商用シミュレータの出力・診断を載せてもよいですか
@@ -545,11 +531,6 @@ Icarus Verilog・Verilatorで確認できた範囲を`:oracle:`へ記録しま�
 このプロジェクトでは受け付けません。Issue本文・コメントに加え、ログの添付、スクリーンショット、
 波形、外部の貼付け先や実行環境へのリンクも対象です。製品名を伏せた抜粋・要約や、第三者の実行結果を
 転載する形でも持ち込まないでください。報告のために商用シミュレータを実行するよう求めることもありません。
-
-期待する動作は、IEEE 1800-2023の条項番号と自分の言葉による説明、自作の最小再現コードで示します。
-実行結果を添える場合は、本プロジェクトの確認対象であるIcarus Verilog・Verilator・kirimasim・Lyra・Xezim・SymbiYosys、
-または公開用に整えたGhostの結果に限定し、使用した版とスイートのコミットを記録してください。
-規格本文の転載や、Ghostの非公開情報・個人情報の掲載も避けます。
 
 [Issueフォーム](../.github/ISSUE_TEMPLATE/report.yml)には投稿前の案内と必須の確認欄があります。
 [フォーム選択の設定](../.github/ISSUE_TEMPLATE/config.yml)では、一般投稿者向けの空欄Issueを無効にします。

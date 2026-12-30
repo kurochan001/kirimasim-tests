@@ -145,9 +145,10 @@ METRIC_POLICY_VERSION = 3
 OUTCOME_PRIORITY = ("pass", "fail", "known", "unsupported", "unreviewed_oracle", "stale", "not_run")
 REVIEWS = {"unreviewed", "in_progress", "complete", "no_behavior"}
 KINDS = {"normal", "boundary", "error"}
+EXCLUDED_SIMULATORS = {"ghost"}
 SIMULATORS = {"icarus", "verilator", "kirimasim", "lyra", "ghost", "xezim", "sby"}
 # The tools whose saved results anyone can reproduce: Icarus Verilog,
-# Verilator and SymbiYosys. Ghost is a private build, and kirimasim, Lyra and
+# Verilator and SymbiYosys. kirimasim, Lyra and
 # Xezim are the simulators being compared, so the second execution figure
 # leaves them out; the first one is the union over every environment.
 REPRODUCIBLE_SIMULATORS = ("icarus", "verilator", "sby")
@@ -629,6 +630,9 @@ def execution(rows: list, result_paths: list[Path]) -> tuple[dict, list]:
     for path in sorted(result_paths):
         data = json.loads(path.read_text(encoding="utf-8"))
         simulator = data.get("simulator")
+        if simulator in EXCLUDED_SIMULATORS:
+            # Do not copy even the filename into the exported report.
+            continue
         configuration = data.get("configuration") or {}
         profile = configuration.get("evidence_profile")
         extension = configuration.get("nightly_runner_sha256")
@@ -925,7 +929,7 @@ def drop_unknown_snapshots(data: dict) -> None:
     for run in data["runs"]:
         snapshots = run.get("execution", {}).get("snapshots", [])
         kept = [s for s in snapshots
-                if s.get("simulator") in SIMULATORS | set(RETIRED_SIMULATORS)]
+                if s.get("simulator") in (SIMULATORS | set(RETIRED_SIMULATORS)) - EXCLUDED_SIMULATORS]
         if len(kept) != len(snapshots):
             run["execution"]["snapshots"] = kept
             run["dropped_snapshots"] = run.get("dropped_snapshots", 0) + len(snapshots) - len(kept)

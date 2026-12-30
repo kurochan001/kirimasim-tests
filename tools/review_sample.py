@@ -12,7 +12,7 @@ Usage:
 
 DIR of --results is the latest/ directory of the results branch, with the
 <simulator>.json files that tools/review_candidates.py reads; icarus,
-verilator, kirimasim, lyra and ghost are read and a missing file leaves that
+verilator, kirimasim, lyra and xezim are read and a missing file leaves that
 simulator out. A status counts only when the run recorded the same input
 digest as the test has now, so a test changed after the run is classified by
 the runs that saw it as it is.
@@ -22,8 +22,8 @@ fixed-release oracle when :oracle: names iverilog@13.0, verilator@5.052 or
 verilator@5.054. The other tests fall into these strata:
 
   pass_nowhere      passes on no simulator
-  ghost_only        passes on Ghost and on no other simulator
-  kirimasim_ghost   passes on kirimasim and Ghost and on no other simulator
+  xezim_only        passes on Xezim and on no other simulator
+  kirimasim_xezim   passes on kirimasim and Xezim and on no other simulator
   reference_pass    passes on Icarus Verilog, Verilator or Lyra (any of them)
 
 A test outside them (one that passes on kirimasim alone, for example) is
@@ -68,10 +68,10 @@ import suite_stats
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = ROOT / "coverage" / "human-review.json"
 SOURCE_URL = "https://github.com/kurochan001/kirimasim-tests/blob/main"
-SIMULATORS = ("icarus", "verilator", "kirimasim", "lyra", "ghost")
+SIMULATORS = ("icarus", "verilator", "kirimasim", "lyra", "xezim")
 REFERENCES = {"icarus", "verilator", "lyra"}
 RELEASES = {"iverilog@13.0", *suite_stats.VERILATOR_ORACLES}
-STRATA = ("pass_nowhere", "ghost_only", "kirimasim_ghost", "reference_pass")
+STRATA = ("pass_nowhere", "xezim_only", "kirimasim_xezim", "reference_pass")
 VERDICTS = ("correct", "expectation_wrong", "test_defect", "contested")
 ERRORS = {"expectation_wrong", "test_defect"}
 CONFIDENCE = 0.95
@@ -203,10 +203,10 @@ def classify(root: Path, runs: dict[str, dict], chapters: set[str] | None = None
             found["reference_pass"].append(test)
         elif not passing:
             found["pass_nowhere"].append(test)
-        elif passing == {"ghost"}:
-            found["ghost_only"].append(test)
-        elif passing == {"kirimasim", "ghost"}:
-            found["kirimasim_ghost"].append(test)
+        elif passing == {"xezim"}:
+            found["xezim_only"].append(test)
+        elif passing == {"kirimasim", "xezim"}:
+            found["kirimasim_xezim"].append(test)
         else:
             left["other"] += 1
     return {"strata": {s: sorted(v) for s, v in found.items()}, "left_out": left,

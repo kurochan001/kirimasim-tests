@@ -12,21 +12,6 @@
     "1"
   ],
   "results": {
-    "ghost": {
-      "build_sha256_prefix": "84e9883c2828",
-      "reverse_each_trial": [
-        "z",
-        "z"
-      ],
-      "warnings": [
-        false,
-        false
-      ],
-      "status": "fail",
-      "arguments": [
-        "--lrm-strict"
-      ]
-    },
     "icarus": {
       "version": "13.0",
       "reverse_each_trial": [

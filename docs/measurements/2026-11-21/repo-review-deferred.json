@@ -2,7 +2,7 @@
  "schema": 1,
  "date": "2026-11-21",
  "suite_commit": "82b5713f",
- "purpose": "Fixes of existing tests found by the repository review of 2026-11-21 and left for the next re-save of Ghost's results (docs/repo-review-20261121.md).",
+ "purpose": "Deferred test review at the recorded suite commit. No run results are used for acceptance.",
  "net_typed_ansi_inputs": {
   "clauses": [
    "23.2.2.3",

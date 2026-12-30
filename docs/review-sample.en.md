@@ -13,8 +13,8 @@ The tests that are not formal and have no fixed-release oracle (`iverilog@13.0`,
 | Stratum | Tests |
 | --- | --- |
 | `pass_nowhere` | pass on no simulator |
-| `ghost_only` | pass on Ghost and on no other simulator |
-| `kirimasim_ghost` | pass on kirimasim and Ghost and on no other simulator |
+| `xezim_only` | pass on Xezim and on no other simulator |
+| `kirimasim_xezim` | pass on kirimasim and Xezim and on no other simulator |
 | `reference_pass` | pass on the latest Icarus Verilog, Verilator or Lyra |
 
 - A result is used only when its run recorded the same input digest as the test has now. If the test changed after the run, that run's result does not place it.
@@ -27,11 +27,11 @@ The tests that are not formal and have no fixed-release oracle (`iverilog@13.0`,
 ```sh
 git fetch origin refs/heads/results:refs/remotes/origin/results
 mkdir -p results/latest
-for s in icarus verilator kirimasim lyra ghost; do
+for s in icarus verilator kirimasim lyra xezim; do
   git show origin/results:latest/$s.json > results/latest/$s.json
 done
 python3 tools/review_sample.py sample --results results/latest --output review-sheet \
-  --seed 20261120 --count pass_nowhere=8 --count ghost_only=32 --count kirimasim_ghost=20
+  --seed 20261120 --count pass_nowhere=8 --count xezim_only=32 --count kirimasim_xezim=20
 ```
 
 - Each stratum is drawn from its tests in name order with a random generator seeded from the seed and the stratum name. The same seed and inputs give the same sample, and changing the count of one stratum does not change the sample of another.

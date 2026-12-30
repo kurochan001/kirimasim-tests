@@ -189,14 +189,14 @@
 | 「規格のみ」のテストの見直し（2026-11-09） | [日本語](spec-only-review-20261109.md) | [English](spec-only-review-20261109.en.md) |
 | 33章と40章：規格が決める範囲、ツールに任せる範囲、テストできる要求（2026-11-09） | [日本語](clauses-33-40-testability-20261109.md) | [English](clauses-33-40-testability-20261109.en.md) |
 | 引き継ぎ 2026-11-10 | [日本語](claude-code-handoff-20261110.md) | [English](claude-code-handoff-20261110.en.md) |
-| Ghost 2026-11-11 実行の仕分け | [日本語](ghost-triage-20261111.md) | [English](ghost-triage-20261111.en.md) |
+| 2026年11月11日の仕分け記録 | [日本語](ghost-triage-20261111.md) | [English](ghost-triage-20261111.en.md) |
 | 不正な設計のテストのoracleトークンの見直し（2026-11-12） | [日本語](oracle-token-review-20261112.md) | [English](oracle-token-review-20261112.en.md) |
 | どのシミュレータでも合格しないテストの見直し（2026-11-12） | [日本語](pass-nowhere-review-20261112.md) | [English](pass-nowhere-review-20261112.en.md) |
 | 引き継ぎ 2026-11-12 | [日本語](claude-code-handoff-20261112.md) | [English](claude-code-handoff-20261112.en.md) |
-| Ghostだけが一致するテストの見直し：37章（2026-11-13） | [日本語](ghost-only-review-ch37-20261113.md) | [English](ghost-only-review-ch37-20261113.en.md) |
-| Ghostだけが一致するテストの見直し：16章（2026-11-13） | [日本語](ghost-only-review-ch16-20261113.md) | [English](ghost-only-review-ch16-20261113.en.md) |
-| Ghostだけが一致するテストの見直し：36・38・39・40章（2026-11-13） | [日本語](ghost-only-review-vpi-20261113.md) | [English](ghost-only-review-vpi-20261113.en.md) |
-| Ghostだけが一致するテストの見直し：残りの章（2026-11-13） | [日本語](ghost-only-review-rest-20261113.md) | [English](ghost-only-review-rest-20261113.en.md) |
+| 37章の規格レビュー（2026-11-13） | [日本語](ghost-only-review-ch37-20261113.md) | [English](ghost-only-review-ch37-20261113.en.md) |
+| 16章の規格レビュー（2026-11-13） | [日本語](ghost-only-review-ch16-20261113.md) | [English](ghost-only-review-ch16-20261113.en.md) |
+| VPIの規格レビュー（2026-11-13） | [日本語](ghost-only-review-vpi-20261113.md) | [English](ghost-only-review-vpi-20261113.en.md) |
+| その他の章の規格レビュー（2026-11-13） | [日本語](ghost-only-review-rest-20261113.md) | [English](ghost-only-review-rest-20261113.en.md) |
 | 見直しで見つかった欠陥の型の全体検索（2026-11-13） | [日本語](defect-pattern-scan-20261113.md) | [English](defect-pattern-scan-20261113.en.md) |
 | kirimasim 0.1.1 に採用する速度改善：Mac、2026-11-17 | [日本語](simulation-speed-20261117.ja.md) | [English](simulation-speed-20261117.md) |
 | kirimasim 0.1.0 と Icarus 14.0 devel：Mac・WSL2 の比較と対策 | [日本語](simulation-speed-20261116.ja.md) | [English](simulation-speed-20261116.md) |

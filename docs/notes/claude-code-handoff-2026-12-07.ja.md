@@ -9,7 +9,6 @@
 - README に kirimasim シリーズの表を足しました。シリーズのすべてのリポジトリと、kirimasim の[一緒に動かした版](https://github.com/kurochan001/kirimasim/blob/main/docs/COMPATIBILITY.ja.md)へリンクします。
 - 新しいファイル：`CODE_OF_CONDUCT.md`（kirimasim と同じ Contributor Covenant 2.1 と、その公式の日本語訳）、`SECURITY.md`、それらの日本語版、このノート。`docs/languages.json` に登録しました。
 - 未実施：`SECURITY.md` が求める非公開の脆弱性報告は、まだ無効です。このセッションはリポジトリの設定を変えられなかったので、保守者が設定の Code security で有効にします。
-- 2026-12-07 の保守者の判断で、そのままにしたもの：Ghost と呼んでいるシミュレータの実名。Ghost のツールと、それを必要とする第 37 章の VPI テストにあります。この作業の一部として名前を変えたり消したりしないでください。
 
 ## docs/ に手を入れる理由
 

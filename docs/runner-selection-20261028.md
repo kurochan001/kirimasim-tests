@@ -12,7 +12,6 @@
 
 - `run_kirimasim.py`、`run_icarus.py`、`run_verilator.py`、`run_lyra.py` の 既定のテスト選択から `:type: formal` を除外しました。テストを明示した場合も 除外します。formal テストは `:formal_case:` を持ち、`tools/run_sby.py` だけが 実行します。`:type: elaboration` は従来どおりシミュレーションで実行します。
 - `run_kirimasim.py` は `error: unsupported:` を「期待値なし」より先に判定します。 期待値が他のシミュレータ専用（例: `:expected_stdout_verilator:` だけ）の場合は `known`（既知不一致）とし、失敗にも一致にも数えません。
-- `run_ghost.py`、`run_sby.py`、`suite_results.py` は変更していません。
 
 <a id="2-number-of-reclassified-items"></a>
 
@@ -34,7 +33,6 @@
 
 そこで、`coverage/behavior-summary.json` が採用している Icarus/Verilator の 37 スナップショットについて、`runner_sha256` だけを新しい値へ更新しました。 状態、`inputs_sha256`、シミュレータの版、実行時刻は変更していません。
 
-- Ghost: 実行ファイルのハッシュが変わらないため、証跡をそのまま採用します。
 - SymbiYosys: `run_sby.py` と `suite_results.py` を変更していないため、証跡をそのまま採用します。
 - kirimasim / Lyra: 公式の実行証跡には採用中のスナップショットがありません。
 

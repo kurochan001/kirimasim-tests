@@ -49,8 +49,6 @@ tools/run_verilator.py          runs the suite with Verilator
 tools/run_kirimasim.py          runs the suite with kirimasim
 tools/run_lyra.py               runs the suite with Lyra
 tools/run_xezim.py              runs the suite with Xezim
-tools/run_ghost.py              runs the unreleased guest under its public alias
-tools/run_ghost_nightly.py      runs Ghost in Nightly, including the fixtures that need special setup
 tools/run_program_vpi.py        records Nightly program/interface VPI probe results, including unsupported cases
 tools/suite_progress.py         draws the README's test progress chart from each published Nightly
 tools/run_slang.py              runs the pinned slang as a reference that is not counted
@@ -187,44 +185,11 @@ it does not know.
 
 For how X/Z, bit/logic, width and signedness change observations, see [small SV examples](faq.en.md#q50-sv-values-change-observations); [Q4](faq.en.md#q4-are-expected-outputs-copied-from-a-simulator) explains `:lrm:` versus `:oracle:`.
 
-A test passes when the simulator's standard output, after removing blank lines (including whitespace-only lines)
-and the simulator's own banners (see `tools/normalize_output.py` and the
-runners), is exactly the expected output. On lines containing text, spaces are preserved. The messages of the severity tasks
-(`$info`, `$warning`, `$error` and `$fatal`), whose form the standard leaves to
-the tool (20.10), are removed as well, since Icarus Verilog and Verilator
-print them on standard output. The exit code and runtime messages are checked
-only when the test asks for it with `:expected_exit:` or
-`:expected_stderr_regex:`. For runtime checks, Icarus, Verilator, Lyra, Ghost
-and Xezim match standard output plus standard error before those messages are
-removed; the kirimasim runner matches standard error only.
-The new associative-array diagnostic tests therefore detect a missing warning,
-or an unwanted warning, even when the normalized standard output matches.
-They recognize warning severity markers without fixing the complete message
-wording or a source location; see the
-[test addition report](associative-gap-tests-20261023.en.md).
-
 An illegal design (`:should_fail_because:`) passes when the simulator rejects
 it with an error at the place that `:expected_stderr_regex:` names, and fails
 when the simulator accepts it or reports its error somewhere else. For
 kirimasim, an error saying that the design uses a construct it does not
 support yet makes the test unsupported, as for other tests.
-
-A run that a signal ends (a crash) fails, even when it printed the expected
-output first. A compiler that a signal ends fails as well: it did not reject
-an illegal design. Every step has a time limit: with Icarus Verilog, 300
-seconds for the compilation and for the VPI build and 60 seconds for the run;
-with Verilator, 900 seconds for the build and 60 seconds for the run; with
-kirimasim, 60 seconds for the C build and 120 seconds for the run; with Lyra, 300 seconds; with Xezim, 120 seconds for the
-VPI build and 120 seconds for the run. Ghost allows 60 seconds for the C build and 90 seconds per
-simulation, or 180 seconds for the [33-bit unsigned dynamic array product constraint test](../tests/gen/ch18/test_gen_cross_randreduce_33_unsigned_dynamic_product_wide_3_fail_sat_fail.sv).
-Nightly temporarily allows 180 seconds each for [constraint block forms](../tests/ch18/test_constraint_block_all_forms.sv)
-and the [8-bit signed dynamic array sum constraint](../tests/gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail.sv)
-because both have repeatedly timed out during parallel runs. A step that takes longer
-fails as "timed out". The Icarus, Verilator, kirimasim, Lyra and Xezim runners catch unexpected per-test exceptions and continue. An unexpected exception in the Ghost runner can stop the run. The reasons that the runners record name no directory of the machine: a
-file of the repository is named relative to it, and the temporary directory,
-the directory of the simulator and the home directory appear as `<tmp>`,
-`<icarus>` (or `<verilator>`, `<kirimasim>`, `<lyra>`, `<xezim>`) and `<home>`. A
-directory name that a simulator cut short in a message appears as `<path>`.
 
 A test whose output depends on the time unit or precision (a nonzero time
 printed with `%t`, `$timeformat`, `$printtimescale`, fractional delays or
@@ -375,7 +340,6 @@ The simulation runners need Python 3.10 or later, and have these options in comm
 
 | Option | Meaning |
 | --- | --- |
-| `TEST ...` | Run only these test files. Every simulation runner excludes `:type: formal`, even when explicitly named. Verilator defaults to tests tagged `verilator@5.052`; `--all` selects all non-formal tests. Icarus, kirimasim, Lyra, Ghost and Xezim default to all non-formal tests |
 | `-j N`, `--jobs N` | Run N tests at once (default: 1) |
 | `--json FILE` | Also write the result of every test to FILE (see `tools/suite_results.py`) |
 
@@ -388,12 +352,9 @@ The runners differ in the tests they select, the C interfaces they can use and h
 | [kirimasim](#kirimasim) | `run_kirimasim.py` | all non-formal | yes | yes | C build 60, run 120 | `unsupported` construct or setup; `known` when only another simulator has an expectation |
 | [Lyra](#lyra) | `run_lyra.py` | all non-formal | yes | no | 300 | `unsupported` construct, or any test with `:vpi_c:` |
 | [Xezim](#xezim) | `run_xezim.py` | all non-formal | yes | yes | VPI build 120, run 120 | `unsupported` construct or setup |
-| [Ghost](#ghost) | `run_ghost.py` | all non-formal | yes | yes | C build 60, run 90 | `unsupported` setup |
 | [SymbiYosys](#symbiyosys) | `run_sby.py` | only `:type: formal` | – | – | `--timeout`, 30 by default, for each formal job | none |
 
 [How a test is judged](#how-a-test-is-judged) lists the few tests with a longer limit.
-
-The five runners below pass setup metadata using these options. The [Ghost runner](#ghost) also reads its private runtime profile.
 
 | Field | Icarus Verilog | Verilator | kirimasim | Lyra | Xezim |
 | --- | --- | --- | --- | --- | --- |
@@ -589,68 +550,13 @@ comparing; an error saying that a construct "is not supported" makes the test
 unsupported. No expected output was recorded with Xezim, so every non-formal
 test counts.
 
-### Ghost
+### Eligibility for publication
 
-Use a private profile with strict LRM checking enabled for every Ghost run,
-including single-test reproductions. The same rule applies to Nightly's `GHOST_PROFILE`.
-
-```sh
-python3 tools/run_ghost.py --simulator /path/to/simulator \
-  --profile /path/to/private-strict-profile.json --include /path/to/include -j 8 \
-  --json out/ghost.json
-```
-
-Ghost is the runner's label for the configured simulator. In the runs
-recorded here, it refers to the private build that was used. The private
-runtime profile supplies `arguments`, `environment`, `include_subdirs`, `trailer`,
-`banner_pattern` and `severity_pattern`; it stays outside this repository.
-The runner uses the common `:expected_stdout:`, checks exit codes and required
-diagnostics, and compiles DPI/VPI C sources into shared libraries. Every non-formal test
-counts; there are no known-difference exclusions. Tool banners and severity
-messages are removed as the profile specifies, while test output is kept.
-For the two `$stacktrace` fixtures, the runner compares the ordered frames
-and the fixture's other observations. Use the dedicated checkers for
-[library maps](../tools/run_verilator_libmap.py) and
-[precompiled cells](../tools/run_config_precompiled_cells.py).
-The generic Ghost run records these setup requirements as unsupported.
-It also records unsupported setup for tests requiring an interactive resume,
-a selected keyword set, or staged standard include paths. The dedicated
-[Icarus control](../tools/run_icarus_control.py),
-[language defaults](../tools/run_language_defaults.py), and
-[Slang source](../tools/run_slang_source_checks.py) checkers exercise those cases.
-Tests with expectations specific to another simulator are reported as unsupported.
-Tests with `:negative_timing: enabled` use the private profile's
-`negative_timing_arguments` only after a control verifies the default edge
-copies and the enabled shifts for both `$setuphold` and `$recrem`. Without
-qualified options their setup is reported as unsupported. A diagnostic restricting
-bit or part selection on a vectored net is also a valid unsupported verdict for
-tests marked `:requires_vectored_select: yes` (§6.9.2).
-The [SDF configuration checker](../tools/run_sdf_config_override.py) qualifies
-its reference file syntax before it checks explicit argument overrides.
-The [ch32 scale-type test](../tests/ch32/test_sdf_scale_type_members.sv) exercises
-the portable task arguments.
-Only generic failure reasons and a hash identifying the executable enter
-public results. The executable's version and private diagnostics stay private.
-If the executable or profile changes during a run, its results are discarded.
-Use the simulator commit and binary hash to identify the build when replaying
-a result. [Comparing run snapshots](nightly-results.en.md#compare-run-snapshots)
-
-The nightly job reads `GHOST_REPOSITORY`, `GHOST_DEPLOY_KEY`,
-`GHOST_PARSER_REPOSITORY`, `GHOST_PARSER_REF`, `GHOST_PARSER_PATH`,
-`GHOST_BUILD_TARGET`, `GHOST_EXECUTABLE` (relative to the private checkout)
-and `GHOST_PROFILE` from repository secrets. It runs only in this repository;
-forks can still run the public simulators. To end the guest appearance, remove
-the job and its entry in `publish.needs`, and remove the runner. Its history
-will remain saved, following the same rules as other retired participants.
+The reports exclude runs whose provenance cannot be verified.
 
 ### SymbiYosys
 
 Check [bounded, proof and cover PASS versus expected FAIL](faq.en.md#q21-do-bmc-and-pdr-pass-mean-the-same-thing) before selecting a model and verification scope.
-
-The suite includes 272 tests with `:type: formal`. They name a `:formal_case:`
-and are run by `tools/run_sby.py`, which compares the reference evaluator with
-an independent RTL model. The Icarus, Verilator, kirimasim, Lyra, Ghost and
-Xezim runners exclude them.
 
 ```sh
 python3 tools/run_sby.py --sby "$SBY_BIN" --json /tmp/sby.json
@@ -801,16 +707,6 @@ as additional gates. It has these jobs:
 - **xezim** restores that build and runs every non-formal test, with each
   process limited to 6 GB of address space as in the Verilator job. The test
   step stops 15 minutes before the job's limit, so the partial log is kept.
-- **ghost** privately builds the unreleased guest and runs every non-formal test
-  with `tools/run_ghost_nightly.py`. It hands the ordinary tests to the generic
-  runner and runs the fixtures that need special setup itself: library maps,
-  precompiled cells, an interactive resume, staged standard include paths and a
-  selected default keyword set. A contested ch37 program VPI test whose output
-  is the verified alternative reading is recorded as a known difference, and a
-  test with only another simulator's expected output as not applicable (an
-  unsupported test in the counts). Its checkout locations and runtime profile come from secrets. Only
-  the public alias, build hash and test verdicts are uploaded; source, checkout
-  and build output stay on the runner.
 - **publish** collects the `--json` results of the jobs that finished, adds
   them to the history on the `results` branch with
   `tools/results_history.py update`, measures behavioral coverage using only

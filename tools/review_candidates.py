@@ -7,7 +7,7 @@ Usage:
 
 DIR of --results is the latest/ directory of the results branch, whose
 <simulator>.json files the nightly workflow writes; only icarus, verilator,
-kirimasim, lyra, ghost and xezim are read, and a file that does not exist
+kirimasim, lyra and xezim are read, and a file that does not exist
 leaves that simulator out. The report in DIR of --output, review-candidates.md
 in English, review-candidates.ja.md in Japanese and review-candidates.json,
 gives the version, the time and the suite commit of each result, and these
@@ -15,13 +15,13 @@ candidates:
 
   spec_fail_all     a test whose :oracle: names neither iverilog@13.0 nor
                     verilator@5.052 (spec only), that passes on no simulator
-                    and fails, not merely unsupported, on Ghost, kirimasim
+                    and fails, not merely unsupported, on Xezim, kirimasim
                     and Lyra
   kirimasim_only    a spec-only test that passes on kirimasim alone, where
                     the test and kirimasim may share a misreading
   spec_no_pass      any other spec-only test that passes on no simulator
-  oracle_ghost_lyra a test whose :oracle: names one of those releases and
-                    that fails on both Ghost and Lyra, where the expectation
+  oracle_xezim_lyra a test whose :oracle: names one of those releases and
+                    that fails on both Xezim and Lyra, where the expectation
                     may follow Icarus Verilog or Verilator rather than the
                     standard
   spec_only_clauses a clause of chapters 3 to 40 in scope and without
@@ -50,14 +50,14 @@ import suite_stats
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE_URL = "https://github.com/kurochan001/kirimasim-tests/blob/main"
-SIMULATORS = ("icarus", "verilator", "kirimasim", "lyra", "ghost", "xezim")
+SIMULATORS = ("icarus", "verilator", "kirimasim", "lyra", "xezim")
 NAMES = {"icarus": "Icarus Verilog", "verilator": "Verilator", "kirimasim": "kirimasim",
-         "lyra": "Lyra", "ghost": "Ghost", "xezim": "Xezim"}
+         "lyra": "Lyra", "xezim": "Xezim"}
 # Verilator counts as a release in either token of the interim pin (see
 # suite_stats.VERILATOR_ORACLES): 5.052 for the older tests, 5.054 for the
 # tests added while the pin moves.
 RELEASES = {"iverilog@13.0", *suite_stats.VERILATOR_ORACLES}
-CATEGORIES = ("spec_fail_all", "kirimasim_only", "spec_no_pass", "oracle_ghost_lyra")
+CATEGORIES = ("spec_fail_all", "kirimasim_only", "spec_no_pass", "oracle_xezim_lyra")
 
 
 def load(directory: Path) -> dict[str, dict]:
@@ -101,7 +101,7 @@ def classify(entries: list[dict], runs: dict[str, dict]) -> dict[str, list[str]]
         if e["formal"]:
             continue
         test = e["id"]
-        seen = {sim: status(sim, test) for sim in runs}
+        seen = {sim: status(sim, test) for sim in runs if sim in SIMULATORS}
         if not any(seen.values()):
             continue
         passing = {sim for sim, s in seen.items() if s == "pass"}
@@ -109,12 +109,12 @@ def classify(entries: list[dict], runs: dict[str, dict]) -> dict[str, list[str]]
             if passing == {"kirimasim"}:
                 found["kirimasim_only"].append(test)
             elif not passing:
-                trio = ("ghost", "kirimasim", "lyra")
+                trio = ("xezim", "kirimasim", "lyra")
                 key = ("spec_fail_all" if all(seen.get(s) == "fail" for s in trio)
                        else "spec_no_pass")
                 found[key].append(test)
-        elif seen.get("ghost") == "fail" and seen.get("lyra") == "fail":
-            found["oracle_ghost_lyra"].append(test)
+        elif seen.get("xezim") == "fail" and seen.get("lyra") == "fail":
+            found["oracle_xezim_lyra"].append(test)
     return {c: sorted(v) for c, v in found.items()}
 
 
@@ -143,10 +143,10 @@ TEXT = {
         "inputs": "Results read", "sim": "Simulator", "version": "Version", "time": "Time",
         "commit": "Suite commit", "stale": " (older suite commit)", "absent": "not available",
         "counts": "Counts", "category": "Candidate", "number": "Number",
-        "spec_fail_all": "Spec only, failing on Ghost, kirimasim and Lyra",
+        "spec_fail_all": "Spec only, failing on Xezim, kirimasim and Lyra",
         "kirimasim_only": "Spec only, passing on kirimasim alone",
         "spec_no_pass": "Other spec-only tests passing nowhere",
-        "oracle_ghost_lyra": "Release oracle, failing on both Ghost and Lyra",
+        "oracle_xezim_lyra": "Release oracle, failing on both Xezim and Lyra",
         "spec_only_clauses": "Clauses whose citing tests are all spec only",
         "splits": "Tests with contested readings",
         "splits_intro": ("The tests of the [ledger of contested readings]({docs}/docs/interpretation-splits.en.md), "
@@ -154,7 +154,7 @@ TEXT = {
         "kind": "Kind", "status": "Status",
         "test": "Test", "results": "Results", "clause": "Clause", "tests": "Citing tests",
         "none": "None.",
-        "legend": "Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, G Ghost, X Xezim; "
+        "legend": "Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; "
                   "p pass, f fail, u unsupported, k known, - not run.",
     },
     "ja": {
@@ -166,10 +166,10 @@ TEXT = {
         "inputs": "読んだ結果", "sim": "シミュレータ", "version": "版", "time": "時刻",
         "commit": "スイートのコミット", "stale": "（古いコミット）", "absent": "なし",
         "counts": "件数", "category": "候補", "number": "件数",
-        "spec_fail_all": "specのみで、Ghost・kirimasim・Lyraのすべてでfail",
+        "spec_fail_all": "specのみで、Xezim・kirimasim・Lyraのすべてでfail",
         "kirimasim_only": "specのみで、kirimasimだけがpass",
         "spec_no_pass": "specのみで、どこでもpassしないその他のテスト",
-        "oracle_ghost_lyra": "固定版のoracleがあり、GhostとLyraの両方でfail",
+        "oracle_xezim_lyra": "固定版のoracleがあり、XezimとLyraの両方でfail",
         "spec_only_clauses": "引用するテストがすべてspecのみの条項",
         "splits": "読み方が割れるテスト",
         "splits_intro": ("[読み方が割れるテストの台帳]({docs}/docs/interpretation-splits.md)のテストを別枠で挙げます。"
@@ -177,12 +177,12 @@ TEXT = {
         "kind": "区分", "status": "状態",
         "test": "テスト", "results": "結果", "clause": "条項", "tests": "引用するテスト",
         "none": "なし。",
-        "legend": "結果: I Icarus Verilog、V Verilator、K kirimasim、L Lyra、G Ghost、X Xezim。"
+        "legend": "結果: I Icarus Verilog、V Verilator、K kirimasim、L Lyra、X Xezim。"
                   "p pass、f fail、u unsupported、k known、- 未実行。",
     },
 }
 MARK = {"pass": "p", "fail": "f", "unsupported": "u", "known": "k"}
-LETTER = {"icarus": "I", "verilator": "V", "kirimasim": "K", "lyra": "L", "ghost": "G",
+LETTER = {"icarus": "I", "verilator": "V", "kirimasim": "K", "lyra": "L",
           "xezim": "X"}
 
 

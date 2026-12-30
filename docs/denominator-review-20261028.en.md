@@ -90,7 +90,6 @@ These three rows were not deleted; they stay with a clause as their only source.
 - Clauses audited: **1,703 / 1,703**
 - Registered rows: **12,298**
 - Confirmed values: **design 89.28% (10,980 / 12,298)**
-- Execution: **59.44% (7,310 / 12,298, with Ghost)**; without Ghost **50.83% (6,251)**
 
 <a id="5-再現手順"></a>
 
@@ -119,4 +118,3 @@ python3 generators/generate.py --check
 - Three rows have no source in blocks.
 - 31.4.4 includes a choice of policy that treats simultaneous edges as a precondition violation.
 - Four candidates (5 rows) were kept without merging. For `37.85`, a witness still has to be added.
-- The Ghost evidence was added by parallel work and is outside this review.

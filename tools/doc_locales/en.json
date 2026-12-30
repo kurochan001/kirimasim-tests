@@ -25653,6 +25653,11 @@
     "ZXQPH0QXZ : 各 ZXQPH1QXZ の識別コードが ZXQPH2QXZ の ZXQPH3QXZ から ZXQPH4QXZ までの文字で構成されることを確認する。": "ZXQPH0QXZ: Each ZXQPH1QXZ identifier code must consist of ZXQPH2QXZ characters in the range ZXQPH3QXZ through ZXQPH4QXZ.",
     "ZXQPH0QXZ 内の nib は ZXQPH1QXZ ビットの ZXQPH2QXZ で、範囲を記す場合は上位が ZXQPH3QXZ 、下位が ZXQPH4QXZ になる。": "In ZXQPH0QXZ, nib is a ZXQPH1QXZ-bit ZXQPH2QXZ. Its optional range has upper index ZXQPH3QXZ and lower index ZXQPH4QXZ.",
     "ZXQPH0QXZ : 電荷の強さ large を指定した trireg と、パック次元を持つ vectored と scalared の各ネットで、駆動中の値が順に ZXQPH1QXZ 、a、 ZXQPH2QXZ になる。": "ZXQPH0QXZ: The trireg with large charge strength and the vectored and scalared nets with packed dimensions carry ZXQPH1QXZ, a and ZXQPH2QXZ, respectively, while driven.",
-    "禁止された宣言の拒否はこのテストでは確認しない。": "This test does not check rejection of prohibited declarations."
+    "禁止された宣言の拒否はこのテストでは確認しない。": "This test does not check rejection of prohibited declarations.",
+    "ZXQPH0QXZ : 関数呼び出し中に表示がなく、空でない string が返ることを確認する。": "ZXQPH0QXZ : The function call produces no output and returns a nonempty string.",
+    "返された文字列とタスクが表示するトレースのそれぞれについて現在のフレームを検査する。": "Check the current frame in both the returned string and the trace displayed by the task.",
+    "表示の書式は固定しない。": "Trace formatting may vary.",
+    "ZXQPH0QXZ : 同じ構成をソース入力とコンパイル済みセルから構築し、再利用するセルの二つのインスタンスで指定した子セルが選ばれるかを東西の出力で照合する。": "ZXQPH0QXZ : Build the same configuration from source and from precompiled cells, then compare the east and west outputs to check which child was selected for each instance of the reused cell.",
+    "コンパイル済みのオブジェクトを用いる経路はソース入力だけでは確認できない。": "The precompiled object path requires a separate check."
   }
 }

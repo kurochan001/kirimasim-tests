@@ -55,12 +55,6 @@
           "url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/42136599265/job/127626217425"
         },
         {
-          "name": "ghost",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/42136599265/job/127626217467"
-        },
-        {
           "name": "lyra",
           "status": "completed",
           "conclusion": "success",

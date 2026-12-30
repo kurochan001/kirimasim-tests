@@ -18,7 +18,7 @@ class SuiteProgressTests(unittest.TestCase):
             "suite_commit": "abcdef1234567890", "tests": 12, "chapters": {"6": 12},
             "simulators": {
                 "kirimasim": {"counts": {"pass": 6, "fail": 1, "known": 1, "unsupported": 2}},
-                "ghost": {"counts": {"pass": 10, "fail": 0, "known": 0, "unsupported": 0}},
+                "xezim": {"counts": {"pass": 10, "fail": 0, "known": 0, "unsupported": 0}},
             },
         }
         self.coverage = {
@@ -68,9 +68,9 @@ class SuiteProgressTests(unittest.TestCase):
 
     def test_empty_denominator_and_different_simulator_totals(self):
         self.coverage.update(registered=0, mapped=0, executed=0)
-        self.run["simulators"]["ghost"]["counts"]["pass"] = 9
+        self.run["simulators"]["xezim"]["counts"]["pass"] = 9
         self.write()
-        run, coverage, rows = suite_progress.snapshot(self.history, self.url, {"kirimasim", "ghost"})
+        run, coverage, rows = suite_progress.snapshot(self.history, self.url, {"kirimasim", "xezim"})
         svg = suite_progress.render(run, coverage, rows, "en")
         ET.fromstring(svg)
         self.assertIn("—", svg)

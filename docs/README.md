@@ -189,14 +189,14 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Review of spec-only tests (2026-11-09) | [English](spec-only-review-20261109.en.md) | [日本語](spec-only-review-20261109.md) |
 | Clauses 33 and 40: what the standard fixes, what it leaves to tools, what can be tested (2026-11-09) | [English](clauses-33-40-testability-20261109.en.md) | [日本語](clauses-33-40-testability-20261109.md) |
 | Handoff 2026-11-10 | [English](claude-code-handoff-20261110.en.md) | [日本語](claude-code-handoff-20261110.md) |
-| Ghost triage of the 2026-11-11 run | [English](ghost-triage-20261111.en.md) | [日本語](ghost-triage-20261111.md) |
+| Triage record for 11 November 2026 | [English](ghost-triage-20261111.en.md) | [日本語](ghost-triage-20261111.md) |
 | Review of the oracle tokens of illegal tests (2026-11-12) | [English](oracle-token-review-20261112.en.md) | [日本語](oracle-token-review-20261112.md) |
 | Review of the tests that no simulator passes (2026-11-12) | [English](pass-nowhere-review-20261112.en.md) | [日本語](pass-nowhere-review-20261112.md) |
 | Handoff 2026-11-12 | [English](claude-code-handoff-20261112.en.md) | [日本語](claude-code-handoff-20261112.md) |
-| Review of the tests that only Ghost passes: Clause 37 (2026-11-13) | [English](ghost-only-review-ch37-20261113.en.md) | [日本語](ghost-only-review-ch37-20261113.md) |
-| Review of the tests that only Ghost passes: Clause 16 (2026-11-13) | [English](ghost-only-review-ch16-20261113.en.md) | [日本語](ghost-only-review-ch16-20261113.md) |
-| Review of the tests that only Ghost passes: Clauses 36, 38, 39 and 40 (2026-11-13) | [English](ghost-only-review-vpi-20261113.en.md) | [日本語](ghost-only-review-vpi-20261113.md) |
-| Review of the tests that only Ghost passes: the remaining clauses (2026-11-13) | [English](ghost-only-review-rest-20261113.en.md) | [日本語](ghost-only-review-rest-20261113.md) |
+| Standards review for Clause 37 (2026-11-13) | [English](ghost-only-review-ch37-20261113.en.md) | [日本語](ghost-only-review-ch37-20261113.md) |
+| Standards review for Clause 16 (2026-11-13) | [English](ghost-only-review-ch16-20261113.en.md) | [日本語](ghost-only-review-ch16-20261113.md) |
+| Standards review for VPI (2026-11-13) | [English](ghost-only-review-vpi-20261113.en.md) | [日本語](ghost-only-review-vpi-20261113.md) |
+| Standards review for Other clauses (2026-11-13) | [English](ghost-only-review-rest-20261113.en.md) | [日本語](ghost-only-review-rest-20261113.md) |
 | Suite-wide search for the defect patterns found in the review (2026-11-13) | [English](defect-pattern-scan-20261113.en.md) | [日本語](defect-pattern-scan-20261113.md) |
 | Speed improvements adopted for kirimasim 0.1.1: Mac, 2026-11-17 | [English](simulation-speed-20261117.md) | [日本語](simulation-speed-20261117.ja.md) |
 | kirimasim 0.1.0 versus Icarus 14.0 devel: Mac, WSL2 and countermeasures | [English](simulation-speed-20261116.md) | [日本語](simulation-speed-20261116.ja.md) |

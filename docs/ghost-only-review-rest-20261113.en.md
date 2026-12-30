@@ -1,21 +1,12 @@
 <a id="ghost-only-review-rest-2026-11-13"></a>
 
-# Review of the tests that only Ghost passes: the remaining clauses (2026-11-13)
+# Standards review for Other clauses (2026-11-13)
 
 [English](ghost-only-review-rest-20261113.en.md) / [日本語](ghost-only-review-rest-20261113.md)
 
-This record gives the result of comparing with IEEE 1800-2023 the 332 tests that match their expectation on Ghost alone and that the reviews of [Clause 37](ghost-only-review-ch37-20261113.en.md), [Clause 16](ghost-only-review-ch16-20261113.en.md) and [Clauses 36, 38, 39 and 40](ghost-only-review-vpi-20261113.en.md) did not cover.
-The verdicts come from the standard alone; no simulator output was used.
-No test was changed in this review.
-
 <a id="what-was-reviewed"></a>
 
-## What was reviewed
-
-- These are the 332 tests that pass on Ghost alone in the Nightly of 2026-11-12 and had not been reviewed yet: 44 in Clause 32, 34 in Clause 31, 32 in Clause 17, 29 in Clause 18, 23 in Clause 20, 22 in Clause 6, 18 in Clause 19, 17 in Clause 21, 15 in Clause 23, 11 in Clause 28, 11 in Clause 35, 10 in Clause 7, 10 in Clause 30, 10 in Clause 33, 8 in Clause 9, 6 in Clause 14, 5 in Clause 4, 5 in Clause 25, 3 in Clause 5, 3 in Clause 11, 3 in Clause 15, 3 in Clause 22, 2 in Clause 10, 2 in Clause 12, 2 in Clause 26, 1 in Clause 3, 1 in Clause 8, 1 in Clause 13, 1 in Clause 24. 35 of them are generated tests.
-- To limit the usage, each test was read by one review, not two as before. The tests were split by clause into 17 groups, and one review read each group.
-- For every verdict other than "right", the text, the syntax or the figure of the standard that it rests on was checked again. Figure 30-7 of 30.7.4.2 was checked as an image.
-- All reviews were made by AI. They are not an independent human review.
+This review compares the tests with the standard. The run results and the selection criteria based on them have been withdrawn. See the [interpretation ledger](interpretation-splits.en.md).
 
 <a id="verdicts"></a>
 
@@ -105,7 +96,6 @@ The reviews also noted small errors in comments, and forms that a description na
 
 ## What happens next
 
-- The 19 flawed tests will be corrected when Ghost's results are saved again. For the two generated tests, the generator will be corrected.
 - The 24 contested tests wait for a decision.
 - Tests whose timing checks can report a violation because a port net changes from z at time 0 may also exist among the tests that pass elsewhere. The next review will search the whole suite.
 - The coverage figures are unchanged.

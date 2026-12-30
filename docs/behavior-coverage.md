@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 55.22%、全環境での実行確認 92.38%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 55.22%、全環境での実行確認 90.32%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
 
 
 **要求カバレッジ（テスト設計）: 未確定（資料確認済み。解釈保留と要求の重複整理が残る）。** 規格要求の実行確認率: 未確定。 節の引用やテスト本数を、全動作の網羅率に換算しません。
@@ -17,7 +17,7 @@
 - 解釈保留: 2 論点、2 節、5 登録行。保留を完了・テスト対応済みに数えません。
 - 規定部分の解釈保留なし: 1701/1703 見出し (99.88%)。資料確認率・動作網羅率とは別です。
 - 登録済み動作に対する要求カバレッジ（テスト設計）: 12327/12332 (99.96%)。
-- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11392/12332 (92.38%)。
+- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11138/12332 (90.32%)。
 - 登録済みだがテスト未対応: 5 動作。
 
 登録済み動作だけの割合は規格全体の割合ではありません。親節の導入本文も独立した 調査対象です。図・表・構文・例外・エラー・他節参照を調べ、要求を分解して初めて その見出しを完了にできます。ツール依存・未実装は自動的な除外理由になりません。
@@ -32,7 +32,6 @@
 
 複数テストで一つの要求を分担する `check_groups` は、同じ実行環境・実行回で グループ内の全テストが成功した場合に限り成功とします。未指定の対応は独立した代替証拠です。
 
-- `annex-declaration-checks-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.501335+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `annex-legacy-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T07:27:08.774239+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `arithmetic-context-20261119e-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:40:23.690825+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `array-boundaries-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T10:09:35.250385+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -47,29 +46,23 @@
 - `c2tests-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T23:56:33.360931+00:00` / 9/12332 動作確認、古い入力との対応 15 件。
 - `ch19-tables-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T00:39:28.918241+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `checker-assume-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T02:09:24.227827+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `checker-binding-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:11:25.780214+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `checker-initialization-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:26.742125+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:42:38.613262+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `class-collection-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:25:49.415379+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `composition-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:40:34.177308+00:00` / 20/12332 動作確認、古い入力との対応 3 件。
 - `composition-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:41:31.807640+00:00` / 1/12332 動作確認、古い入力との対応 3 件。
 - `composition-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:40:32.501150+00:00` / 3/12332 動作確認、古い入力との対応 3 件。
 - `composition-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:42:37.726995+00:00` / 16/12332 動作確認、古い入力との対応 3 件。
 - `composition-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:44:27.533637+00:00` / 16/12332 動作確認、古い入力との対応 3 件。
 - `composition-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-21T22:40:34.380557+00:00` / 10/12332 動作確認、古い入力との対応 3 件。
-- `composition-arguments-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-22T04:19:31.101007+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `composition-arguments-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-22T04:19:31.119052+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `composition-arguments-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-22T04:19:31.162217+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `composition-arguments-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T04:19:47.211106+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `composition-arguments-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T04:20:05.635662+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `composition-arguments-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-22T04:19:31.053300+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `composition-open-output-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-22T06:55:37.540641+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `composition-open-output-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-22T06:55:37.002564+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `composition-open-output-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-22T06:55:37.002977+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `composition-open-output-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T06:55:45.151049+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `composition-open-output-20261222-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-22T06:55:53.107155+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `composition-open-output-20261222-xezim-5b13f049.json`: `xezim version 0.11.8 (commit 5b13f04931ea)` / `2026-12-22T06:55:37.461792+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `composition-targets-20261222-ghost.json`: `private build 4a50bec71229` / `2026-12-21T22:02:32.822914+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `composition-targets-20261222-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-21T22:02:32.723659+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `composition-targets-20261222-icarus14-eb2f75a2.json`: `Icarus Verilog version 14.0 (devel) (eb2f75a)` / `2026-12-21T22:02:32.782798+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `composition-targets-20261222-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-21T22:03:51.392872+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
@@ -79,36 +72,21 @@
 - `constant-power-20261119n-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:40:42.398698+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constcall-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T07:46:36.421684+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `constraint-calls-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:52.912691+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `controlled-statement-timing-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:13:55.899017+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `controlled-statement-timing-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-05T07:14:14.558080+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `coverage-bin-effects-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:25:49.471947+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `database-load-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:26.581393+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `database-name-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:26.567281+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `default-times-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:56:52.759756+00:00` / 2/12332 動作確認、古い入力との対応 12 件。
 - `defparam-sources-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-30T02:27:02.283851+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `diagnostic-locations-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T21:06:44.915319+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `diagnostic-locations-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T21:06:45.565652+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `diagnostic-oracles-20261215-ghost.json`: `private build d6a13b60e2a3` / `2026-12-15T14:50:06.957280+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `directive-extension-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:15.358762+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `distribution-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:27.019649+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `division-boundaries-20261119c-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:42:55.291969+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `domain-boundaries-20261125-icarus13-qualified.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:08:24.011263+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
 - `domain-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:45:58.946070+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `dpi-binary-compatibility-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:42.287916+00:00` / 5/12332 動作確認、古い入力との対応 0 件。
-- `dpi-chain-escape-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.663671+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `dpi-cxx-boundary-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:01.366826+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `dpi-disabled-values-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:41.205761+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `dpi-foreign-preconditions-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:01.877419+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `dpi-loading-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:31:25.755646+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `dpi-loading-retry-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T05:07:51.191717+00:00` / 14/12332 動作確認、古い入力との対応 0 件。
-- `dpi-native-struct-layout-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:39.234885+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `dpi-output-initial-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:25:58.360897+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `dpi-packed-storage-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:35:27.986678+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `dpi-prototype-guard-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:08.319732+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `dpi-pure-calls-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:35:26.862682+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `dpi-pure-calls-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:20.113342+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `dpi-pure-io-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:38.483230+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `dpi-versioned-dependencies-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.083683+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `dpi-vpi-boundaries-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:07.709179+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `expression-roles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:48:52.540961+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `extended-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:11:49.338399+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
@@ -123,32 +101,15 @@
 - `formal-recheck-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:37:56.416046+00:00` / 289/12332 動作確認、古い入力との対応 0 件。
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `fsm-transition-coverage-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.599886+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3075/12332 動作確認、古い入力との対応 591 件。
 - `full-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:10:42.426878+00:00` / 9745/12332 動作確認、古い入力との対応 50 件。
-- `ghost-class-stream-cycle-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.931178+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-dpi-function-ack-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:26.761502+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `ghost-dpi-object-loading-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:28.776138+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `ghost-evcd-close-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.370174+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-finish-default-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:39.433585+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `ghost-finish-paired-control-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:03:40.285211+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-language-latitude-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:27.876504+00:00` / 24/12332 動作確認、古い入力との対応 0 件。
-- `ghost-library-cells-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.427329+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-mapped-witnesses-negative-timing-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:08:12.590153+00:00` / 9813/12332 動作確認、古い入力との対応 247 件。
-- `ghost-negative-timing-qualified-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:05:32.554567+00:00` / 9/12332 動作確認、古い入力との対応 10 件。
-- `ghost-negative-timing-qualified-20261212.json`: `private build d6a13b60e2a3` / `2026-12-12T20:58:00.847033+00:00` / 14/12332 動作確認、古い入力との対応 5 件。
-- `ghost-negative-timing-qualified-20261213.json`: `private build d6a13b60e2a3` / `2026-12-13T00:36:53.883953+00:00` / 14/12332 動作確認、古い入力との対応 5 件。
-- `ghost-setup-icarus-simtime-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-03T11:50:59.100398+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `ghost-stacktrace-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:12:25.209496+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `ghost-waveform-sections-refreshed-20261204.json`: `private build d6a13b60e2a3` / `2026-12-03T23:11:23.947378+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `handle-equality-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:21:56.180203+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `header-scope-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T17:37:40.387947+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `identifier-1024-isolated-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:05:27.695853+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `identifier-1024-requalification-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:46:15.433647+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `identifier-length-boundary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:03:24.808079+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `implicit-strength-20261205-sby.json`: `SBY v0.68` / `2026-12-05T08:39:10.729313+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `inferred-formals-20261223-ghost.json`: `private build 21e088d167b7` / `2026-12-23T11:17:57.455870+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `inferred-formals-20261223-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-23T11:17:57.276734+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `inferred-formals-20261223-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T11:17:57.403001+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `inferred-formals-20261223-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T11:17:57.403455+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -156,7 +117,6 @@
 - `intcompat-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T10:26:34.150974+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `interactive-control-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T20:16:39.312745+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `interface-queue-subroutines-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T04:42:20.464442+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
-- `issues-132-134-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-05T07:55:32.099999+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `keywords-inherited-20261115-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-15T02:46:05.877247+00:00` / 150/12332 動作確認、古い入力との対応 0 件。
 - `language-boundaries-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:58:36.145560+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-defaults-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-30T02:26:53.213022+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -279,7 +239,6 @@
 - `libmap-20261230-verilator5.055-cc0cb5ce-seed1.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T04:34:15.959027+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
 - `libmap-20261230-verilator5.055-cc0cb5ce-seed73.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T04:34:28.328582+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
 - `library-database-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:24:49.046221+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `mailbox-bound-domain-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.337398+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `managed-storage-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:34.647482+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `mapped-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-30T02:23:34.986848+00:00` / 226/12332 動作確認、古い入力との対応 0 件。
 - `mapped-20261230-icarus14-3d9bdcc7.json`: `Icarus Verilog version 14.0 (devel) (3d9bdcc)` / `2026-12-30T04:29:41.316276+00:00` / 175/12332 動作確認、古い入力との対応 0 件。
@@ -289,15 +248,11 @@
 - `namespace-vpi-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T14:27:12.731338+00:00` / 2/12332 動作確認、古い入力との対応 3 件。
 - `nba-boundaries-20261119h-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:44:38.151064+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `negative-power-controls-20261119l-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:05:52.617864+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `negative-timing-categories-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:21:01.325345+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 動作確認、古い入力との対応 5 件。
 - `nightly-52649079950-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T01:14:32.377326+00:00` / 2824/12332 動作確認、古い入力との対応 46 件。
 - `nightly-52649079950-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T01:47:02.063064+00:00` / 3932/12332 動作確認、古い入力との対応 46 件。
 - `null-instance-access-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:28.202942+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `optional-features-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.756854+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `optional-headers-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:44.758013+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `optional-lexical-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:42:53.252911+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `optional-lexical-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.937204+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-2-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T22:25:00.780016+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `oracle-tokens-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T19:14:33.552454+00:00` / 4/12332 動作確認、古い入力との対応 16 件。
 - `oracle-tokens-3-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:13:00.161260+00:00` / 1/12332 動作確認、古い入力との対応 1 件。
@@ -305,7 +260,6 @@
 - `packed-lanes-20261119b-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-18T23:25:07.469975+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `packed-read-controls-20261119w-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T06:26:59.765398+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `pattern-subroutine-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:24:39.212531+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `portable-fixtures-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:55:21.379001+00:00` / 10/12332 動作確認、古い入力との対応 1 件。
 - `portable-fixtures-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:46.080238+00:00` / 8/12332 動作確認、古い入力との対応 1 件。
 - `power-boundaries-20261119f-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:05:47.851676+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `pragma-reset-controls-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:48:24.171246+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -330,10 +284,8 @@
 - `queue-allocation-failure-20261125-icarus14-devel.json`: `Icarus Verilog version 14.0 (devel) (s20260301-411-gca6b8d376)` / `2026-11-25T08:04:18.876788+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `real-negative-zero-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T23:30:26.774260+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `real-zero-static-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-01T00:20:16.161204+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `recrem-boundary-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T20:56:08.787985+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `recrem-boundary-20261216-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-15T20:59:57.040420+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `regex-order-callback-relations-20261130-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T13:13:24.480860+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `rejection-review-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T05:26:27.920088+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `rejection-review-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-30T05:26:28.655477+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `rejection-review-20261230-icarus14-3d9bdcc7.json`: `Icarus Verilog version 14.0 (devel) (3d9bdcc)` / `2026-12-30T05:26:30.538570+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `rejection-review-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-30T05:26:28.265867+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -357,16 +309,13 @@
 - `rng-scheduling-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:31:01.267105+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `runtime-errors-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T01:03:42.109814+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `scheduler-reference-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T11:41:33.723775+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `sdf-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:28:37.272872+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `sdf-20261230-xezim-d79a26a4.json`: `xezim version 0.11.7 (commit d79a26a4fd0f)` / `2026-12-30T02:27:30.336032+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `sdf-20261230-xezim-f82cf0c9.json`: `xezim version 0.11.8 (commit f82cf0c94fad)` / `2026-12-30T02:43:35.350635+00:00` / 10/12332 動作確認、古い入力との対応 0 件。
-- `sdf-fixture-controls-20261216-ghost.json`: `private build f0160ea38840` / `2026-12-15T15:15:07.659517+00:00` / 2/12332 動作確認、古い入力との対応 4 件。
-- `sequence-method-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:39.554658+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
+- `setup-icarus-simtime-20261203.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-03T11:50:59.100398+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `side-effects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T05:08:23.924240+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `single-pass-library-20261125-icarus13-qualified.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:48.399564+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `single-pass-library-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T06:11:57.573587+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `source-default-refresh-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:02:00.027726+00:00` / 0/12332 動作確認、古い入力との対応 12 件。
-- `spec-review-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T00:27:18.315417+00:00` / 18/12332 動作確認、古い入力との対応 0 件。
 - `spec-review-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-30T00:27:19.027034+00:00` / 7/12332 動作確認、古い入力との対応 0 件。
 - `spec-review-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-30T00:27:17.614012+00:00` / 18/12332 動作確認、古い入力との対応 0 件。
 - `spec-review-20261230-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-12-30T00:27:24.425700+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
@@ -384,20 +333,16 @@
 - `target-gaps-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:27:10.749002+00:00` / 4/12332 動作確認、古い入力との対応 7 件。
 - `task-dpi-linkage-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:54:29.254129+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `test-fix-20261113-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-12T21:43:20.959244+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `test-fix-20261223-ghost.json`: `private build a64904786773` / `2026-12-23T03:19:17.765872+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
 - `test-fix-20261223-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-12-23T03:19:17.474209+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
 - `test-fix-20261223-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T03:19:17.519050+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
 - `test-fix-20261223-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev v5.054` / `2026-12-23T03:19:17.520665+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
 - `test-fixes-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T23:50:40.175858+00:00` / 0/12332 動作確認、古い入力との対応 7 件。
-- `test-fixes-20261226-ghost.json`: `private build 4a50bec71229` / `2026-12-25T17:15:04.988287+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `test-fixes-20261226-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-25T17:15:04.414859+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `test-fixes-20261226-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-25T17:15:05.462018+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `test-fixes-20261226-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-25T17:15:05.461977+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `test-fixes-20261227-ghost.json`: `private build 8ea5d1885807` / `2026-12-26T23:34:47.500204+00:00` / 22/12332 動作確認、古い入力との対応 0 件。
 - `test-fixes-20261227-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-26T23:34:47.674237+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `test-fixes-20261227-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-26T23:35:28.794910+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `test-fixes-20261227-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-26T23:35:28.798464+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `test-fixes-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-29T22:05:48.404392+00:00` / 187/12332 動作確認、古い入力との対応 0 件。
 - `test-fixes-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-29T22:05:47.933603+00:00` / 21/12332 動作確認、古い入力との対応 0 件。
 - `test-fixes-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:06:57.329802+00:00` / 11/12332 動作確認、古い入力との対応 0 件。
 - `test-fixes-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:06:57.329805+00:00` / 11/12332 動作確認、古い入力との対応 0 件。
@@ -405,7 +350,6 @@
 - `test-issues-113-120-dependent-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:17:09.430691+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `test-side-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T22:19:56.029070+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `test-side-fixes-20261202-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T12:49:43.548479+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
-- `test-side-fixes-20261206-ghost.json`: `private build baf6278d2f31` / `2026-12-05T18:46:28.381345+00:00` / 9/12332 動作確認、古い入力との対応 0 件。
 - `test-side-fixes-20261206-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-05T18:46:28.481812+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `triggered-typed-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T18:58:33.750729+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `unconfirmed-20261230-verilator5.052-seed1.json`: `Verilator 5.052 2026-09-05 rev v5.052` / `2026-12-30T02:23:50.142238+00:00` / 159/12332 動作確認、古い入力との対応 0 件。
@@ -415,49 +359,33 @@
 - `unpacked-union-c-layout-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:24.952443+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `uvm-standalone-20261123-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T14:14:24.163875+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `uvm-sv-repro-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:47:17.750647+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vector-bits-empty-config-20261205-ghost.json`: `private build bab5ba40edd9` / `2026-12-04T21:28:00.095963+00:00` / 0/12332 動作確認、古い入力との対応 4 件。
 - `vector-bits-empty-config-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-04T21:27:28.302334+00:00` / 2/12332 動作確認、古い入力との対応 4 件。
 - `vector-net-access-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:29:09.154423+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
 - `vifsense-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:58:01.691798+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `virtual-sensitivity-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:26:04.629875+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-checkpoint-phases-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:40:14.129882+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
-- `vpi-compatibility-scope-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:35:24.043129+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
 - `vpi-covered-count-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:17:06.279863+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-delay-ownership-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:31:31.397763+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-dpi-bridge-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:42.348416+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `vpi-expression-traversal-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:28:35.445845+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-frame-start-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:35:25.872031+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-interactive-scope-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:27.090975+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-io-decl-refinement-20261120-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T20:48:30.198207+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-iterator-release-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:43:03.399450+00:00` / 3/12332 動作確認、古い入力との対応 0 件。
-- `vpi-legacy-1364v1995-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.552996+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `vpi-legacy-1364v2001-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.554556+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `vpi-legacy-1364v2005-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.555458+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `vpi-legacy-1800v2005-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.556316+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-legacy-1800v2009-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.557204+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-legacy-1800v2023-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:33:37.558574+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-legacy-applicability-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:13:35.544322+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-live-handle-release-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T11:26:18.899826+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `vpi-loads-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-29T22:44:52.308348+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `vpi-loads-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-29T22:44:51.998924+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-loads-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:44:52.183592+00:00` / 4/12332 動作確認、古い入力との対応 0 件。
 - `vpi-loads-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:44:52.060399+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-loads-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:44:52.080408+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-option-files-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:27.158876+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `vpi-options-and-action-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:55:23.316261+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-program-checkpoint-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T23:05:27.239273+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-reserved-constant-ranges-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:27:13.984562+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
-- `vpi-restart-release-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:26.999442+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-runtime-release-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-29T22:03:03.112774+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-scope-net-bits-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T22:55:46.245101+00:00` / 0/12332 動作確認、古い入力との対応 6 件。
 - `vpi-side-effects-callbacks-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:45:17.245313+00:00` / 1/12332 動作確認、古い入力との対応 4 件。
 - `vpi-subtypes-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T22:44:11.512512+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `vpi-thread-start-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T02:35:25.870616+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `vpi-typespec-expressions-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:22:11.314750+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-vendor-startup-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T09:37:44.237918+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `vpidpi-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T13:04:58.367365+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `waveform-sections-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:13:22.765614+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
-- `waveform-sections-20261230-ghost.json`: `private build 43e935ee35f2` / `2026-12-30T04:35:26.735669+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
 - `waveform-sections-ordinary-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:13:22.958372+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-array-shapes-20261119ab-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T08:03:33.006792+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `wide-bitvector-queries-20261119z-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T07:22:17.840650+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -476,22 +404,14 @@
 - 採用しません: additions2023-20261109-kirimasim-33cee3fa.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: additions2023-20261109-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: additions2023-20261109-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、annex-declarations-20261125-ghost-qualified.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、annex-defparam-20261125-icarus13-qualified.json を集計から除外しました。
-- 採用しません: annex-j-object-loading-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: annex-j-single-object-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: annex-j-single-object-controls-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: annex-n-reference-20261125-ranges-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: annex-n-reference-20261125-signatures-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: annex-sequence-method-20261125-ghost-qualified.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: annex-triggered-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: arithmetic-context-20261119e-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: arithmetic-context-20261119e-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: arithmetic-context-20261119e-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: array-boundaries-20261123-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: array-boundaries-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: array-boundaries-20261123-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: array-boundaries-20261123-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -507,16 +427,13 @@
 - 採用しません: arrayrefs-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: arrayrefs-20261115-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: arrayrefs-20261115-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: artifact-gaps-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: artifact-gaps-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: artifact-gaps-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: artifact-gaps-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: artifact-gaps-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: artifact-gaps-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: assertion-port-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: assertion-port-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: assertion-port-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: assignment-file-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: assignment-file-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: assignment-file-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: assignment-file-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -605,13 +522,9 @@
 - 採用しません: chA-extra-20261028-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: chA-extra-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: chH-extra-20261028-verilator.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: checker-assume-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: checker-assume-20261125-kirimasim022.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: checker-assume-20261125-seed73-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: checker-assume-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: checker-binding-20261216-kirimasim.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: checker-initialization-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: checkpoint-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: checkpoint-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: checkpoint-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: checkpoint-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -620,16 +533,12 @@
 - 採用しません: citation-refinement-icarus.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: citation-refinement-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-collection-20261126-verilator5054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: class-property-initializers-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-property-initializers-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-property-initializers-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-property-initializers-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: class-stream-cycle-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: class-string-containers-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-string-containers-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-string-containers-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-string-containers-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: class-typed-queues-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-typed-queues-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-typed-queues-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: class-typed-queues-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -644,8 +553,6 @@
 - 採用しません: composition-recheck-20261222-kirimasim-cd76fe861.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: composition-recheck-20261222-kirimasim-e7a1e0c8e.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: composition-targets-20261222-kirimasim-e7a1e0c8.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: config-expansion-20261126-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: constant-function-ports-20261123-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: constant-function-ports-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: constant-function-ports-20261123-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: constant-function-ports-20261123-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -663,13 +570,8 @@
 - 採用しません: controlled-statement-timing-20261205-kirimasim-c738e43d.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: controlled-statement-timing-20261205-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: controlled-statement-timing-20261205-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: coverage-database-and-scope-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: coverage-database-load-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: coverage-database-set-name-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: coverage-tests-20261029-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: coverage-tests-20261029-verilator.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: coverpoint-warnings-20261203-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: default-times-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: default-times-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: default-times-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: default-times-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -699,69 +601,44 @@
 - 採用しません: division-boundaries-20261119c-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: division-boundaries-20261119c-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: division-boundaries-20261119c-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: domain-boundaries-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: domain-boundaries-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: dpi-chain-escape-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-cxx-boundary-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-cxx-boundary-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: dpi-disabled-values-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-foreign-preconditions-20261125-verilator.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: dpi-function-ack-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: dpi-native-layout-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、dpi-optional-packed-20261125-feature-ghost.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、dpi-optional-packed-20261125-header-ghost.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、dpi-output-initial-20261125-verilator5.052-qualified.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、dpi-output-initial-20261125-verilator5.054-qualified.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、dpi-packed-c3-20261125-feature-ghost.json を集計から除外しました。
-- 採用しません: dpi-packed-c3-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、dpi-packed-c3-20261125-header-ghost.json を集計から除外しました。
-- 採用しません: dpi-packed-storage-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: dpi-portability-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-portability-controls-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-prototype-guard-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-prototype-guard-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、dpi-pure-calls-20261125-ghost-qualified.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、dpi-pure-calls-20261125-verilator5.052-qualified.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、dpi-pure-calls-20261125-verilator5.054-qualified.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、dpi-pure-io-20261125-verilator5.052-qualified.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、dpi-pure-io-20261125-verilator5.054-qualified.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、dpi-shared-binary-20261125-ghost-header.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、dpi-shared-binary-20261125-verilator-header.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、dpi-shared-binary-refreshed-20261204.json を集計から除外しました。
-- 採用しません: dpi-user-keys-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-user-keys-controls-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: dpi-versioned-dependencies-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: dpi-vpi-boundaries-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-vpi-boundaries-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: dpi-vpi-boundaries-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: early-fixed-a622-recheck-20261119ab-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: early-fixed-a622-recheck-20261119ab-run2.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: early-fixed-a622-recheck-20261119ab-run3.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: early-fixed-a622-recheck-20261119ab-run4.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: evcd-finalization-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: expression-gaps-20261023-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: expression-gaps-20261023-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: expression-gaps-20261023-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: expression-roles-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: expression-roles-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: expression-roles-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: extended-gaps-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: extended-gaps-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: extended-gaps-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: extended-gaps-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: extended-gaps-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: extended-gaps-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: external-regressions-20261225-kirimasim-87178d30.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: finish-diagnostic-control-20261204-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: fixture-review-20261218-kirimasim-9559fb63.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: fixture-review-20261218-kirimasim.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: focused-gaps-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: focused-gaps-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: focused-gaps-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: focused-gaps-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: focused-gaps-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: focused-gaps-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: focused-gaps-include-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: focused-gaps-include-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
@@ -769,8 +646,6 @@
 - 採用しません: fourstate-boundaries-20261119d-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: fourstate-boundaries-20261119d-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: fourstate-boundaries-20261119d-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: fsm-transitions-20261125-ghost-qualified.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: fsm-transitions-and-selects-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: fsm-transitions-and-selects-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: full-20261112-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: full-20261112-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
@@ -802,96 +677,9 @@
 - 採用しません: gap9-20261026-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: gap9-20261026-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: gap9-20261026-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-boundary-retest-20261128-after.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-boundary-retest-20261128-before.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-local-20261028.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-local-20261031-strict.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-local-20261031-strict2.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-local-20261031.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-local-20261123-strict-timeout180.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-local-20261123-strict.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-dpi-chain-escape-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-dpi-native-struct-layout-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-dpi-packed-storage-20261203.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-dpi-shared-binary-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-dpi-sv31a-optional-header-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-dpi-sv31a-optional-runtime-20261203.json を集計から除外しました。
-- 採用しません: ghost-runner-earlier-build-8c8387128de7-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-ghost-annex-n-helper-signatures-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-ghost-annex-n-uniform-ranges-20261203.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-ghost-annex-set-expression-20261203.json を集計から除外しました。
-- 採用しません: ghost-runner-ghost-class-stream-cycle-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-ghost-config-expansion-grammar-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-ghost-dpi-object-loading-20261203.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-ghost-dpi-pure-calls-20261203.json を集計から除外しました。
-- 採用しません: ghost-runner-ghost-dpi-versioned-dependencies-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-ghost-evcd-close-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-ghost-fsm-transition-coverage-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-ghost-language-latitude-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-ghost-library-cells-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-ghost-optional-lexical-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-ghost-sequence-method-migration-20261203.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-ghost-stacktrace-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-ghost-verilator-mailbox-bound-domain-20261203.json を集計から除外しました。
-- 採用しません: ghost-runner-ghost-vpi-frame-scope-editions-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-ghost-vpi-thread-start-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-ghost-waveform-sections-20261203.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-public-defparam-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-public-diagnostics-icarus-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-public-diagnostics-verilator-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-public-dpi-output-20261203.json を集計から除外しました。
-- 採用しません: ghost-runner-rebased-inputs-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-revalidation-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-runner-vpi-compatibility-scope-20261203.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-vpi-legacy-applicability-1364v1995-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-vpi-legacy-applicability-1364v2001-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-vpi-legacy-applicability-1364v2005-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-vpi-legacy-applicability-1800v2005-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-vpi-legacy-applicability-1800v2009-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-runner-vpi-legacy-applicability-1800v2023-20261203.json を集計から除外しました。
-- 採用しません: ghost-setup-dpi-chain-escape-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-dpi-native-struct-layout-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-dpi-packed-storage-20261203.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-dpi-shared-binary-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-dpi-sv31a-optional-header-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-dpi-sv31a-optional-runtime-20261203.json を集計から除外しました。
-- 採用しません: ghost-setup-earlier-build-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-annex-n-helper-signatures-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-annex-n-uniform-ranges-20261203.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-ghost-annex-set-expression-20261203.json を集計から除外しました。
-- 採用しません: ghost-setup-ghost-class-stream-cycle-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-config-expansion-grammar-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-dpi-object-loading-20261203.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-ghost-dpi-pure-calls-20261203.json を集計から除外しました。
-- 採用しません: ghost-setup-ghost-dpi-versioned-dependencies-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-evcd-close-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-fsm-transition-coverage-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-language-latitude-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-library-cells-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-optional-lexical-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-sequence-method-migration-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-stacktrace-20261203.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-ghost-verilator-mailbox-bound-domain-20261203.json を集計から除外しました。
-- 採用しません: ghost-setup-ghost-vpi-frame-scope-editions-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-vpi-thread-start-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: ghost-setup-ghost-waveform-sections-20261203.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-icarus-defparam-source-order-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-icarus-language-diagnostics-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-verilator-dpi-output-initial-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-verilator-language-diagnostics-20261203.json を集計から除外しました。
-- 採用しません: ghost-setup-vpi-compatibility-scope-20261203.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-vpi-legacy-applicability-1364v1995-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-vpi-legacy-applicability-1364v2001-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-vpi-legacy-applicability-1364v2005-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-vpi-legacy-applicability-1800v2005-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-vpi-legacy-applicability-1800v2009-20261203.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、ghost-setup-vpi-legacy-applicability-1800v2023-20261203.json を集計から除外しました。
-- 採用しません: ghost-specialized-setup-20261203.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: handle-equality-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: handle-equality-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: handle-equality-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: handle-equality-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: header-scope-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: header-scope-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: header-scope-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: header-scope-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -901,24 +689,19 @@
 - 採用しません: header-vpi-tests-20261023-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: header-vpi-tests-20261023-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: icarus.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: identifier-1024-isolated-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: identifier-1024-isolated-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: identifier-1024-isolated-20261125-verilator.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: identifier-1024-requalification-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: identifier-1024-requalification-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: inferred-formals-20261223-kirimasim-e7a1e0c8.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: instance-array-ports-20261123-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: instance-array-ports-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: instance-array-ports-20261123-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: instance-array-ports-20261123-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: intcompat-20261114-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: intcompat-20261114-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: intcompat-20261114-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: interface-array-string-methods-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: interface-array-string-methods-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: interface-array-string-methods-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: interface-array-string-methods-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: interface-queue-subroutines-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: interface-queue-subroutines-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: interface-queue-subroutines-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: interface-queue-subroutines-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -944,7 +727,6 @@
 - 採用しません: issues-48-57-20261107-kirimasim-60c26d7c.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: issues-48-57-20261107-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: issues-48-57-20261107-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: issues-76-90-20261122-ghost.json: 古い、未知の、または古いランナーの出身。
 - 検証プロファイルを確認できないか現行版と一致しないため、iterator-release-20261125-icarus13-qualified.json を集計から除外しました。
 - 採用しません: keyword-tests-20261024-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: keyword-tests-20261024-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
@@ -964,490 +746,372 @@
 - 採用しません: kirimasim-solver-setup-e8812898-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: kirimasim-stacktrace-revalidation-20261203.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: kirimasim-vectored-qualification-20261204.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-boundaries-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-boundaries-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-boundaries-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、language-defaults-20261125-ghost.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、language-defaults-20261125-icarus13.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、language-defaults-20261125-verilator5.054.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、language-diagnostics-20261125-ghost.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、language-diagnostics-20261125-icarus13.json を集計から除外しました。
 - 検証プロファイルを確認できないか現行版と一致しないため、language-diagnostics-20261125-verilator5.054.json を集計から除外しました。
-- 採用しません: language-diagnostics-ordinary-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-extension-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-extension-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-extension-directive-20261125-verilator5.054-qualified.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-a-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-a-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-a-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-a-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-aa-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aa-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aa-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aa-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ab-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ab-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ab-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ab-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ac-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ac-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ac-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ac-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ad-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ad-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ad-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ad-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ae-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ae-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ae-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ae-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-af-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-af-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-af-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-af-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ag-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ag-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ag-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ag-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ah-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ah-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ah-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ah-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ai-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ai-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ai-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ai-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-aj-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aj-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aj-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aj-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ak-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ak-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ak-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ak-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-al-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-al-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-al-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-al-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-am-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-am-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-am-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-am-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-an-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-an-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-an-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-an-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ao-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ao-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ao-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ao-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-aq-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aq-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aq-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aq-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-as-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-as-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-as-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-as-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-at-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-at-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-at-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-at-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-aw-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aw-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aw-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-aw-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ax-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ax-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ax-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ax-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ay-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ay-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ay-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ay-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-b-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-b-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-b-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-b-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ba-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ba-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ba-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ba-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bb-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bb-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bb-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bb-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bd-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bd-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bd-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bd-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-be-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-be-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-be-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-be-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bf-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bf-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bf-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bf-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bg-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bg-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bg-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bg-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bh-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bh-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bh-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bh-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bi-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bi-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bi-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bi-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bj-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bj-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bj-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bj-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bk-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bk-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bk-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bk-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bl-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bl-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bl-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bl-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bl-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bl-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bm-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bm-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bm-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bm-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bn-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bn-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bn-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bn-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bn-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bn-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bo-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bo-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bo-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bo-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bo-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bo-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bp-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bp-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bp-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bp-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bq-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bq-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bq-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bq-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-br-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-br-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-br-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-br-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-br-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-br-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bs-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bs-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bs-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bs-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bs-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bs-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bt-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bt-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bt-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bt-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bu-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bu-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bu-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bu-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bv-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bv-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bv-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bv-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bv-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bv-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bw-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bw-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bw-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bw-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bx-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bx-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bx-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bx-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bx-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bx-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-by-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-by-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-by-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-by-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-by-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-by-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-bz-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bz-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bz-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bz-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bz-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-bz-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-c-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-c-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-c-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-c-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cb-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cb-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cb-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cb-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cb-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cb-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cc-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cc-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cc-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cc-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cc-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cc-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ce-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ce-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ce-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ce-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ce-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ce-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ch-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ch-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ch-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ch-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ch-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ch-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ci-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ci-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ci-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ci-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cj-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cj-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cj-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cj-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ck-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ck-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ck-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ck-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cl-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cl-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cl-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cl-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cm-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cm-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cm-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cm-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cn-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cn-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cn-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cn-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cn-includes-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cn-includes-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cn-includes-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cn-includes-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-co-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-co-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-co-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-co-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cp-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cp-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cp-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cp-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cr-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cr-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cr-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cr-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cs-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cs-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cs-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cs-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-ct-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ct-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ct-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-ct-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cu-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cu-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cu-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cu-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cv-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cv-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cv-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cv-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cw-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cw-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cw-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cw-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cx-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cx-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cx-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cx-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cy-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cy-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cy-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cy-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-cz-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cz-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cz-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-cz-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-d-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-d-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-d-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-d-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-da-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-da-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-da-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-da-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-db-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-db-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-db-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-db-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-dc-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dc-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dc-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dc-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-dd-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dd-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dd-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dd-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-de-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-de-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-de-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-de-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-df-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-df-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-df-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-df-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-dg-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dg-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dg-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dg-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-di-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-di-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-di-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-di-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-dj-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dj-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dj-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dj-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-dl-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dl-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dl-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dl-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-dm-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dm-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dm-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dm-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-dn-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dn-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dn-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dn-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-do-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-do-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-do-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-do-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-dp-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dp-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dp-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-dp-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-e-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-e-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-e-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-e-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-f-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-f-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-f-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-f-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-g-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-g-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-g-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-g-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-h-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-h-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-h-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-h-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-j-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-j-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-j-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-j-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-k-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-k-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-k-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-k-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-l-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-l-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-l-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-l-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-m-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-m-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-m-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-m-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-n-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-n-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-n-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-n-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-o-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-o-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-o-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-o-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-p-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-p-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-p-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-p-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-q-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-q-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-q-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-q-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-r-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-r-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-r-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-r-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-s-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-s-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-s-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-s-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-t-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-t-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-t-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-t-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-u-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-u-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-u-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-u-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-v-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-v-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-v-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-v-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-w-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-w-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-w-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-w-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-x-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-x-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-x-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-x-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-y-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-y-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-y-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-y-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-gaps-z-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-z-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-z-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-gaps-z-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-latitude-20261125-ghost-qualified.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: language-latitude-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-latitude-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: language-latitude-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: legal-strength-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: legal-strength-20261202-kirimasim-91df496c.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: legal-strength-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: legal-strength-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: library-cell-categories-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: library-cell-categories-20261201-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: library-database-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: library-include-refresh-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: library-map-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: library-map-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: library-map-20261125-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: library-map-20261125-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、mailbox-bound-domain-20261126-ghost-verilator.json を集計から除外しました。
 - 採用しません: managed-storage-20261126-verilator5054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run2.json: 古い、未知の、または古いランナーの出身。
@@ -1455,13 +1119,11 @@
 - 採用しません: memory-file-boundaries-20261119k-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: memory-file-boundaries-20261119k-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: memory-file-boundaries-20261119k-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: namespace-vpi-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: namespace-vpi-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: namespace-vpi-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: namespace-vpi-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: namespace-vpi-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: namespace-vpi-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: narrow-priority-scoped-controls-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: narrow-priority-scoped-controls-20261202-kirimasim-4133d0df.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: nba-boundaries-20261119h-kirimasim-441dddbd0fcd-run2.json: 古い、未知の、または古いランナーの出身。
@@ -1476,7 +1138,6 @@
 - 採用しません: negative-power-controls-20261119l-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: negative-power-controls-20261119l-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: negative-timing-categories-20261216-kirimasim.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: negative-timing-oracles-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: negative-timing-oracles-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: negative-timing-oracles-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: nightly-suite-corrections-20261027-icarus13.json: 古い、未知の、または古いランナーの出身。
@@ -1485,7 +1146,6 @@
 - 採用しません: nightly-suite-corrections-20261027-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: null-instance-access-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: null-instance-access-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: optional-lexical-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: optional-lexical-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: oracle-refinement-20261025-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: oracle-refinement-20261025-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
@@ -1502,15 +1162,12 @@
 - 採用しません: p10-refinement-20261026-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: p10-refinement-20261026-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: p10-refinement-20261026-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: package-imports-20261123-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-imports-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-imports-20261123-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-imports-20261123-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: package-initializers-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-initializers-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-initializers-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-initializers-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: package-structure-dynamic-members-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-structure-dynamic-members-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-structure-dynamic-members-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: package-structure-dynamic-members-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1530,7 +1187,6 @@
 - 採用しません: packed-read-controls-20261119w-kirimasim-a6222f0656d4-run4.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: packed-read-controls-20261119w-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: packed-read-controls-20261119w-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: pattern-subroutine-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: pattern-subroutine-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: pattern-subroutine-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: pinned-recheck-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
@@ -1543,46 +1199,28 @@
 - 採用しません: power-boundaries-20261119f-kirimasim-441dddbd0fcd-run4.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: power-boundaries-20261119f-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: power-boundaries-20261119f-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: pragma-reset-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: pragma-reset-controls-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: preprocessor-effects-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: preprocessor-effects-20261125-verilator5.054-qualified.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: preprocessor-effects-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: preprocessor-refresh-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: preprocessor-refresh-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: preprocessor-refresh-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: preprocessor-refresh-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: primitives-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: primitives-20261115-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: primitives-20261115-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: product-constraints-20261123-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: product-constraints-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: product-constraints-20261123-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: product-constraints-20261123-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: protect-author-digests-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-author-digests-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: protect-block-boundaries-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-block-boundaries-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: protect-cipher-methods-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-cipher-methods-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: protect-digests-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-digests-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: protect-encodings-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-encodings-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: protect-encryption-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: protect-licenses-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-licenses-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: protect-multiple-recipients-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-multiple-recipients-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: protect-nested-decryption-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-nested-decryption-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: protect-openpgp-methods-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-openpgp-methods-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: protect-pragma-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: protect-public-keys-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-public-keys-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: protect-state-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: protect-table-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: protect-table-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: quality-20261027-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: quality-20261027-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1591,11 +1229,9 @@
 - 採用しません: quality-persim-20261027-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: quality-vpi-20261027-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: quality-vpi-20261027-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: real-negative-zero-20261201-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: real-negative-zero-20261201-kirimasim-9d87e712.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: real-negative-zero-20261201-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: real-negative-zero-20261201-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: real-zero-static-20261201-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: real-zero-static-20261201-kirimasim-9d87e712.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: real-zero-static-20261201-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: real-zero-static-20261201-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1603,7 +1239,6 @@
 - 採用しません: recrem-boundary-20261216-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: refresh-20261027-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: refresh-20261027-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: regex-order-callback-relations-20261130-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: regex-refinement-20261025-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: regex-refinement-20261025-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: regex-refinement-20261025-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1631,32 +1266,30 @@
 - 採用しません: reqgap8-20261120-kirimasim-a6222f06.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: reqgap8-20261120-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: reqgap8-20261120-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: resolver-history-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: resolver-history-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: resolver-history-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: rng-scheduling-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: rng-scheduling-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: rng-scheduling-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、runner-public-defparam-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、runner-public-diagnostics-icarus-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、runner-public-diagnostics-verilator-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、runner-public-dpi-output-20261203.json を集計から除外しました。
 - 採用しません: runtime-errors-20261112-kirimasim-7de185f7.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: runtime-errors-20261112-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: runtime-errors-20261112-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sdf-fixture-controls-20261216-kirimasim-2fc029a5.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sdf-fixture-controls-20261216-kirimasim.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、sdf-pulse-option-reference-20261216-ghost.json を集計から除外しました。
-- 採用しません: side-effects-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
+- 検証プロファイルを確認できないか現行版と一致しないため、setup-icarus-defparam-source-order-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、setup-icarus-language-diagnostics-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、setup-verilator-dpi-output-initial-20261203.json を集計から除外しました。
+- 検証プロファイルを確認できないか現行版と一致しないため、setup-verilator-language-diagnostics-20261203.json を集計から除外しました。
 - 採用しません: side-effects-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: side-effects-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: single-pass-library-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: single-pass-library-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: single-pass-library-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、soft-distribution-20261125-ghost-qualified.json を集計から除外しました。
-- 採用しません: source-default-refresh-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: source-default-refresh-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: source-default-refresh-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: source-default-refresh-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: stacktrace-20261203-ghost.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、stacktrace-coverage-20261125-ghost.json を集計から除外しました。
-- 採用しません: static-locals-interface-methods-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: static-locals-interface-methods-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: static-locals-interface-methods-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: static-locals-interface-methods-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1669,13 +1302,11 @@
 - 採用しません: strength-events-20261115-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: strength-events-20261115-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: strength-events-20261115-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: string-element-methods-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: string-element-methods-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: subroutine-citation-refinement-20261023-icarus.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: subroutine-citation-refinement-20261023-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: subroutine-citation-refinement-20261023-verilator.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: subroutine-initialization-group-20261023-icarus13.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: sv-policy-boundaries-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sv-policy-boundaries-20261125-kirimasim0.2.1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sv-policy-boundaries-20261125-verilator5.054-qualified.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sv-policy-boundaries-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
@@ -1685,14 +1316,11 @@
 - 採用しません: sva-m3-corrections-20261026-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sva-m3-corrections-20261026-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: sva-m3-corrections-20261026-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: target-gaps-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: target-gaps-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: target-gaps-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: target-gaps-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: target-gaps-20261124-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: target-gaps-20261124-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: target-gaps-udp-targets-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: task-dpi-linkage-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: task-dpi-linkage-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: task-dpi-linkage-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: task-dpi-linkage-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1702,7 +1330,6 @@
 - 採用しません: test-fix-20261113-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fix-20261113-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fix-20261223-kirimasim-e7a1e0c8.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: test-fixes-20261031-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261031-icarus-include.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261031-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261031-verilator-include.json: 古い、未知の、または古いランナーの出身。
@@ -1713,35 +1340,27 @@
 - 採用しません: test-fixes-20261112-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261226-kirimasim-3776daf6.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-fixes-20261227-kirimasim-73b756fc.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: test-issues-113-120-20261203-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-issues-113-120-20261203-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-issues-113-120-20261203-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: test-side-20261201-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-20261201-kirimasim-9d87e712.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-20261201-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-20261201-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: test-side-fixes-20261120-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-fixes-20261120-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-fixes-20261120-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: test-side-fixes-20261120b-ghost-strict.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: test-side-fixes-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-fixes-20261202-kirimasim-91df496c.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-fixes-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-fixes-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-fixes-20261206-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: test-side-fixes-20261206-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: triggered-typed-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: triggered-typed-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: triggered-typed-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: triggered-typed-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: triggered-typed-20261125-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: triggered-typed-20261125-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: unpacked-union-c-layout-20261127-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: uvm-standalone-20261123-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: uvm-standalone-20261123-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: uvm-standalone-20261123-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: uvm-standalone-20261123-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: uvm-sv-repro-20261124-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: uvm-sv-repro-20261124-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: uvm-sv-repro-20261124-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: uvm-sv-repro-20261124-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1750,77 +1369,40 @@
 - 採用しません: vector-bits-empty-config-20261205-kirimasim-402f217b.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vector-bits-empty-config-20261205-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vector-bits-empty-config-20261205-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vector-net-access-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vector-net-access-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vector-net-access-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: verilator.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vif-subroutine-calls-20261202-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vif-subroutine-calls-20261202-kirimasim-78813921.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vif-subroutine-calls-20261202-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vif-subroutine-calls-20261202-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vifsense-20261114-kirimasim-77c27531.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vifsense-20261114-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vifsense-20261114-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: virtual-sensitivity-20261126-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: virtual-sensitivity-20261126-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: virtual-sensitivity-20261126-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-action-feature-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-callback-relationships-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-checkpoint-counts-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-checkpoint-phases-20261125-ghost-strict.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-checkpoint-phases-20261125-kirimasim.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-checkpoint-phases-20261125-verilator5.052-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-checkpoint-phases-20261125-verilator5.052-seed73.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-checkpoint-phases-20261125-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-checkpoint-phases-20261125-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-compatibility-scope-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-constant-ranges-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-constant-ranges-20261125-verilator.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-covered-count-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-covered-count-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-delay-ownership-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-delay-ownership-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-delay-ownership-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-diagram-access-20261127-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-dpi-bridge-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-dpi-bridge-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-expression-traversal-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-expression-traversal-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-frame-editions-20261126-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-frame-validity-20261126-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-interactive-scope-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-io-decl-refinement-20261120-kirimasim-a6222f06.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-io-decl-refinement-20261120-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-io-decl-refinement-20261120-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、vpi-legacy-applicability-20261125-1364v1995-ghost.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、vpi-legacy-applicability-20261125-1364v2001-ghost.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、vpi-legacy-applicability-20261125-1364v2005-ghost.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、vpi-legacy-applicability-20261125-1800v2005-ghost.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、vpi-legacy-applicability-20261125-1800v2009-ghost.json を集計から除外しました。
-- 検証プロファイルを確認できないか現行版と一致しないため、vpi-legacy-applicability-20261125-1800v2023-ghost.json を集計から除外しました。
-- 採用しません: vpi-legacy-applicability-20261125-ghost-default.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-legacy-applicability-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-mode-selection-controls-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-options-and-action-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-options-and-action-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-other-transient-20261127-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-program-checkpoint-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-program-ports-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 検証プロファイルを確認できないか現行版と一致しないため、vpi-restart-release-20261127-ghost-strict.json を集計から除外しました。
-- 採用しません: vpi-runtime-release-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-scope-net-bits-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-scope-net-bits-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-side-effects-callbacks-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-side-effects-callbacks-20261125-verilator5.052.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-side-effects-callbacks-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-size-callback-20261203-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-start-callbacks-20261125-frame-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-start-callbacks-20261125-thread-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-subtypes-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-subtypes-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-typespec-expressions-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpi-typespec-expressions-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: vpi-vlog-options-20261125-ghost-qualified.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpidpi-20261114-kirimasim-d1d8a178.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpidpi-20261114-verilator5.054-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: vpidpi-20261114-verilator5.054-seed73.json: 古い、未知の、または古いランナーの出身。
@@ -1848,8 +1430,6 @@
 - 採用しません: wave8-20261027-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wave8-20261027-verilator-seed1.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: wave8-20261027-verilator-seed73.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: waveform-sections-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
-- 採用しません: waveform-sections-ordinary-20261125-ghost.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: waveform-sections-ordinary-20261125-verilator5.054.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: weak-chapters-20261109-icarus13.json: 古い、未知の、または古いランナーの出身。
 - 採用しません: weak-chapters-20261109-kirimasim-33cee3fa.json: 古い、未知の、または古いランナーの出身。
@@ -2834,7 +2414,7 @@ SystemVerilog ソース定義にモジュールインスタンスがどのよう
 
 ### SV2023-3.10-EXTRACT-LIBRARY-CELL-CATEGORIES
 
-`3.10` / `normal` / 実行確認あり
+`3.10` / `normal` / テスト対応あり・実行未確認
 
 ライブラリはモジュール、インタフェース、プログラム、チェッカ、プリミティブ、パッケージ、およびコンフィギュレーションを収集する。
 
@@ -2966,7 +2546,7 @@ SystemVerilog ソース定義にモジュールインスタンスがどのよう
 
 ### SV2023-3.12-EXTRACT-COMBINED-PHASES
 
-`3.12` / `normal` / 実行確認あり
+`3.12` / `normal` / テスト対応あり・実行未確認
 
 実装は、既定の結果を保持しながら、編集とエラボレーションの段階を組み合わせることができる。
 
@@ -4618,7 +4198,7 @@ NBAを通して反応性を排出し、他の領域に戻る。
 
 ### SV2023-4.7-EXTRACT-PROCEDURAL-INTERLEAVING
 
-`4.7` / `normal` / 実行確認あり
+`4.7` / `normal` / テスト対応あり・実行未確認
 
 シミュレータは部分的に評価された手続きイベントを停止し、明示的な時間制御命令なしにも他のプロセスをインターレーブすることができる。
 
@@ -6203,7 +5783,7 @@ integerまたは固定点数値部分とfs／ps／ns／us／ms／sの1つを使�
 
 ### SV2023-5.9-EXTRACT-RAW-NONPRINTABLE-LATITUDE
 
-`5.9` / `normal` / 実行確認あり
+`5.9` / `normal` / テスト対応あり・実行未確認
 
 文字列リテラルにおける非印刷可能な生のエコーなしの ASCII のサポートは実装依存である。
 
@@ -6527,7 +6107,7 @@ bit ASCII符号化に基づく整数／文字列リテラル演算子規則に�
 
 ### SV2023-5.9.1-EXTRACT-OCTAL-ESCAPE-RANGE-LATITUDE
 
-`5.9.1` / `normal` / 実行確認あり
+`5.9.1` / `normal` / テスト対応あり・実行未確認
 
 実装は、文字数が八進数 377 を超える八進数文字列エスクープに対してエラーを報告する。
 
@@ -6828,7 +6408,7 @@ bit 1 の値を持つ属性は、その属性に対して明示的な値を持�
 
 ### SV2023-5.12-EXTRACT-ATTRIBUTE-EXPRESSION-TYPE
 
-`5.12` / `normal` / 実行確認あり
+`5.12` / `normal` / テスト対応あり・実行未確認
 
 値を持つ属性はその値式のタイプを持つ。
 
@@ -7579,7 +7159,7 @@ refポートはrefポートルールの下でポート境界を越えて可変�
 
 ### SV2023-6.5-EXTRACT-VARIABLE-STRENGTH-WARNING
 
-`6.5` / `normal` / 実行確認あり
+`6.5` / `normal` / テスト対応あり・実行未確認
 
 0/1／xの強さや高インピーダンス以外の強さを供給するとき、変数の連続ドライバが警告される。
 
@@ -8925,7 +8505,7 @@ supply0とsupply1 logicはそれぞれの固定値を供給強度でモデル化
 
 ### SV2023-6.6.7-EXTRACT-DATA-FIXED-UNPACKED
 
-`6.6.7` / `normal` / 実行確認あり
+`6.6.7` / `normal` / テスト対応あり・実行未確認
 
 unpacked配列／構造／共用体を用いたユーザー定義ネットタイプは、要素型がユーザーネットタイプの有効性を再帰的に満たす。
 
@@ -14136,7 +13716,7 @@ localparam 値式は specparams を含めません。
 
 ### SV2023-6.20.5-EXTRACT-PARAMETER-OVERRIDE-MECHANISMS
 
-`6.20.5` / `normal` / 実行確認あり
+`6.20.5` / `normal` / テスト対応あり・実行未確認
 
 一般的なオバーライド可能パラメータはdefparamまたは23.10以下のインスタンスパラメータ値を使用しますが、スペックパラメータはSDFを使用します。
 
@@ -16539,7 +16119,7 @@ packedタグは最も有意な端を占め、各メンバ値は最も無意味�
 
 ### SV2023-7.3.2-EXTRACT-TAGGED-UNDEFINED-GAP
 
-`7.3.2` / `normal` / 実行確認あり
+`7.3.2` / `normal` / テスト対応あり・実行未確認
 
 タグと選択したメンバの間のパッケージビットは定義されていません。意味のあるタグだけを残します
 
@@ -19634,7 +19214,7 @@ with 条件を指定しないと反復引数を指定できない。
 
 ### SV2023-7.12-EXTRACT-SIDE-EFFECT-LATITUDE
 
-`7.12` / `normal` / 実行確認あり
+`7.12` / `normal` / テスト対応あり・実行未確認
 
 副作用を含む式型Aは予測不能な結果をもつ可能性がある。テストは 1つのトラヴァース依存効果の順序を 要求できない
 
@@ -20929,7 +20509,7 @@ new は関数でありブロックできないので、コンストラクタの�
 
 ### SV2023-8.7-EXTRACT-PREINITIALIZATION-UNDEFINED
 
-`8.7` / `normal` / 実行確認あり
+`8.7` / `normal` / テスト対応あり・実行未確認
 
 クラスのプロパティ値は、必要な初期化の前に定義されていない。
 
@@ -24878,7 +24458,7 @@ posedge / negedgeイベントはスカラーz‐z遷移では生じない。
 
 ### SV2023-9.4.2-EXTRACT-EXTRA-REEVALUATION-LATITUDE
 
-`9.4.2` / `normal` / 実行確認あり
+`9.4.2` / `normal` / テスト対応あり・実行未確認
 
 また、そのツールは、そのメソッド／関数で参照されていない部品／サイズの変更に対してイベント式を再評価することもできる。
 
@@ -25468,7 +25048,7 @@ output/inout 引数の結果、非ブロッキングの待ち受けの代入、�
 
 ### SV2023-9.6.2-EXTRACT-FUNCTION-DISABLE-CALLER-UNDEFINED
 
-`9.6.2` / `normal` / 実行確認あり
+`9.6.2` / `normal` / テスト対応あり・実行未確認
 
 呼び出しブロック／タスクを無効にする関数は、決定論的オラクルに適さない、定義されていない挙動を示す。
 
@@ -27392,7 +26972,7 @@ LHSパターン式は位置的で、bitストリームメンバの代入を用�
 
 ### SV2023-10.9.1-EXTRACT-PATTERN-SIDE-EFFECT-COUNT
 
-`10.9.1` / `normal` / 実行確認あり
+`10.9.1` / `normal` / テスト対応あり・実行未確認
 
 タイプキー、デフォルトキー、複製によって使用されるサイドエフェクト式の評価数は定義されていない。
 
@@ -27574,7 +27154,7 @@ unpacked配列要素を含む構造要素を再帰的なマッチング規則に
 
 ### SV2023-10.9.2-EXTRACT-STRUCT-SIDE-EFFECT-COUNT
 
-`10.9.2` / `normal` / 実行確認あり
+`10.9.2` / `normal` / テスト対応あり・実行未確認
 
 側面効果型キー／デフォルト／複製式の評価数は定義されていない。
 
@@ -27881,7 +27461,7 @@ unpacked連結は、その項目が自己決定型を必要とするため、他
 
 ### SV2023-10.11-EXTRACT-ELABORATION-ALIAS
 
-`10.11` / `normal` / 実行確認あり
+`10.11` / `normal` / テスト対応あり・実行未確認
 
 また、エリアシングは、処理時に起こり、無効化できず、他の命令の構文挙動を変えない。
 
@@ -32360,7 +31940,7 @@ unpacked 配列は要素ごとに再帰的にストリーミングされる：�
 
 ### SV2023-11.4.14.1-EXTRACT-OBJECT-CYCLE-UNDEFINED
 
-`11.4.14.1` / `normal` / 実行確認あり
+`11.4.14.1` / `normal` / テスト対応あり・実行未確認
 
 サイクルを持つオブジェクトグラフをストリーミングすると、結果が定義されず、エラーが発生する。
 
@@ -33649,7 +33229,7 @@ bitは幅を拡張すると複製される。
 
 ### SV2023-11.9-EXTRACT-TAGGED-DEFAULT-UNDEFINED
 
-`11.9` / `normal` / 実行確認あり
+`11.9` / `normal` / テスト対応あり・実行未確認
 
 初期化されていないタグ共用体値は、そのタグビットを含めて定義されていない。
 
@@ -34165,7 +33745,7 @@ if式のテストは、その式をゼロに等しくないとテストすると
 
 ### SV2023-12.4.2-EXTRACT-AFTER-VIOLATION-LATITUDE
 
-`12.4.2` / `normal` / 実行確認あり
+`12.4.2` / `normal` / テスト対応あり・実行未確認
 
 重なりを検出した後、評価を停止する。1つの評価順序で十分で 副作用が結果を非決定的にする
 
@@ -34250,7 +33830,7 @@ unique0はノーマッチ違反を報告しない。
 
 ### SV2023-12.4.2-EXTRACT-UNIQUENESS-CONTRACT
 
-`12.4.2` / `normal` / 実行確認あり
+`12.4.2` / `normal` / テスト対応あり・実行未確認
 
 unique0 は相互排除条件を指定し、並列条件評価を可能にする。
 
@@ -34590,7 +34170,7 @@ priority／uniqueは、default項目でcaseを補わない限り、一致がな�
 
 ### SV2023-12.5.3-EXTRACT-CASE-OVERLAP-STOP
 
-`12.5.3` / `normal` / 実行確認あり
+`12.5.3` / `normal` / テスト対応あり・実行未確認
 
 重複が見つかった後、さらなる評価は任意で、1つの順序付けで十分であり、項目発現副作用は非決定的である。
 
@@ -36340,7 +35920,7 @@ automatic 関数は再入可能である: 再帰的な呼び出しや並行す�
 
 ### SV2023-13.4.3-EXTRACT-DEFPARAM-UNDEFINED
 
-`13.4.3` / `normal` / 実行確認あり
+`13.4.3` / `normal` / テスト対応あり・実行未確認
 
 defparam に影響される値に直接または間接的に依存する定数呼び出しは、不定の結果をもたらし、誤りまたは不定の返り値をもたらす可能性がある。
 
@@ -36839,7 +36419,7 @@ ref static の仮引数には、自動変数、動的サイズの配列変数の
 
 ### SV2023-13.5.2-EXTRACT-REF-STATIC-AUTOMATIC-CONTEXTS
 
-`13.5.2` / `normal` / 実行確認あり
+`13.5.2` / `normal` / テスト対応あり・実行未確認
 
 ref static の仮引数は、自動変数に禁じられた文脈で使える。
 
@@ -37077,7 +36657,7 @@ DPIのインポート外国サブルートをSVのサブルートと呼び、SV�
 
 ### SV2023-14.3-EXTRACT-CLOCKING-GRAMMAR
 
-`14.3` / `normal` / 実行確認あり
+`14.3` / `normal` / テスト対応あり・実行未確認
 
 クロック文法は、デフォルトまたはグローバル形式、クロッキングイベント、オプション識別子／閉じる名前、デフォルトスキュー、方向信号代入、アサーション宣言をサポートする。スキューがエッジや遅延構文を使う。
 
@@ -37201,7 +36781,7 @@ DPIのインポート外国サブルートをSVのサブルートと呼び、SV�
 
 ### SV2023-14.3-EXTRACT-SKEW-DIRECTIONS
 
-`14.3` / `normal` / 実行確認あり
+`14.3` / `normal` / テスト対応あり・実行未確認
 
 入力スキューはクロック前の時間を表し、出力スキューはその後の時間を表す。許容エッジスキューとデフォルトスキュー項目はクロック文法に従います。
 
@@ -38356,7 +37936,7 @@ Semaphore try_getは鍵を待たない。
 
 ### SV2023-15.4.1-EXTRACT-NEGATIVE-BOUND-ILLEGAL
 
-`15.4.1` / `error` / 実行確認あり
+`15.4.1` / `error` / テスト対応あり・実行未確認
 
 負のメールボックス結合は不正であり、不確定な挙動をもつ可能性がある。警告はオプションで テストは 定義された負の容量のキューを必要としない
 
@@ -39136,7 +38716,7 @@ wait_orderは空でないコンマで区切られたイベント識別子リス�
 
 ### SV2023-15.5.5.2-EXTRACT-NULL-WAIT-UNDEFINED
 
-`15.5.5.2` / `normal` / 実行確認あり
+`15.5.5.2` / `normal` / テスト対応あり・実行未確認
 
 実行時に 実行されるプログラムの数を 指定するための 命令です。テストでは 固定された方法で ブロックや返却を要求できない
 
@@ -39768,7 +39348,7 @@ module_common_itemとしての手続きコード外の静的な遅延即時ア�
 
 ### SV2023-16.5-EXTRACT-MULTIPLE-TRANSITIONS
 
-`16.5` / `normal` / 実行確認あり
+`16.5` / `normal` / テスト対応あり・実行未確認
 
 1つのタイムステップで複数回の遷移を行う場合、挙動は定義されない。
 
@@ -39877,7 +39457,7 @@ module_common_itemとしての手続きコード外の静的な遅延即時ア�
 
 ### SV2023-16.5.1-EXTRACT-DEFAULT-METHOD
 
-`16.5.1` / `normal` / 実行確認あり
+`16.5.1` / `normal` / テスト対応あり・実行未確認
 
 標準サンプル値 event.triggered と sequence.triggered /matched は false です。
 
@@ -39889,7 +39469,7 @@ module_common_itemとしての手続きコード外の静的な遅延即時ア�
 
 ### SV2023-16.5.1-EXTRACT-DEFAULT-OTHER
 
-`16.5.1` / `normal` / 実行確認あり
+`16.5.1` / `normal` / テスト対応あり・実行未確認
 
 変数の値が変化すると、その値が変化する変数の値が同じになる。
 
@@ -39913,7 +39493,7 @@ module_common_itemとしての手続きコード外の静的な遅延即時ア�
 
 ### SV2023-16.5.1-EXTRACT-METHOD-CURRENT
 
-`16.5.1` / `normal` / 実行確認あり
+`16.5.1` / `normal` / テスト対応あり・実行未確認
 
 event.triggeredとsequence.triggered／マッチングのサンプル値がその方法の現在の結果である。過去/未来の参照は、対応するtickでその Postponed 値を使用します。
 
@@ -41977,7 +41557,7 @@ withinは、seq1が内部の部分区間にマッチするとき、seq2の区間
 
 ### SV2023-16.9.11-EXTRACT-TRIGGERED
 
-`16.9.11` / `normal` / 実行確認あり
+`16.9.11` / `normal` / テスト対応あり・実行未確認
 
 トリガーはオプションの引数を持つ名前付きのシーケンスインスタンスに適用され、 非空のオペランドの終点に到達したときに、その始点のtickに関係なく、正確に one-bit true を返します。
 
@@ -47373,7 +46953,7 @@ unpacked構造は、そのランダム成分を同時に解くことによりラ
 
 ### SV2023-18.4.1-EXTRACT-REAL-UNIFORM
 
-`18.4.1` / `normal` / 実行確認あり
+`18.4.1` / `normal` / テスト対応あり・実行未確認
 
 実数値のランダム性は、許容範囲内で均一に分布する。
 
@@ -47913,7 +47493,7 @@ randc 変数に対しては適用されません。
 
 ### SV2023-18.5.3-EXTRACT-REAL-SINGLE-WEIGHT
 
-`18.5.3` / `normal` / 実行確認あり
+`18.5.3` / `normal` / テスト対応あり・実行未確認
 
 単一の実数値には:=を使用でき、分布には実数／整数型の項目と実数の許容範囲を混在させられる。
 
@@ -50215,7 +49795,7 @@ $urandom_rangeは18.14.2の下でスレッド安定である。
 
 ### SV2023-18.13.4-EXTRACT-STATE-IMPLEMENTATION
 
-`18.13.4` / `normal` / 実行確認あり
+`18.13.4` / `normal` / テスト対応あり・実行未確認
 
 RNG 状態文字列は実装に依存した長さと形式を持つ。携帯表示は指定されていません。
 
@@ -50240,7 +49820,7 @@ RNG 状態文字列は実装に依存した長さと形式を持つ。携帯表�
 
 ### SV2023-18.13.5-EXTRACT-STATE-FORMAT
 
-`18.13.5` / `normal` / 実行確認あり
+`18.13.5` / `normal` / テスト対応あり・実行未確認
 
 状態長さ／内容／形式は実装依存である。文字列を送信するときに、 get_randstate から得られない文字列や、他の実装から得られた文字列は、定義されていない挙動を示します。
 
@@ -50905,7 +50485,7 @@ productionのスコープは、そのすべての規則とコードブロック�
 
 ### SV2023-18.17.7-EXTRACT-UNGENERATED-RESULT
 
-`18.17.7` / `normal` / 実行確認あり
+`18.17.7` / `normal` / テスト対応あり・実行未確認
 
 読み出しコードブロックの左側にある既に生成されたプロダクションのみが検索可能な返り値を持つ。生成されない生産結果を読み込むと 定義されていない値が得られます
 
@@ -51320,7 +50900,7 @@ covergroup_expression の中で呼び出す関数は、output、inout、また�
 
 ### SV2023-19.5-EXTRACT-GROUP-FUNCTION-CONST-REF
 
-`19.5` / `normal` / 実行確認あり
+`19.5` / `normal` / テスト対応あり・実行未確認
 
 ref の仮引数がすべて const ref である関数は、 covergroup_expression の中で呼び出せる。
 
@@ -52534,7 +52114,7 @@ CrossQueueType は CrossValType の無制限キューです。
 
 ### SV2023-19.6.1.3-EXTRACT-CROSS-TYPE-SCOPE
 
-`19.6.1.3` / `normal` / 実行確認あり
+`19.6.1.3` / `normal` / テスト対応あり・実行未確認
 
 各クロスは、そのスコープ内でのみアクセスできるCrossValTypeとCrossQueueTypeを暗黙的に定義する。
 
@@ -53815,7 +53395,7 @@ coverpoint や条件付きガード式のみで使用され、出力方向はな
 
 ### SV2023-19.9-EXTRACT-LOAD-DATABASE
 
-`19.9` / `normal` / 実行確認あり
+`19.9` / `normal` / テスト対応あり・実行未確認
 
 ファイル名は $load_coverage_db で、そのファイルからすべてのグループタイプの累積的なカバーデータを読み込む。
 
@@ -53839,7 +53419,7 @@ $get_coverage は 0 における実全体群型被覆を返します。100は、
 
 ### SV2023-19.9-EXTRACT-SET-DATABASE-NAME
 
-`19.9` / `normal` / 実行確認あり
+`19.9` / `normal` / テスト対応あり・実行未確認
 
 $set_coverage_db_name（ファイル名）は、エンディングオブラン情報を受け取るデータベースファイルを設定します。
 
@@ -54297,7 +53877,7 @@ $stop / $finish は括弧内の診断式を選択的に受け入れる。引数�
 
 ### SV2023-20.2-EXTRACT-DIAGNOSTICS-TWO
 
-`20.2` / `normal` / 実行確認あり
+`20.2` / `normal` / テスト対応あり・実行未確認
 
 2 CPUレベルではシミュレーション時間／位置とシミュレーションメモリ／時間統計を出力する。
 
@@ -58113,7 +57693,7 @@ $systemは任意の端子コマンド文字列を受け取り、Cのsystem()を�
 
 ### SV2023-20.17.2-EXTRACT-STACKTRACE-CONTEXT
 
-`20.17.2` / `normal` / 実行確認あり
+`20.17.2` / `normal` / テスト対応あり・実行未確認
 
 $stacktraceは呼び出しコンテキストからトップレベルプロセスへフレームを検索し、タスク／関数の使用を許可する。
 
@@ -58125,7 +57705,7 @@ $stacktraceは呼び出しコンテキストからトップレベルプロセス
 
 ### SV2023-20.17.2-EXTRACT-STACKTRACE-RESULT
 
-`20.17.2` / `normal` / 実行確認あり
+`20.17.2` / `normal` / テスト対応あり・実行未確認
 
 スタックトラスはタスクとして呼び出し情報を出力します。関数としては文字列を返します内容は実装に依存します
 
@@ -58133,7 +57713,7 @@ $stacktraceは呼び出しコンテキストからトップレベルプロセス
 
 規定の性質: `implementation_defined`。
 
-- [test_stacktrace_task_and_function_results.sv](../tests/ch20/test_stacktrace_task_and_function_results.sv): 関数呼び出し区間の無出力と非空のstring戻り値を確認し、戻り値を表示した区間とタスク呼び出し区間の両方に実行中のフレームが現れることをGhostの出力から照合する。
+- [test_stacktrace_task_and_function_results.sv](../tests/ch20/test_stacktrace_task_and_function_results.sv): 関数呼び出し中に表示がなく、空でない string が返ることを確認する。返された文字列とタスクが表示するトレースのそれぞれについて現在のフレームを検査する。表示の書式は固定しない。
 
 ### SV2023-21.2.1-EXTRACT-ARGUMENT-ORDER
 
@@ -61629,7 +61209,7 @@ bit のサイズは、var のレコード名、印刷可能な識別子、およ
 
 ### SV2023-21.7.3-EXTRACT-EXTENDED-INHERITANCE
 
-`21.7.3` / `normal` / 実行確認あり
+`21.7.3` / `normal` / テスト対応あり・実行未確認
 
 四状態 VCD ルールと構文は、このサブクラスが明示的に変更しない限り、拡張 VCD に適用される。
 
@@ -61891,7 +61471,7 @@ dumpportsflushはオプションの文字列リテラル/文字列/整数文字�
 
 ### SV2023-21.7.3.6-EXTRACT-PORT-KEYWORDS
 
-`21.7.3.6` / `normal` / 実行確認あり
+`21.7.3.6` / `normal` / テスト対応あり・実行未確認
 
 VCD VCD の拡張一般情報はキーワードで区切られたセクションを使用し、手動かダンパによって挿入可能である。
 
@@ -61904,7 +61484,7 @@ VCD VCD の拡張一般情報はキーワードで区切られたセクション
 
 ### SV2023-21.7.3.6.1-EXTRACT-VCDCLOSE
 
-`21.7.3.6.1` / `normal` / 実行確認あり
+`21.7.3.6.1` / `normal` / テスト対応あり・実行未確認
 
 VCD $end の拡張キーワードは、信号が変化するかどうかに関係なく、ファイル閉じた時の最終シミュレーション時間を記録する。
 
@@ -68407,7 +67987,7 @@ begin_keywords がなければ、実装依存のデフォルトキーワード�
 
 ### SV2023-23.2.2.1-EXTRACT-NONANSI-GRAMMAR
 
-`23.2.2.1` / `normal` / 実行確認あり
+`23.2.2.1` / `normal` / テスト対応あり・実行未確認
 
 非ANSIヘッダはポート参照をボディ方向/タイプ宣言から分離します。定数選択参照を連結する。
 
@@ -68493,7 +68073,7 @@ begin_keywords がなければ、実装依存のデフォルトキーワード�
 
 ### SV2023-23.2.2.2-EXTRACT-ANSI-EXPLICIT-EXPRESSIONS
 
-`23.2.2.2` / `normal` / 実行確認あり
+`23.2.2.2` / `normal` / テスト対応あり・実行未確認
 
 ANSIポートは配列／構造要素、その連結、モジュール、インタフェース、プログラムで宣言された要素の代入パターンを指すことができる。
 
@@ -68559,7 +68139,7 @@ ANSIポート宣言は完全な特性を提供し、その識別子はモジュ�
 
 ### SV2023-23.2.2.2-EXTRACT-ANSI-PORT-GRAMMAR
 
-`23.2.2.2` / `normal` / 実行確認あり
+`23.2.2.2` / `normal` / テスト対応あり・実行未確認
 
 ANSIヘッダはネット、可変、インタフェースポートを次元と共に宣言し、定数初期／デフォルト式を許可し、または任意の方向を持つ明示的に名付けられたポート式を許可する。
 
@@ -68608,7 +68188,7 @@ ANSI ANSI ポート宣言構文を使用する。
 
 ### SV2023-23.2.2.3-EXTRACT-AFTER-EXPLICIT-INFERENCE
 
-`23.2.2.3` / `normal` / 実行確認あり
+`23.2.2.3` / `normal` / テスト対応あり・実行未確認
 
 明示的なポートの直後のポートは省略された方向のみを継承します。タイプはファーストポート推論を使う
 
@@ -68620,7 +68200,7 @@ ANSI ANSI ポート宣言構文を使用する。
 
 ### SV2023-23.2.2.3-EXTRACT-EXPLICIT-PORT-INFERENCE
 
-`23.2.2.3` / `normal` / 実行確認あり
+`23.2.2.3` / `normal` / テスト対応あり・実行未確認
 
 明示的に名前付けられたポートは、タイプや種類ではなく、省略された方向だけを継承し、自己決定式タイプを得る。
 
@@ -69369,7 +68949,7 @@ Refは等価型の連結変数を必要とし、アクセスを階層的な参�
 
 ### SV2023-23.3.3.3-EXTRACT-PORT-TYPE-TIMEZERO
 
-`23.3.3.3` / `normal` / 実行確認あり
+`23.3.3.3` / `normal` / テスト対応あり・実行未確認
 
 ポート／接続データ型の違いが初期の時間ゼロ値変化イベントを引き起こす。
 
@@ -71621,7 +71201,7 @@ ANSIヘッダパッケージのインポートにはパラメータポートリ�
 
 ### SV2023-24.3.1-EXTRACT-PROGRAM-ASSERTION-CLOCK-RECOMMENDATION
 
-`24.3.1` / `normal` / 実行確認あり
+`24.3.1` / `normal` / テスト対応あり・実行未確認
 
 プログラムオブジェクトに対するコンカレントアサーションをクロックすることは推奨されない。
 
@@ -71718,7 +71298,7 @@ NBA におけるプログラムの非ブロック更新は、ReactiveとRe‐Ina
 
 ### SV2023-24.4-EXTRACT-DESIGN-NONDETERMINISM
 
-`24.4` / `normal` / 実行確認あり
+`24.4` / `normal` / テスト対応あり・実行未確認
 
 アクティブイベントは任意の順序で実行され、タイミング制御なしの文は原子イベントを形成することを保証できない。
 
@@ -71792,7 +71372,7 @@ NBA駆動クロックを含む設計イベントに従うプログラム反応�
 
 ### SV2023-24.7-EXTRACT-PROGRAM-EXIT-WARNING
 
-`24.7` / `normal` / 実行確認あり
+`24.7` / `normal` / テスト対応あり・実行未確認
 
 プログラム起源でないエクストコールを無視すると、警告が出る。
 
@@ -79178,7 +78758,7 @@ is =\> は並列接続演算子であり、完全接続演算子は *\> であ�
 
 ### SV2023-30.4.2-EXTRACT-SIMPLE-PATH-GRAMMAR
 
-`30.4.2` / `normal` / 実行確認あり
+`30.4.2` / `normal` / テスト対応あり・実行未確認
 
 単純なパスは、並列単端子または完全なコンマ分離端子リストに遅延を割り当て、極性で注釈する。ターミナルには input/output/inout/interface メンバとオプションの定数 select が含まれます。
 
@@ -81854,7 +81434,7 @@ recremでは、オプションのタイムスタンプ条件が負のチェッ�
 
 ### SV2023-31.4-EXTRACT-CLOCK-CONTROL-CHECK
 
-`31.4` / `normal` / 実行確認あり
+`31.4` / `normal` / テスト対応あり・実行未確認
 
 クロック／制御チェックは、過去のイベント時間をそのチェック特有の限界と比較し、違反を報告する。1信号のチェックでは、両方のイベントをその信号から導きます。
 
@@ -81868,7 +81448,7 @@ recremでは、オプションのタイムスタンプ条件が負のチェッ�
 
 ### SV2023-31.4-EXTRACT-NOCHANGE-THREE-EVENTS
 
-`31.4` / `normal` / 実行確認あり
+`31.4` / `normal` / テスト対応あり・実行未確認
 
 Nochange は2つの遷移の代わりに3つの遷移を使用する。
 
@@ -82528,7 +82108,7 @@ $widthは、異なるシミュレーション時間に基準とデータの遷�
 
 ### SV2023-31.4.6-EXTRACT-DATA
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 変更なしの場合、データタイムスタンプまたはタイムチェックを使用します。
 
@@ -82540,7 +82120,7 @@ $widthは、異なるシミュレーション時間に基準とデータの遷�
 
 ### SV2023-31.4.6-EXTRACT-END
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 ノーチェンジの場合、終端オフセットは一定である。
 
@@ -82552,7 +82132,7 @@ $widthは、異なるシミュレーション時間に基準とデータの遷�
 
 ### SV2023-31.4.6-EXTRACT-NOCHANGE-BOUNDARIES
 
-`31.4.6` / `boundary` / 実行確認あり
+`31.4.6` / `boundary` / テスト対応あり・実行未確認
 
 ノーチェンジは開始 \< 日時 \< 終了のみを報告します。両端点は除外され オフセットがタイムスタンプ/タイムチェックの役割を決定します
 
@@ -82576,7 +82156,7 @@ posedge negedge を許可するが、明示的なエッジ制御リストは許�
 
 ### SV2023-31.4.6-EXTRACT-NOCHANGE-OFFSETS
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 また、正の開始／終了オフセットは、それぞれ、侵害窓を早く／遅く拡大する。負のオフセットは縮小し 両方のゼロは 基準の活性レベル間隔を保持します
 
@@ -82588,7 +82168,7 @@ posedge negedge を許可するが、明示的なエッジ制御リストは許�
 
 ### SV2023-31.4.6-EXTRACT-NOCHANGE-SYNTAX
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 ノーチェンジは、参照、データ、開始オフセット、終了オフセット、およびオプションのノーティファイヤを取る。
 
@@ -82600,7 +82180,7 @@ posedge negedge を許可するが、明示的なエッジ制御リストは許�
 
 ### SV2023-31.4.6-EXTRACT-NOCHANGE-WINDOW
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 ノーチェンジは、先頭と後端の参照端とデータ遷移を用いる。先行参照時間を減らし 始点オフセットを加えて 後行参照時間を増やす
 
@@ -82612,7 +82192,7 @@ posedge negedge を許可するが、明示的なエッジ制御リストは許�
 
 ### SV2023-31.4.6-EXTRACT-NOTIFIER
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 ノーチェンジの場合、オプションのノーティファイヤは変数である。
 
@@ -82624,7 +82204,7 @@ posedge negedge を許可するが、明示的なエッジ制御リストは許�
 
 ### SV2023-31.4.6-EXTRACT-REFERENCE
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 ノーチェンジの場合、参照はエッジトリガタイムスタンプ／タイムチェックである。
 
@@ -82636,7 +82216,7 @@ posedge negedge を許可するが、明示的なエッジ制御リストは許�
 
 ### SV2023-31.4.6-EXTRACT-START
 
-`31.4.6` / `normal` / 実行確認あり
+`31.4.6` / `normal` / テスト対応あり・実行未確認
 
 ノーチェンジの場合、開始オフセットは一定である。
 
@@ -82840,7 +82420,7 @@ zを含むタイミングエッジ遷移を対応するx遷移として扱う。
 
 ### SV2023-31.6-EXTRACT-NOTIFIER-POSITION-TEXT
 
-`31.6` / `boundary` / 実行確認あり
+`31.6` / `boundary` / テスト対応あり・実行未確認
 
 ノーティファイアは各タイミングチェックの構文で定義されたノーティファイア位置に渡される：$setup , $hold , $recovery , $removal , $skew , $period , $widthと$nochangeの最後の引数であるが、$setuphold / $recremではオプションのtimestamp_condition , timecheck_condition , delayed_referenceとdelayed_data、$timeskew / $fullskewではオプションのevent_based_flagとremain_active_flagが続く。
 
@@ -83166,7 +82746,7 @@ Skew／fullskew／timeskewは内部遅延タイミング信号を使用しない
 
 ### SV2023-32.2-EXTRACT-BACKANNOTATION
 
-`32.2` / `normal` / 実行確認あり
+`32.2` / `normal` / テスト対応あり・実行未確認
 
 SDF バックアノテーション更新はパス遅延、スペックパラメータ、タイミング制約、相互接続遅延を指定します。
 
@@ -83214,7 +82794,7 @@ SDF 値のないタイミング値は変化しない。
 
 ### SV2023-32.4-EXTRACT-SDF-SECTION-MAPPING
 
-`32.4` / `normal` / 実行確認あり
+`32.4` / `normal` / テスト対応あり・実行未確認
 
 CELL , DELAYのパス／相互接続伝搬値、TIMINGCHECKの制約、LABELのスペクトルパラメータをマップした。適合する宣言は 置換タイミング値を受け取ります
 
@@ -83540,7 +83120,7 @@ SDF SystemVerilogの条件を省略したタイミングチェックは、それ
 
 ### SV2023-32.4.3-EXTRACT-LABEL-SPECPARAM
 
-`32.4.3` / `normal` / 実行確認あり
+`32.4.3` / `normal` / テスト対応あり・実行未確認
 
 SDF LABELはspecparamを更新し、アノテーションを適用したspecparamを含むすべての式を再評価します。
 
@@ -83602,7 +83182,7 @@ output/inoutモジュールポートから入出力モジュールポートへ�
 
 ### SV2023-32.4.4-EXTRACT-INTERCONNECT-HIERARCHICAL-EFFECT
 
-`32.4.4` / `normal` / 実行確認あり
+`32.4.4` / `normal` / テスト対応あり・実行未確認
 
 階層的な注釈は、方向に応じて接続された上位／下位ポートに影響を与える。ソースからの注釈は 適用される階層方向のすべてのソースポートを表します
 
@@ -83701,7 +83281,7 @@ PORTは、そのネット上のすべてのソースから遅延を伴う既存�
 
 ### SV2023-32.4.4-EXTRACT-UPWARD-INTERCONNECT
 
-`32.4.4` / `normal` / 実行確認あり
+`32.4.4` / `normal` / テスト対応あり・実行未確認
 
 負荷源より上の負荷に対して、負荷遅延は負荷上のポートや負荷上の接続にも適用される。
 
@@ -85368,7 +84948,7 @@ liblist は階層的に継承される順序付けされた検索リストです
 
 規定の性質: `mandatory`。
 
-- [test_config_precompiled_cells.sv](../tests/ch33/test_config_precompiled_cells.sv): 同じ構成をソース入力とコンパイル済みセルの入力に使い、Slangが選んだ階層とGhostの出力を、独立した結合とYosysの証明結果に照合し、構成を切り替えると二つの出力が入れ替わることを確認する。
+- [test_config_precompiled_cells.sv](../tests/ch33/test_config_precompiled_cells.sv): 同じ構成をソース入力とコンパイル済みセルから構築し、再利用するセルの二つのインスタンスで指定した子セルが選ばれるかを東西の出力で照合する。コンパイル済みのオブジェクトを用いる経路はソース入力だけでは確認できない。
 
 ### SV2023-33.5.1-EXTRACT-SINGLE-PASS-PERSISTENCE
 
@@ -88340,7 +87920,7 @@ SV 型のみが DPI 境界を越えるということです。外国型インポ
 
 ### SV2023-35.2.2.1-EXTRACT-REPRESENTATION
 
-`35.2.2.1` / `normal` / 実行確認あり
+`35.2.2.1` / `normal` / テスト対応あり・実行未確認
 
 DPI は追加の内部 SV 表現制約を課さない。packed 2／4状態配列と構造レイアウトは実装／プラットフォーム依存的である。
 
@@ -88707,7 +88287,7 @@ OS／プログラム／プロセスオブジェクト、共有メモリ、ソケ
 
 ### SV2023-35.5.2-EXTRACT-PURE-NO-PERSISTENT
 
-`35.5.2` / `normal` / 実行確認あり
+`35.5.2` / `normal` / テスト対応あり・実行未確認
 
 純粋な関数は永続的な大域的／静的データにアクセスしない。
 
@@ -88793,7 +88373,7 @@ pure として指定できるのは、output や inout の仮引数を持たな�
 
 ### SV2023-35.5.3-EXTRACT-CHAIN-UNWIND
 
-`35.5.3` / `normal` / 実行確認あり
+`35.5.3` / `normal` / テスト対応あり・実行未確認
 
 例えば、setjmp／longjmpによるエクスポートコールを通して、通常の返り／巻き戻しを回避すると、不定義な結果が得られる。
 
@@ -89457,7 +89037,7 @@ voidはDPIのimport／exportで許される仮引数型に含まれるが、そ�
 
 ### SV2023-35.5.6-EXTRACT-UNPACKED-STRUCT-LAYOUT
 
-`35.5.6` / `normal` / 実行確認あり
+`35.5.6` / `normal` / テスト対応あり・実行未確認
 
 パッケージ化されていない構造パッケージは実装依存であり、通常C互換である。SV は packed の構造/配列メモリ表現を固定しない。
 
@@ -89836,7 +89416,7 @@ SVタスクは外部コードから呼び出せる。
 
 ### SV2023-35.9-EXTRACT-DISABLE-PROTOCOL-FATAL
 
-`35.9` / `error` / 実行確認あり
+`35.9` / `error` / テスト対応あり・実行未確認
 
 シミュレータは、インポートされたタスクの状態、関数の認証、及び後続のエクスポートコールのないことを確認する必要がある。違反は致命的なシミュレーションエラーを引き起こします
 
@@ -89901,7 +89481,7 @@ SVタスクは外部コードから呼び出せる。
 
 ### SV2023-35.9-EXTRACT-FUNCTION-DISABLE-ACK
 
-`35.9` / `normal` / 実行確認あり
+`35.9` / `normal` / テスト対応あり・実行未確認
 
 関数をインポートするときに、 svAckDisabledState を呼び出す必要があります。
 
@@ -90724,7 +90304,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.11-EXTRACT-ROUTINE-52
 
-`36.11` / `normal` / 実行確認あり
+`36.11` / `normal` / テスト対応あり・実行未確認
 
 表36-1〜36-9は、vpi_put_dataに、アプリケーションが確保したデータの保存を割り当てる。引数、返し値、制約は Clause 38 に従います。
 
@@ -90736,7 +90316,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.11-EXTRACT-ROUTINE-53
 
-`36.11` / `normal` / 実行確認あり
+`36.11` / `normal` / テスト対応あり・実行未確認
 
 表36-1〜36-9は、vpi_get_dataに、アプリケーションが確保して保存したデータの取得を割り当てる。引数、返し値、制約は Clause 38 に従います。
 
@@ -90869,7 +90449,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-10-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiVariablesにvpiReg/vpiRegArrayが含まれることは「あり」である。
 
@@ -90881,7 +90461,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-10-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiVariablesにvpiReg/vpiRegArrayが含まれることは「あり」である。
 
@@ -90941,7 +90521,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-11-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiRegArrayでのvpiRegの反復にほかの変数のオブジェクトが含まれることは「あり」である。
 
@@ -90953,7 +90533,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-11-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiRegArrayでのvpiRegの反復にほかの変数のオブジェクトが含まれることは「あり」である。
 
@@ -91014,7 +90594,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-12-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiRegArrayの反復にほかの変数の配列が含まれることは「あり」である。
 
@@ -91026,7 +90606,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-12-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiRegArrayの反復にほかの変数の配列が含まれることは「あり」である。
 
@@ -91050,7 +90630,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1364-1995
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1364-1995互換でのvpiClassDefnでのvpiInterfaceDeclの反復は「なし、または対象外」である。
 
@@ -91062,7 +90642,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1364-2001
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1364-2001互換でのvpiClassDefnでのvpiInterfaceDeclの反復は「なし、または対象外」である。
 
@@ -91074,7 +90654,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1364-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1364-2005互換でのvpiClassDefnでのvpiInterfaceDeclの反復は「なし、または対象外」である。
 
@@ -91086,7 +90666,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiClassDefnでのvpiInterfaceDeclの反復は「あり」である。
 
@@ -91098,7 +90678,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiClassDefnでのvpiInterfaceDeclの反復は「あり」である。
 
@@ -91122,7 +90702,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1364-1995
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1364-1995互換でのvpiInterfaceDeclの反復がvpiRefObjを返すことは「なし、または対象外」である。
 
@@ -91134,7 +90714,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1364-2001
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1364-2001互換でのvpiInterfaceDeclの反復がvpiRefObjを返すことは「なし、または対象外」である。
 
@@ -91146,7 +90726,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1364-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1364-2005互換でのvpiInterfaceDeclの反復がvpiRefObjを返すことは「なし、または対象外」である。
 
@@ -91158,7 +90738,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiInterfaceDeclの反復がvpiRefObjを返すことは「あり」である。
 
@@ -91170,7 +90750,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiInterfaceDeclの反復がvpiRefObjを返すことは「あり」である。
 
@@ -91231,7 +90811,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-6-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiMemoryのオブジェクトは「なし、または対象外」である。
 
@@ -91243,7 +90823,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-6-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiMemoryのオブジェクトは「なし、または対象外」である。
 
@@ -91304,7 +90884,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-7-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiMemoryWordのオブジェクトは「なし、または対象外」である。
 
@@ -91316,7 +90896,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-7-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiMemoryWordのオブジェクトは「なし、または対象外」である。
 
@@ -91376,7 +90956,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-8-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiIntegerVar/vpiTimeVarの配列のオブジェクトは「なし、または対象外」である。
 
@@ -91388,7 +90968,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-8-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiIntegerVar/vpiTimeVarの配列のオブジェクトは「なし、または対象外」である。
 
@@ -91449,7 +91029,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-9-1800-2005
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2005互換でのvpiRealVarの配列のオブジェクトは「なし、または対象外」である。
 
@@ -91461,7 +91041,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-9-1800-2009
 
-`36.12.1` / `normal` / 実行確認あり
+`36.12.1` / `normal` / テスト対応あり・実行未確認
 
 表36-10では、1800-2009互換でのvpiRealVarの配列のオブジェクトは「なし、または対象外」である。
 
@@ -91667,7 +91247,7 @@ VPI_COMPATIBILITY_VERSION_1800v2012は対応するコンパイル拘束互換性
 
 ### SV2023-36.12.2.1-EXTRACT-MODE-1800V2017
 
-`36.12.2.1` / `normal` / 実行確認あり
+`36.12.2.1` / `normal` / テスト対応あり・実行未確認
 
 VPI_COMPATIBILITY_VERSION_1800v2017は対応するコンパイル拘束互換性バージョンを選択する。
 
@@ -91679,7 +91259,7 @@ VPI_COMPATIBILITY_VERSION_1800v2017は対応するコンパイル拘束互換性
 
 ### SV2023-36.12.2.1-EXTRACT-MODE-1800V2023
 
-`36.12.2.1` / `normal` / 実行確認あり
+`36.12.2.1` / `normal` / テスト対応あり・実行未確認
 
 VPI_COMPATIBILITY_VERSION_1800v2023は対応するコンパイル拘束互換性バージョンを選択する。
 
@@ -91885,7 +91465,7 @@ VPI 互換性モードは、コンパイル制限のないアプリケーショ�
 
 ### SV2023-36.12.3-EXTRACT-UNSUPPORTED-CONSTRUCTS
 
-`36.12.3` / `normal` / 実行確認あり
+`36.12.3` / `normal` / テスト対応あり・実行未確認
 
 設計構造体の相互適合性モードは定義されていない。コンシステンシーチェックの範囲は実装の自由度である。
 
@@ -91897,7 +91477,7 @@ VPI 互換性モードは、コンパイル制限のないアプリケーショ�
 
 ### SV2023-36.12.3-EXTRACT-UPGRADE-RECOMMENDED
 
-`36.12.3` / `normal` / 実行確認あり
+`36.12.3` / `normal` / テスト対応あり・実行未確認
 
 互換性モードを一時的な措置として使い、アプリケーションを最新のVPIバージョンにアップデートする。古いモードは 徐々に廃止されるかもしれません
 
@@ -91909,7 +91489,7 @@ VPI 互換性モードは、コンパイル制限のないアプリケーショ�
 
 ### SV2023-36.12.3-EXTRACT-VERIFY-MODE-SCOPE
 
-`36.12.3` / `normal` / 実行確認あり
+`36.12.3` / `normal` / テスト対応あり・実行未確認
 
 VPI 互換性モードの選択によりサポートされない構造を持つターゲット設計／パーティションがないことをユーザ／プロバイダは確認すべきである。
 
@@ -92273,7 +91853,7 @@ vpi_iterateはvpiIteratorvpi_scanを生成し、1対多関連オブジェクト�
 
 ### SV2023-37.3.2-EXTRACT-ADDITIONAL-TYPE
 
-`37.3.2` / `normal` / 実行確認あり
+`37.3.2` / `normal` / テスト対応あり・実行未確認
 
 適用可能なオブジェクトに対しては、vpiDelayType / vpiNetType / vpiOpType / vpiPrimType / vpiResolvedNetType / vpiTchkTypeはvpi_getを通してintegerサブタイプ定数を、vpi_get_strを通して定数名を返します。
 
@@ -92676,7 +92256,7 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-002
 
-`37.5` / `normal` / 実行確認あり
+`37.5` / `normal` / テスト対応あり・実行未確認
 
 37.5は、moduleからexpressionへの1対1の関係を、タグvpiIndexで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -92688,7 +92268,7 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-003
 
-`37.5` / `normal` / 実行確認あり
+`37.5` / `normal` / テスト対応あり・実行未確認
 
 37.5は、moduleからclocking blockへの1対1の関係を、タグvpiGlobalClockingで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -92700,7 +92280,7 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-004
 
-`37.5` / `normal` / 実行確認あり
+`37.5` / `normal` / テスト対応あり・実行未確認
 
 37.5は、moduleからclocking blockへの1対1の関係を、タグvpiDefaultClockingで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -92712,7 +92292,7 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-005
 
-`37.5` / `normal` / 実行確認あり
+`37.5` / `normal` / テスト対応あり・実行未確認
 
 37.5は、moduleからexpression/distributionへの1対1の関係を、タグvpiDefaultDisableIffで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -93096,7 +92676,7 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-037
 
-`37.5` / `normal` / 実行確認あり
+`37.5` / `normal` / テスト対応あり・実行未確認
 
 37.5は、moduleからalias statementへの1対多の関係を、37.3で導かれるタグなしのアクセス型(alias statement)で定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -93156,7 +92736,7 @@ moduleは、vpiTopModuleをブール値として持つ(最上位モジュール�
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-042
 
-`37.5` / `normal` / 実行確認あり
+`37.5` / `normal` / テスト対応あり・実行未確認
 
 moduleは、vpiDefDecayTimeをintegerとして持つ(既定の減衰時間)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -93168,7 +92748,7 @@ moduleは、vpiDefDecayTimeをintegerとして持つ(既定の減衰時間)。37
 
 ### SV2023-37.5-EXTRACT-MODULE-INDEX
 
-`37.5` / `normal` / 実行確認あり
+`37.5` / `normal` / テスト対応あり・実行未確認
 
 vpiIndex NULL は、モジュールが配列要素である場合、モジュール配列のインデックスを返します。
 
@@ -93796,7 +93376,7 @@ vpiDefFile / vpiDefLineNo は \`line 指令を反映します。
 
 ### SV2023-37.10-EXTRACT-DIAGRAM-001
 
-`37.10` / `normal` / 実行確認あり
+`37.10` / `normal` / テスト対応あり・実行未確認
 
 37.10 VPIのモデルでは、instanceのグループにpackageが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -93808,7 +93388,7 @@ vpiDefFile / vpiDefLineNo は \`line 指令を反映します。
 
 ### SV2023-37.10-EXTRACT-DIAGRAM-002
 
-`37.10` / `normal` / 実行確認あり
+`37.10` / `normal` / テスト対応あり・実行未確認
 
 37.10 VPIのモデルでは、instanceのグループにinterfaceが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -93820,7 +93400,7 @@ vpiDefFile / vpiDefLineNo は \`line 指令を反映します。
 
 ### SV2023-37.10-EXTRACT-DIAGRAM-003
 
-`37.10` / `normal` / 実行確認あり
+`37.10` / `normal` / テスト対応あり・実行未確認
 
 37.10 VPIのモデルでは、instanceのグループにprogramが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -94456,7 +94036,7 @@ vpiDefFile / vpiDefLineNo は \`line 指令を反映します。
 
 ### SV2023-37.10-EXTRACT-DIAGRAM-056
 
-`37.10` / `normal` / 実行確認あり
+`37.10` / `normal` / テスト対応あり・実行未確認
 
 packageは、vpiUnitをブール値として持つ(コンパイル単位かどうか)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -94696,7 +94276,7 @@ instanceは、vpiTopをブール値として持つ(最上位かどうか)。37.3
 
 ### SV2023-37.10-EXTRACT-INSTANCE-FULLNAME
 
-`37.10` / `normal` / 実行確認あり
+`37.10` / `normal` / テスト対応あり・実行未確認
 
 コンパイルユニットオブジェクトのフルネームは $unit :: で始まり、曖昧なものになる場合があります。パッケージ vpiFullName はパッケージ名であり、 ::; で終わるべきです。パッケージのメンバは package-name:: から始まり、パッケージと次のコンポーネントの間に :: が付く。クラス定義を除いて他のセパレータは である。
 
@@ -94732,7 +94312,7 @@ vpiMemory vpiMemory オブジェクトを返すのではなく、配列変数オ
 
 ### SV2023-37.10-EXTRACT-MODULE-ENCLOSURE
 
-`37.10` / `normal` / 実行確認あり
+`37.10` / `normal` / テスト対応あり・実行未確認
 
 vpiModule NULL はモジュールのインスタンスを返します。vpiInstance は常に直近のパッケージ/モジュール/インタフェース/プログラムのインスタンスを返します。
 
@@ -96067,7 +95647,7 @@ IO declarationは、vpiVectorをブール値として持つ(ベクトルかど�
 
 ### SV2023-37.13-EXTRACT-IO-DIRECTION-UNDEFINED
 
-`37.13` / `normal` / 実行確認あり
+`37.13` / `normal` / テスト対応あり・実行未確認
 
 IO 方向は、実際の参照がインタフェース／modport宣言または式が仮想インタフェース変数である参照に対して定義されていない。
 
@@ -96476,7 +96056,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-003
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 37.15は、reference objectからportsへの1対多の関係を、37.3で導かれるタグなしのアクセス型(ports)で定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -96488,7 +96068,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-004
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 37.15は、reference objectからportsへの1対多の関係を、タグvpiPortInstで定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -96500,7 +96080,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-005
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 37.15は、reference objectからinstanceへの1対1の関係を、37.3で導かれるタグなしのアクセス型(instance)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -96512,7 +96092,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-006
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 37.15は、reference objectからtask/functionへの1対1の関係を、37.3で導かれるタグなしのアクセス型(task/function)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -96524,7 +96104,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-007
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 37.15は、reference objectからtypespecへの1対1の関係を、37.3で導かれるタグなしのアクセス型(typespec)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -96572,7 +96152,7 @@ reference objectは、vpiNameを文字列として持つ(参照のローカル�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-011
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 reference objectは、vpiFullNameを文字列として持つ(参照の完全な名前)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -96608,7 +96188,7 @@ reference objectは、vpiDefNameを文字列として持つ(参照する定義�
 
 ### SV2023-37.15-EXTRACT-REF-ACQUISITION
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 参照オブジェクトは、ポート接続、それらを用いた式、またはインスタンス／サブルートニンIO宣言を通して得られる。
 
@@ -96632,7 +96212,7 @@ reference objectは、vpiDefNameを文字列として持つ(参照する定義�
 
 ### SV2023-37.15-EXTRACT-REF-CASES
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 参照オブジェクトは、インスタンス化された実体に対する宣言された参照を表す：ref‐port低接続変数／イベント／イベント配列とそのサブ要素、インタフェース／modportローカルポート宣言とそのnets／変数／イベンツ／イベントアレー、またはrefタスク／function形式とそのサブ要件。
 
@@ -96656,7 +96236,7 @@ vpiDefNameはインタフェースの定義名またはmodポートの名前を�
 
 ### SV2023-37.15-EXTRACT-REF-GENERIC
 
-`37.15` / `normal` / 実行確認あり
+`37.15` / `normal` / テスト対応あり・実行未確認
 
 vpiGeneric vpiUndefined は一般的なインタフェース参照に対してtrueであり、非一般的なインタフェース参照にはfalseであり、その他のすべての参照種類に対してtrueとなる。
 
@@ -105238,7 +104818,7 @@ vpiTchkRefTerm vpiTchkDataTerm はデータイベントを表す。
 
 ### SV2023-37.41-EXTRACT-DIAGRAM-005
 
-`37.41` / `normal` / 実行確認あり
+`37.41` / `normal` / テスト対応あり・実行未確認
 
 37.41は、function callからfunctionへの1対1の関係を、37.3で導かれるタグなしのアクセス型(function)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105250,7 +104830,7 @@ vpiTchkRefTerm vpiTchkDataTerm はデータイベントを表す。
 
 ### SV2023-37.41-EXTRACT-DIAGRAM-006
 
-`37.41` / `normal` / 実行確認あり
+`37.41` / `normal` / テスト対応あり・実行未確認
 
 37.41は、task callからtaskへの1対1の関係を、37.3で導かれるタグなしのアクセス型(task)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105478,7 +105058,7 @@ DPI / DPI-CのインポートはvpiDPIImportAcc エクスポートはvpiDPIExpor
 
 ### SV2023-37.41-EXTRACT-DPI-VERSION-NAME
 
-`37.41` / `normal` / 実行確認あり
+`37.41` / `normal` / テスト対応あり・実行未確認
 
 vpiDPICStr は DPI に対して vpiDPI を、 DPI-C に対してvpiDPIC を返します。vpiDPICIdentifier は C のリンク名を返します。
 
@@ -105539,7 +105119,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-BUILTIN-METHOD-DECLARATION
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 内蔵メソッドの関数呼出しは return NULL vpiFunction であり、内蔵メソッドタスク呼出しは task NULL vpiTask である。
 
@@ -105551,7 +105131,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-001
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42 VPIのモデルでは、task/function callのグループにtask callが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -105563,7 +105143,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-002
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42 VPIのモデルでは、task/function callのグループにfunction callが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -105575,7 +105155,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-003
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42 VPIのモデルでは、task/function callのグループにmethod function callが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -105587,7 +105167,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-004
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42 VPIのモデルでは、task/function callのグループにmethod task callが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -105623,7 +105203,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-007
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、task/function callからscopeへの1対1の関係を、37.3で導かれるタグなしのアクセス型(scope)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105647,7 +105227,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-009
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、task callからtaskへの1対1の関係を、37.3で導かれるタグなしのアクセス型(task)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105659,7 +105239,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-010
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、function callからfunctionへの1対1の関係を、37.3で導かれるタグなしのアクセス型(function)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105671,7 +105251,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-011
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、method function callからfunctionへの1対1の関係を、37.3で導かれるタグなしのアクセス型(function)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105683,7 +105263,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-012
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、method task callからtaskへの1対1の関係を、37.3で導かれるタグなしのアクセス型(task)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105695,7 +105275,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-013
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、method function callからexpressionへの1対1の関係を、タグvpiPrefixで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105707,7 +105287,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-014
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、method function callからexpression/constraintへの1対1の関係を、タグvpiWithで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105719,7 +105299,7 @@ vpiVisibility vpiPublicVis は非メソッドを含む。
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-015
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 method function callは、vpiUserDefnをブール値として持つ(ユーザー定義のメソッドかどうか)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -105731,7 +105311,7 @@ method function callは、vpiUserDefnをブール値として持つ(ユーザー
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-016
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、method task callからexpressionへの1対1の関係を、タグvpiPrefixで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105743,7 +105323,7 @@ method function callは、vpiUserDefnをブール値として持つ(ユーザー
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-017
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 37.42は、method task callからexpression/constraintへの1対1の関係を、タグvpiWithで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -105755,7 +105335,7 @@ method function callは、vpiUserDefnをブール値として持つ(ユーザー
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-018
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 method task callは、vpiUserDefnをブール値として持つ(ユーザー定義のメソッドかどうか)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -105767,7 +105347,7 @@ method task callは、vpiUserDefnをブール値として持つ(ユーザー定�
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-019
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 function callは、vpiFuncTypeをintegerとして持つ(関数の結果の型)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -105803,7 +105383,7 @@ system function callは、vpiFuncTypeをintegerとして持つ(関数の結果�
 
 ### SV2023-37.42-EXTRACT-DIAGRAM-022
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 関数コールは vpi_get_value を通して値の評価をサポートします。
 
@@ -105948,7 +105528,7 @@ vpi_handle（vpiSysTfCall , NULL）を使ってアプリケーションを呼び
 
 ### SV2023-37.42-EXTRACT-METHOD-PREFIX
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 vpiPrefix はメソッド呼び出しを受け取るオブジェクトを返します。
 
@@ -105960,7 +105540,7 @@ vpiPrefix はメソッド呼び出しを受け取るオブジェクトを返し�
 
 ### SV2023-37.42-EXTRACT-METHOD-WITH
 
-`37.42` / `normal` / 実行確認あり
+`37.42` / `normal` / テスト対応あり・実行未確認
 
 vpiWithはランダム化と配列位置決め法でのみ利用可能である。
 
@@ -106310,7 +105890,7 @@ threadは、vpiActiveをブール値として持つ(有効なスレッドかど�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-001
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 37.45は、delay deviceからmoduleへの1対1の関係を、37.3で導かれるタグなしのアクセス型(module)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -106323,7 +105903,7 @@ threadは、vpiActiveをブール値として持つ(有効なスレッドかど�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-002
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 37.45は、delay deviceからinput delay terminalへの1対1の関係を、タグvpiInTermで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -106336,7 +105916,7 @@ threadは、vpiActiveをブール値として持つ(有効なスレッドかど�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-003
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 37.45は、delay deviceからoutput delay terminalへの1対1の関係を、タグvpiOutTermで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -106349,7 +105929,7 @@ threadは、vpiActiveをブール値として持つ(有効なスレッドかど�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-004
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 37.45は、delay terminalからdelay deviceへの1対1の関係を、37.3で導かれるタグなしのアクセス型(delay device)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -106362,7 +105942,7 @@ threadは、vpiActiveをブール値として持つ(有効なスレッドかど�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-005
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 37.45は、input delay terminalからnet driversへの1対多の関係を、タグvpiDriverで定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -106375,7 +105955,7 @@ threadは、vpiActiveをブール値として持つ(有効なスレッドかど�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-006
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 37.45は、output delay terminalからnet loadsへの1対多の関係を、タグvpiLoadで定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -106388,7 +105968,7 @@ threadは、vpiActiveをブール値として持つ(有効なスレッドかど�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-007
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 delay deviceは、vpiDelayTypeをintegerとして持つ(遅延素子の種類)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -106401,7 +105981,7 @@ delay deviceは、vpiDelayTypeをintegerとして持つ(遅延素子の種類)�
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-008
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 delay terminalは、vpiDelayTypeをintegerとして持つ(遅延端子の種類)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -106414,7 +105994,7 @@ delay terminalは、vpiDelayTypeをintegerとして持つ(遅延端子の種類)
 
 ### SV2023-37.45-EXTRACT-DIAGRAM-009
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 vpi_get_value を通して遅延端子値を読み取ることができる。
 
@@ -106427,7 +106007,7 @@ vpi_get_value を通して遅延端子値を読み取ることができる。
 
 ### SV2023-37.45-EXTRACT-INPUT-BEFORE-DELAY
 
-`37.45` / `normal` / 実行確認あり
+`37.45` / `normal` / テスト対応あり・実行未確認
 
 入力遅延‐端子値変化は関連するデバイス遅延に先行する。出力端子の値は その遅延後に変わります
 
@@ -106500,7 +106080,7 @@ vpi_get_value を通して遅延端子値を読み取ることができる。
 
 ### SV2023-37.46-EXTRACT-DIAGRAM-005
 
-`37.46` / `normal` / 実行確認あり
+`37.46` / `normal` / テスト対応あり・実行未確認
 
 37.46 VPIのモデルでは、net driversのグループにdelay terminalが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -106549,7 +106129,7 @@ vpi_get_value を通して遅延端子値を読み取ることができる。
 
 ### SV2023-37.46-EXTRACT-DIAGRAM-009
 
-`37.46` / `normal` / 実行確認あり
+`37.46` / `normal` / テスト対応あり・実行未確認
 
 37.46 VPIのモデルでは、net loadsのグループにdelay terminalが含まれる。グループのプロパティと関係はこのメンバに適用されます。
 
@@ -106815,7 +106395,7 @@ continuous assignment/bitは、vpiStrength1をintegerとして持つ(1の強度)
 
 ### SV2023-37.48-EXTRACT-CLOCKING-DEFAULTS
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 ブロック入出力スキュー関係とエッジ特性はデフォルトを記述する。それはクロックのIO宣言で 個々のIOを記述します
 
@@ -106840,7 +106420,7 @@ IO vpiExpr をクロックすると、その参照式または参照オブジェ
 
 ### SV2023-37.48-EXTRACT-CLOCKING-VIRTUAL-PREFIX
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 仮想インタフェースに直接接頭辞を付けたソースクロックブロック式に対して、vpiPrefixはNULLでない。値がない場合は vpiActual が NULL を返します。
 
@@ -106900,7 +106480,7 @@ IO vpiExpr をクロックすると、その参照式または参照オブジェ
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-005
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 37.48は、clocking blockからinstanceへの1対1の関係を、37.3で導かれるタグなしのアクセス型(instance)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -106984,7 +106564,7 @@ IO vpiExpr をクロックすると、その参照式または参照オブジェ
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-012
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 37.48は、clocking blockからvirtual-interface variableへの1対1の関係を、タグvpiPrefixで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -106996,7 +106576,7 @@ IO vpiExpr をクロックすると、その参照式または参照オブジェ
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-013
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 37.48は、clocking blockからclocking blockへの1対1の関係を、タグvpiActualで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -107008,7 +106588,7 @@ IO vpiExpr をクロックすると、その参照式または参照オブジェ
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-014
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 37.48は、clocking IO declarationからdelay controlへの1対1の関係を、タグvpiInputSkewで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -107020,7 +106600,7 @@ IO vpiExpr をクロックすると、その参照式または参照オブジェ
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-015
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 37.48は、clocking IO declarationからexpressionへの1対1の関係を、タグvpiOutputSkewで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -107056,7 +106636,7 @@ clocking blockは、vpiNameを文字列として持つ(名前)。37.3.1 の下�
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-018
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 clocking blockは、vpiInputEdgeをintegerとして持つ(入力スキューのエッジ)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -107068,7 +106648,7 @@ clocking blockは、vpiInputEdgeをintegerとして持つ(入力スキューの�
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-019
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 clocking blockは、vpiOutputEdgeをintegerとして持つ(出力スキューのエッジ)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -107092,7 +106672,7 @@ clocking IO declarationは、vpiNameを文字列として持つ(名前)。37.3.1
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-021
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 clocking IO declarationは、vpiInputEdgeをintegerとして持つ(入力スキューのエッジ)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -107104,7 +106684,7 @@ clocking IO declarationは、vpiInputEdgeをintegerとして持つ(入力スキ�
 
 ### SV2023-37.48-EXTRACT-DIAGRAM-022
 
-`37.48` / `normal` / 実行確認あり
+`37.48` / `normal` / テスト対応あり・実行未確認
 
 clocking IO declarationは、vpiOutputEdgeをintegerとして持つ(出力スキューのエッジ)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -111162,7 +110742,7 @@ vpiLoopVarsは、スキップしたインデックスのためのvpiOperation / 
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-001
 
-`37.76` / `normal` / 実行確認あり
+`37.76` / `normal` / テスト対応あり・実行未確認
 
 37.76は、instanceからalias statementへの1対多の関係を、37.3で導かれるタグなしのアクセス型(alias statement)で定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -111186,7 +110766,7 @@ vpiLoopVarsは、スキップしたインデックスのためのvpiOperation / 
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-003
 
-`37.76` / `normal` / 実行確認あり
+`37.76` / `normal` / テスト対応あり・実行未確認
 
 37.76は、alias statementからexpressionへの1対1の関係を、タグvpiLhsで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -111198,7 +110778,7 @@ vpiLoopVarsは、スキップしたインデックスのためのvpiOperation / 
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-004
 
-`37.76` / `normal` / 実行確認あり
+`37.76` / `normal` / テスト対応あり・実行未確認
 
 37.76は、alias statementからexpressionへの1対1の関係を、タグvpiRhsで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -113215,7 +112795,7 @@ vpiFinishはinteger診断レベルを取得し、アプリケーション返却�
 
 ### SV2023-38.4-EXTRACT-CONTROL-RESET
 
-`38.4` / `normal` / 実行確認あり
+`38.4` / `normal` / テスト対応あり・実行未確認
 
 vpiResetは$resetに対応するstop_value , reset_valueとdiagnostics_valueの整数を取って、アプリケーションが返ってきた後に実行する。
 
@@ -113383,7 +112963,7 @@ vpi_get_cb_info（vpiHandleobj、p_cb_data cb_data_p）はvoidを返し、シミ
 
 ### SV2023-38.9-EXTRACT-GET-DATA-CALLBACK-SCOPE
 
-`38.9` / `normal` / 実行確認あり
+`38.9` / `normal` / テスト対応あり・実行未確認
 
 get_data を呼び出すのは cbStartOfRestart / cbEndOfRestart ルーチンのみです;これらのルーチンは、 vpiSaveRestartLocationからvpi_get_strまでのセーブパスをクエリすることができます。
 
@@ -113397,7 +112977,7 @@ get_data を呼び出すのは cbStartOfRestart / cbEndOfRestart ルーチンの
 
 ### SV2023-38.9-EXTRACT-GET-DATA-FAILURE
 
-`38.9` / `boundary` / 実行確認あり
+`38.9` / `boundary` / テスト対応あり・実行未確認
 
 失敗した場合は 0 を返します。保存データを超えて読み込むと警告が出て、残りのバイトをコピーし、残りのバイットをゼロにして、実際の保存されたbyteカウントのみを返します。読み込みは保存されたバイトより少ないバイトを読み込むことを許可します。
 
@@ -113409,7 +112989,7 @@ get_data を呼び出すのは cbStartOfRestart / cbEndOfRestart ルーチンの
 
 ### SV2023-38.9-EXTRACT-GET-DATA-ID-TRANSPORT
 
-`38.9` / `normal` / 実行確認あり
+`38.9` / `normal` / テスト対応あり・実行未確認
 
 ID user_data を通すことを推奨します。
 
@@ -113421,7 +113001,7 @@ ID user_data を通すことを推奨します。
 
 ### SV2023-38.9-EXTRACT-GET-DATA-SEQUENTIAL
 
-`38.9` / `normal` / 実行確認あり
+`38.9` / `normal` / テスト対応あり・実行未確認
 
 保存されたストリームから numOfBytes を読み込み、それを ID に変換します。読み出しは最初の put_data 書き込みから始まり、 次の読み出しは前の読み出しが終わった場所から再開します。アプリケーション側で、格納先に十分な記憶領域を割り当てなければならない。
 
@@ -113433,7 +113013,7 @@ ID user_data を通すことを推奨します。
 
 ### SV2023-38.9-EXTRACT-GET-DATA-SIGNATURE
 
-`38.9` / `normal` / 実行確認あり
+`38.9` / `normal` / テスト対応あり・実行未確認
 
 vpi_get_data（PLI_INT32 id、PLI_BYTE8*dataLoc , PLI_INT32 numOfBytes）は、アプリケーション割り当てメモリに保存／再起動データを検索し、検索した実際のバイトを返す。id は vpi_get (vpiSaveRestartID, NULL) から来ます。
 
@@ -113748,7 +113328,7 @@ s_vpi_timeはPLI_INT32 PLI_UINT32はシミュレーションtickに対して高�
 
 ### SV2023-38.14-EXTRACT-USERDATA-RESTART
 
-`38.14` / `normal` / 実行確認あり
+`38.14` / `normal` / テスト対応あり・実行未確認
 
 再起動後に get_userdata は NULL を返します。put_data / get_dataを cbEndOfRestart / cbEndOfResetに変換すると、アプリケーションは基礎データを保存・復元し、その間にまたはその後に関連性を再確立する。
 
@@ -114462,7 +114042,7 @@ s_vpi_vlog_info は、PLI_INT32 argc、PLI_BYTE8 ** argv、PLI_BYTE8 * product�
 
 ### SV2023-38.17-EXTRACT-VLOG-OPTION-FILES
 
-`38.17` / `normal` / 実行確認あり
+`38.17` / `normal` / テスト対応あり・実行未確認
 
 ベンダーがオプションファイル引数をサポートする場合、argvにはそのオプション文字列が入り、その直後に、解析済みファイルオプションのポインタ配列へのポインタが入る。この配列はNULLで終端され、要素0にはファイル名が入る。再帰的に同じ表現をネストされたオプションファイルに適用します。
 
@@ -114895,7 +114475,7 @@ vpi_printf (PLI_BYTE8 * 形式,...) は PLI_INT32 の印刷文字数を返しま
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-COUNT
 
-`38.31` / `normal` / 実行確認あり
+`38.31` / `normal` / テスト対応あり・実行未確認
 
 numOfBytes はゼロより大きくなければなりません。dataLoc からそのバイトを保存し、エラーが検出された場合はゼロを返します。
 
@@ -114908,7 +114488,7 @@ numOfBytes はゼロより大きくなければなりません。dataLoc から�
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-ORDER
 
-`38.31` / `normal` / 実行確認あり
+`38.31` / `normal` / テスト対応あり・実行未確認
 
 ID のセーブ毎の書き込み数を制限せず、異なる ID 間で書き込みの順序を交互にする。
 
@@ -114920,7 +114500,7 @@ ID のセーブ毎の書き込み数を制限せず、異なる ID 間で書き�
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-PHASE
 
-`38.31` / `normal` / 実行確認あり
+`38.31` / `normal` / テスト対応あり・実行未確認
 
 put_data は cbStartOfSave / cbEndOfSave のコールバックのみで実行できます;これらのコールバックは vpiSaveRestartLocation を get_str でクエリするかもしれません。
 
@@ -114934,7 +114514,7 @@ put_data は cbStartOfSave / cbEndOfSave のコールバックのみで実行で
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-SIGNATURE
 
-`38.31` / `normal` / 実行確認あり
+`38.31` / `normal` / テスト対応あり・実行未確認
 
 vpi_put_data ( PLI_INT32 id, PLI_BYTE8 * dataLoc , PLI_INT32 numOfBytes ) は実際に書かれた byte 個を返します。id は vpi_get (vpiSaveRestartID, NULL) から来ます。
 
@@ -114946,7 +114526,7 @@ vpi_put_data ( PLI_INT32 id, PLI_BYTE8 * dataLoc , PLI_INT32 numOfBytes ) は実
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-STREAM
 
-`38.31` / `normal` / 実行確認あり
+`38.31` / `normal` / テスト対応あり・実行未確認
 
 次のように同じID書き込みを連続的に保存します。 get_data は byte のストリームを異なるチャンクサイズで検索できます。
 
@@ -115127,7 +114707,7 @@ mtm_flag =True, pulsere_flag =True の場合、9 * no_of_delays 要素を提供�
 
 ### SV2023-38.33-EXTRACT-PUT-USERDATA-RESET
 
-`38.33` / `normal` / 実行確認あり
+`38.33` / `normal` / テスト対応あり・実行未確認
 
 ユーザーデータの関連付けを NULL にリセット/リスタートする;アプリケーションのデータを put_data / get_data を使って保存/復元し、 end-of-reset/restart コールバックの間/後に再関連化することができる。
 
@@ -116197,7 +115777,7 @@ cbStartOfFrameでは、自動変数の生成と初期化の後、フレームが
 
 ### SV2023-38.36.1-EXTRACT-EVENT-CBSTARTOFTHREAD
 
-`38.36.1` / `normal` / 実行確認あり
+`38.36.1` / `normal` / テスト対応あり・実行未確認
 
 cbStartOfThreadでは、スレッドが作られたときに、登録したコールバックが呼び出される。
 
@@ -116945,7 +116525,7 @@ cbPLIError PLI 呼び出しのランタイムエラーに対して呼び出す�
 
 ### SV2023-38.36.3-EXTRACT-ACTIONS-VERSUS-FEATURES
 
-`38.36.3` / `normal` / 実行確認あり
+`38.36.3` / `normal` / テスト対応あり・実行未確認
 
 VPI 互換ツールはすべてアクションコールバックを必要とします。選択的なツール機能は 必ずしも あらゆる場所に存在する必要はありません
 
@@ -116963,7 +116543,7 @@ VPI 互換ツールはすべてアクションコールバックを必要とし�
 
 ### SV2023-38.36.3-EXTRACT-RESET-CALLBACK-ORDER
 
-`38.36.3` / `normal` / 実行確認あり
+`38.36.3` / `normal` / テスト対応あり・実行未確認
 
 cbStartOfReset はリセット時間がゼロに戻る前に発生します。cbEndOfResetは時間／初期のネット変数復元後と初期／常に手続き的実行の前に起こる。$resetとvpi_controlの直接リセットに対して両方とも起こる。
 
@@ -116976,7 +116556,7 @@ cbStartOfReset はリセット時間がゼロに戻る前に発生します。cb
 
 ### SV2023-38.36.3-EXTRACT-RESTART-CALLBACK-SURVIVAL
 
-`38.36.3` / `normal` / 実行確認あり
+`38.36.3` / `normal` / テスト対応あり・実行未確認
 
 再起動は cbStartOfRestart / cbEndOfRestart を除くすべてのコールバックを削除します。既存の登録のみが生き残ります
 
@@ -118493,7 +118073,7 @@ vpiAssertionKillは、アサーションハンドルと、初期化したs_vpi_t
 
 ### SV2023-40.2.1-EXTRACT-REQUIRED-FSM-TRANSITION
 
-`40.2.1` / `normal` / 実行確認あり
+`40.2.1` / `normal` / テスト対応あり・実行未確認
 
 APIFSM遷移被覆は少なくとも支援されなければならない。
 
@@ -120539,7 +120119,7 @@ timeunits_declaration は時間単位の文字列セミコロンに時間精度�
 
 ### SV2023-A.1.3-EXTRACT-ANSI-EXPLICIT-PORT
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 ANSIポートは任意の方向、ドットポート識別子、および任意の式を含む括弧を持つ。
 
@@ -120599,7 +120179,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-NONANSI-PORT-LIST
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 非ANSIポートリストは、括弧内にある1つ以上のコンマで区切られたポートの生成である。ポート自体が空である場合もあります。
 
@@ -120659,7 +120239,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-INOUT
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 ポートの定義に関する問題を解決するための手法である。
 
@@ -120671,7 +120251,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-INPUT
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 ポートの定義に関する問題を解決するための手法である。
 
@@ -120683,7 +120263,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-INTERFACE-PORT
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 ポートの定義に関する規則である。
 
@@ -120695,7 +120275,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-OUTPUT
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 ポートの定義に関する問題を解決するための手法である。
 
@@ -120707,7 +120287,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-PORT-DECL-REF
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 ポートの定義に関する問題を解決するための手法である。
 
@@ -120731,7 +120311,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-PORT-EXPRESSION
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 ポート式は、一つのポート参照または、一つ以上のコンマで区切られたポート参照の括弧連結である。ポート参照は constant_select を持つ識別子です。
 
@@ -120743,7 +120323,7 @@ ANSI 変数ポートは、任意の変数ヘッダ、識別子、0以上の変�
 
 ### SV2023-A.1.3-EXTRACT-PORT-FORMS
 
-`A.1.3` / `normal` / 実行確認あり
+`A.1.3` / `normal` / テスト対応あり・実行未確認
 
 非 ANSI ポートは、オプションポート式またはドット識別子と、オプションポ ート式を含む括弧である。
 
@@ -124458,7 +124038,7 @@ s_nexttimeは、角括弧で囲んだ定数式の遅延を前置する場合と�
 
 ### SV2023-A.2.11-EXTRACT-BIN-KINDS
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 illegal_bins ignore_bins はビンキーワードです。bins/optionsは、カバレッジオプションにもなり得ます。
 
@@ -124470,7 +124050,7 @@ illegal_bins ignore_bins はビンキーワードです。bins/optionsは、カ�
 
 ### SV2023-A.2.11-EXTRACT-BINS-DEFAULT
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 bins/optionエントリはbinsキーワード、任意のサイズの括弧付き識別子、 =デフォルト、オプションのiffを許可します。文法的な式を追加する
 
@@ -124482,7 +124062,7 @@ bins/optionエントリはbinsキーワード、任意のサイズの括弧付�
 
 ### SV2023-A.2.11-EXTRACT-BINS-DEFAULT-SEQUENCE
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 bins/optionエントリはbinsキーワードを許可します。identifier =デフォルトの順序、オプションのiff;文法的な式を追加する
 
@@ -124494,7 +124074,7 @@ bins/optionエントリはbinsキーワードを許可します。identifier =�
 
 ### SV2023-A.2.11-EXTRACT-BINS-RANGE
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 bins/optionエントリは、オプションのワイルドカード、binsキーワード、オプションの covergroup 式を含むオプションの括弧付き識別子、=括弧で区切られた範囲リスト、式とオプション、およびオプションのiffを許可します。文法的な式を追加する
 
@@ -124506,7 +124086,7 @@ bins/optionエントリは、オプションのワイルドカード、binsキ�
 
 ### SV2023-A.2.11-EXTRACT-BINS-SET
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 bins/optionエントリは、オプションのワイルドカード、binsキーワード、サイズの括弧付きの識別子、=set式、オプションのiffを許可します。文法的な式を追加する
 
@@ -124518,7 +124098,7 @@ bins/optionエントリは、オプションのワイルドカード、binsキ�
 
 ### SV2023-A.2.11-EXTRACT-BINS-TRANS
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 bins/optionエントリは、オプションのワイルドカード、binsキーワード、空の括弧を含む識別子、=遷移リスト、オプションのiffを許可します。文法的な式を追加する
 
@@ -124530,7 +124110,7 @@ bins/optionエントリは、オプションのワイルドカード、binsキ�
 
 ### SV2023-A.2.11-EXTRACT-BINS-WITH
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 bins/optionエントリは、オプションのワイルドカード、binsキーワード、サイズの括弧付きの識別子、式付きの =coverpoint識別子、オプションのiffを許可します。文法的な式を追加する
 
@@ -124578,7 +124158,7 @@ clarification31はwith-covergroup式に、clarification32はset-covergroup式に
 
 ### SV2023-A.2.11-EXTRACT-COVERAGE-RANGES
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 covergroup 範囲リストは空でないコンマで区切られた値/範囲です。各式は、括弧内の low:high, $:high, low:$, center +/- delta または center +%- パーセントを許可します。
 
@@ -124783,7 +124363,7 @@ identifier = select 式を選択し、 iff(式) を選択する。
 
 ### SV2023-A.2.11-EXTRACT-TRANSITION-REPEAT
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 遷移範囲リストは、範囲リスト項目に、省略可能な\[ * repeat \]、\[ -\> repeat \]、または\[ = repeat \]を続けたものです。繰り返しは covergroup 式または式コロン式です。
 
@@ -124795,7 +124375,7 @@ identifier = select 式を選択し、 iff(式) を選択する。
 
 ### SV2023-A.2.11-EXTRACT-TRANSITIONS
 
-`A.2.11` / `normal` / 実行確認あり
+`A.2.11` / `normal` / テスト対応あり・実行未確認
 
 遷移リストは空でないコンマで区切られた括弧付き遷移集合である。各セットは by =\> で区切られた 1 つ以上の遷移範囲リストを含む。
 
@@ -129397,7 +128977,7 @@ covergroup 拡張仕様はクラス内でのみ許可される。
 
 ### SV2023-A.10-EXTRACT-FOOTNOTE-32
 
-`A.10` / `normal` / 実行確認あり
+`A.10` / `normal` / テスト対応あり・実行未確認
 
 脚注32のset_covergroup_expressionは 19.5.1.2の制約を満たさなければなりません
 
@@ -132759,7 +132339,7 @@ $sampled 意味論はクロッキングイベントに依存しません。前�
 
 ### SV2023-C.2.3-EXTRACT-TRIGGERED
 
-`C.2.3` / `normal` / 実行確認あり
+`C.2.3` / `normal` / テスト対応あり・実行未確認
 
 トリガーはシーケンス式で許可されます前者は現在の標準構文から削除されました。
 
@@ -136422,7 +136002,7 @@ std weak_reference は新しいコンストラクタ(T参照)を暴露します�
 
 ### SV2023-H.2-EXTRACT-BINARY
 
-`H.2` / `normal` / 実行確認あり
+`H.2` / `normal` / テスト対応あり・実行未確認
 
 DPI SV オブジェクトコードは、そのプラットフォーム上で再コンパイルなしに動作する。
 
@@ -136543,7 +136123,7 @@ svdpi.hは基本型、正規表現、インタフェース関数を定義する�
 
 ### SV2023-H.4-EXTRACT-PORTABLE
 
-`H.4` / `normal` / 実行確認あり
+`H.4` / `normal` / テスト対応あり・実行未確認
 
 DPI SV シミュレータは、プラットフォーム上でコンパイルされたアプリケーションオブジェクトコードは、そのプラットフォーム上のすべてのシミュレータで動作しなければならない。
 
@@ -137526,7 +137106,7 @@ DPI インポート／エクスポートは、モジュール、プログラム�
 
 ### SV2023-H.9.2-EXTRACT-UNWIND
 
-`H.9.2` / `normal` / 実行確認あり
+`H.9.2` / `normal` / テスト対応あり・実行未確認
 
 コンテキストは SV/コンテキストチェーン境界で設定/リセットできます。setjmp/longjmpで通常のエクスポートをバイパスすると、 定義されていない挙動が生じます。
 
@@ -137587,7 +137167,7 @@ svGetScope は現在のアクティブスコープを返します。 svSetScope 
 
 ### SV2023-H.9.3-EXTRACT-KEY-ADVICE
 
-`H.9.3` / `normal` / 実行確認あり
+`H.9.3` / `normal` / テスト対応あり・実行未確認
 
 キーとして静的シンボルアドレスを推奨する。任意の integer キーは安全ではありません。
 
@@ -137661,7 +137241,7 @@ svSetScope svScope は次のエクスポートのコンテキストを設定し�
 
 ### SV2023-H.9.3-EXTRACT-UNIQUE-KEY
 
-`H.9.3` / `normal` / 実行確認あり
+`H.9.3` / `normal` / テスト対応あり・実行未確認
 
 ユニークなストレージを必要とするユーザは、関連のないライブラリを含むすべてのCコードにおける鍵のユニーク性を確保する必要がある。
 
@@ -137842,7 +137422,7 @@ VPI_VECVALガード下では、s_vpi_vecvalはuint32_taval、次いでuint32_tbv
 
 ### SV2023-H.10.1.2-EXTRACT-MASK
 
-`H.10.1.2` / `normal` / 実行確認あり
+`H.10.1.2` / `normal` / テスト対応あり・実行未確認
 
 SV_MASK（N）は（-1左シフトN）のビット補数を用い、ヘッダの符号シフトマクロ式を保持する。
 
@@ -138853,7 +138433,7 @@ svGetTimeUnit / svGetTimePrecisionのクエリ対応スコーププロパティ�
 
 ### SV2023-H.14-EXTRACT-OPTIONAL
 
-`H.14` / `normal` / 実行確認あり
+`H.14` / `normal` / テスト対応あり・実行未確認
 
 SV3 .1a packed-データ互換性は廃止されており、実装する必要はない。
 
@@ -138865,7 +138445,7 @@ SV3 .1a packed-データ互換性は廃止されており、実装する必要�
 
 ### SV2023-H.14.1-EXTRACT-OPTIONAL-HEADER
 
-`H.14.1` / `normal` / 実行確認あり
+`H.14.1` / `normal` / テスト対応あり・実行未確認
 
 IEEE 実装は廃止されたプロトタイプ/定義を含む必要はない。サポートされていないレガシーアプリケーションはバインドに失敗する可能性があります。
 
@@ -139141,7 +138721,7 @@ SVのシミュレータは、明確に区切られた廃棄部分を省略する
 
 ### SV2023-I.3-EXTRACT-ACK
 
-`I.3` / `normal` / 実行確認あり
+`I.3` / `normal` / テスト対応あり・実行未確認
 
 ディスアクティブ状態でインポートされた関数は、戻る前にsvAckDisabledStateを呼び出す必要がある。
 
@@ -140053,7 +139633,7 @@ packedベクトルコピーAPIは、ユーザーが割り当てた適当なサ�
 
 ### SV2023-I.3-EXTRACT-DEPRECATED
 
-`I.3` / `normal` / 実行確認あり
+`I.3` / `normal` / テスト対応あり・実行未確認
 
 IEEE 実装に対しては、境界付けられた廃止ヘッダ部分はオプションである。
 
@@ -140643,7 +140223,7 @@ VPI_VECVAL人の警備員が構造t_vpi_vecvalに uint32_t人のアバル、bval
 
 ### SV2023-I.3-EXTRACT-MASK
 
-`I.3` / `normal` / 実行確認あり
+`I.3` / `normal` / テスト対応あり・実行未確認
 
 SV_MASK（-1 \<\<N）の補数である。未使用の packed ビットは未決定です。
 
@@ -140884,7 +140464,7 @@ svDpiVersion は表現/バージョン文字列 1800-2005 または SV3 を返�
 
 ### SV2023-J.2-EXTRACT-MULTIPLE-METHODS
 
-`J.2` / `normal` / 実行確認あり
+`J.2` / `normal` / テスト対応あり・実行未確認
 
 また、インクリメント機能は、独立したブートストラップファイルの使用とツールスイッチを通じたユーザー／プロジェクトの選択の両方をサポートする。
 
@@ -140897,7 +140477,7 @@ svDpiVersion は表現/バージョン文字列 1800-2005 または SV3 を返�
 
 ### SV2023-J.2-EXTRACT-OBJECT-SUPPORT
 
-`J.2` / `normal` / 実行確認あり
+`J.2` / `normal` / テスト対応あり・実行未確認
 
 すべてのシミュレータは、外国語オブジェクトコードの含有を指定した通りにサポートしなければならない。
 
@@ -140910,7 +140490,7 @@ svDpiVersion は表現/バージョン文字列 1800-2005 または SV3 を返�
 
 ### SV2023-J.2-EXTRACT-SCOPE
 
-`J.2` / `normal` / 実行確認あり
+`J.2` / `normal` / テスト対応あり・実行未確認
 
 Annex Jの含める規則は、DPI含めるコードに対して適用されるが、VPI含めるコードには適用されない。
 
@@ -140923,7 +140503,7 @@ Annex Jの含める規則は、DPI含めるコードに対して適用される�
 
 ### SV2023-J.3-EXTRACT-ROOT
 
-`J.3` / `normal` / 実行確認あり
+`J.3` / `normal` / テスト対応あり・実行未確認
 
 相対的な包含パスは、選択したルートディレクトリでプレフィックスされます。ルートディレクトリを選択しない場合、現在の作業ディレクトリがデフォルトです。 -sv_rootはスイッチスペルを推奨します。
 
@@ -140936,7 +140516,7 @@ Annex Jの含める規則は、DPI含めるコードに対して適用される�
 
 ### SV2023-J.4-EXTRACT-BOOTSTRAP
 
-`J.4` / `normal` / 実行確認あり
+`J.4` / `normal` / テスト対応あり・実行未確認
 
 ブートストラップファイルの場所を指定するサポート、複数のファイルに対して繰り返し可能;- sv_liblist は推奨スペルです。
 
@@ -140949,7 +140529,7 @@ Annex Jの含める規則は、DPI含めるコードに対して適用される�
 
 ### SV2023-J.4-EXTRACT-DIRECT
 
-`J.4` / `normal` / 実行確認あり
+`J.4` / `normal` / テスト対応あり・実行未確認
 
 プラットフォーム拡張子なしで共有ライブラリパスを指定し、適切な拡張子を自動追加する複数のライブラリで再現可能な選択- sv_lib は推奨スペルです。
 
@@ -140962,7 +140542,7 @@ Annex Jの含める規則は、DPI含めるコードに対して適用される�
 
 ### SV2023-J.4-EXTRACT-INTERFERENCE
 
-`J.4` / `normal` / 実行確認あり
+`J.4` / `normal` / テスト対応あり・実行未確認
 
 また、コードプロバイダは、干渉を避け、互換性のある依存関係／ランタイムを確保する。SV または登録関数で参照されたオブジェクトのみをロードする必要があるためです。
 
@@ -140974,7 +140554,7 @@ Annex Jの含める規則は、DPI含めるコードに対して適用される�
 
 ### SV2023-J.4-EXTRACT-LIBRARY
 
-`J.4` / `normal` / 実行確認あり
+`J.4` / `normal` / テスト対応あり・実行未確認
 
 コンパイルコードは適切なサフィックスを持つプラットフォーム共有ライブラリにある必要がある。プロバイダは外部依存関係を解決しました
 
@@ -141001,7 +140581,7 @@ SV アプリケーションはユーザーがコンパイルした外部オブ�
 
 ### SV2023-J.4-EXTRACT-MIX
 
-`J.4` / `normal` / 実行確認あり
+`J.4` / `normal` / テスト対応あり・実行未確認
 
 両者の選択方法は同時に利用可能で自由に混合可能でなければならない。絶対パスとルートプレフィックス付き相対パスが許可されています。
 
@@ -141014,7 +140594,7 @@ SV アプリケーションはユーザーがコンパイルした外部オブ�
 
 ### SV2023-J.4-EXTRACT-ORDER
 
-`J.4` / `normal` / 実行確認あり
+`J.4` / `normal` / テスト対応あり・実行未確認
 
 すべてのブートストラップエントリを仕様/行順にロードし、次にダイレクトライブラリ選択を発生順にロードする。ライブラリを一度にロードする
 
@@ -141027,7 +140607,7 @@ SV アプリケーションはユーザーがコンパイルした外部オブ�
 
 ### SV2023-J.4-EXTRACT-PRECEDENCE
 
-`J.4` / `normal` / 実行確認あり
+`J.4` / `normal` / テスト対応あり・実行未確認
 
 インノード等しいパスのような容易に識別できるエイリアスを含む、ブートストラップで選択された同じファイルの重複を直接ライブラリ選択を無効にする。
 
@@ -141040,7 +140620,7 @@ SV アプリケーションはユーザーがコンパイルした外部オブ�
 
 ### SV2023-J.4-EXTRACT-STAGES
 
-`J.4` / `normal` / 実行確認あり
+`J.4` / `normal` / テスト対応あり・実行未確認
 
 SVアプリケーションにオブジェクトコードを含めると、ソースコンパイル／リンクをユーザーに任せ、結果オブジェクトをロードする。
 
@@ -141053,7 +140633,7 @@ SVアプリケーションにオブジェクトコードを含めると、ソー
 
 ### SV2023-J.4.1-EXTRACT-COMMENTS
 
-`J.4.1` / `normal` / 実行確認あり
+`J.4.1` / `normal` / テスト対応あり・実行未確認
 
 エントリの間に任意のコメント行が表示される場合があります。空白でない最初の文字 # は newline で終わるコメントを開始します。
 
@@ -141066,7 +140646,7 @@ SVアプリケーションにオブジェクトコードを含めると、ソー
 
 ### SV2023-J.4.1-EXTRACT-ENTRIES
 
-`J.4.1` / `normal` / 実行確認あり
+`J.4.1` / `normal` / テスト対応あり・実行未確認
 
 次の各ライブラリエントリ行は、プラットフォーム拡張なしで、少なくとも1つの先頭空白と任意の周囲空白を含む正確に1つのパスを含む。0 以上のエントリが許可されています。
 
@@ -141079,7 +140659,7 @@ SVアプリケーションにオブジェクトコードを含めると、ソー
 
 ### SV2023-J.4.1-EXTRACT-MAGIC
 
-`J.4.1` / `normal` / 実行確認あり
+`J.4.1` / `normal` / テスト対応あり・実行未確認
 
 初期化するには、#!SV_LIBRARIES .
 
@@ -148669,7 +148249,7 @@ VPI_COMPATIBILITY_Hを設定する。
 
 ### SV2023-L.2-EXTRACT-RECENT-VERSIONS
 
-`L.2` / `normal` / 実行確認あり
+`L.2` / `normal` / テスト対応あり・実行未確認
 
 2023と20172012の互換性選択は、関数リマッピングに対する互換性選択を定義する。
 
@@ -148742,7 +148322,7 @@ vpi_assertion_callback_func が PLI_INT32 を返し、次の順序の理由 PLI_
 
 ### SV2023-M.2-EXTRACT-CLOCK-EDGES
 
-`M.2` / `normal` / 実行確認あり
+`M.2` / `normal` / テスト対応あり・実行未確認
 
 入出力端のプロパティは vpiNoEdge , vpiPosedge または vpiNegedge を返します。
 
@@ -148754,7 +148334,7 @@ vpi_assertion_callback_func が PLI_INT32 を返し、次の順序の理由 PLI_
 
 ### SV2023-M.2-EXTRACT-COMPAT-QUERY
 
-`M.2` / `normal` / 実行確認あり
+`M.2` / `normal` / テスト対応あり・実行未確認
 
 互換性モードのプロパティクエリは NULL オブジェクトを使用します。
 

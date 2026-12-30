@@ -207,8 +207,6 @@ The 133 unmapped items of 3 chapters were audited in parallel, giving 26 new tes
 
 The quality guards consistently rejected proposals that observe a normal requirement with a standard-violation test. This follows from the policy that the condition of a requirement is observed with a positive stimulus, and it was accepted in order to avoid wrong links.
 
-In parallel, evidence of the Ghost simulator was added. The official execution figure is 7,214/12,319 (58.56%), including Ghost; counting only Icarus/Verilator/SymbiYosys without Ghost gives 6,154/12,319 (49.96%). This audit targets the latter.
-
 <a id="追補-37章38章-vpi2026-10-28"></a>
 
 ## Addendum: Chapters 37 and 38, VPI (2026-10-28)
@@ -233,8 +231,6 @@ The 106 items on compiler directives, module rules and timing checks were audite
 - Chapter 23: ANSI/non-ANSI ports, parameter overrides, bind, hierarchical names, uwire, and net collapse. Collapsing of nets of the same type cannot be distinguished by value, so the candidate for reuse was rejected.
 - Chapter 31: timing events, negative setuphold/recrem limits and delayed data/reference, and fullskew active flags. Because Icarus explicitly states “Timing checks are not supported,” most violation-time, notifier-toggle, and negative-check internal-delay observations are not_testable.
 
-The official figures are design 10,904/12,319 (88.51%) and execution 7,254 (58.88%, including Ghost); counting only Icarus/Verilator/SymbiYosys without Ghost gives 6,192 (50.26%).
-
 <a id="追補-19章40章カバレッジ2026-10-28"></a>
 
 ## Addendum: Chapters 19 and 40, coverage (2026-10-28)
@@ -247,8 +243,6 @@ covergroup and the coverage API were probed with minimal examples.
 
 For Chapter 19, integrated 9 links (8 new and 1 reused), and marked 43 items as not_testable. All 46 cases in Chapter 40 are not_testable. The rounding of coverage percentages, the number of automatic bins and the format of reports are implementation-defined, so 0/100 is an expected value only where the standard determines it uniquely.
 
-The official figures are design 10,913/12,319 (88.59%) and execution 7,262 (58.95%, including Ghost); counting only Icarus/Verilator/SymbiYosys without Ghost gives 6,200 (50.33%).
-
 <a id="追補-附属書ah35章36章2026-10-28"></a>
 
 ## Addendum: Annexes A and H, Chapters 35 and 36 (2026-10-28)
@@ -258,8 +252,6 @@ Audited: grammar (48 of Annex A), DPI (48 of Annex H and 43 of Chapter 35) and s
 - Annex A: placed 16 new tests in the chapters that own the syntax, observing 24 requirements. 11 cases are unverifiable because tools lack library-map, bind instance-target, DPI-string or related support.
 - Annex H / Chapter 35: 6 requirements are observed by new tests and 25 by existing tests, using DPI-C in Verilator. 60 cannot be tested because of ABI, undefined features, deprecated features (no svdpi_src.h), or internal errors in Verilator.
 - Chapter 36: 11 requirements observe names of user-defined system tasks, VPI callbacks and the startup API. 15 cannot be tested because of vpi_get_data segfaults, missing compatibility headers or implementation discretion.
-
-**70 links** passed the quality guards. Official figures: design 10,982 / 12,319 (89.15%); execution 7,325 (59.46%, including Ghost); and 6,264 (50.85%) for Icarus / Verilator / SymbiYosys alone, excluding Ghost.
 
 <a id="追補-34章の境界と193536章の残り2026-10-28"></a>
 
@@ -273,8 +265,6 @@ Audited 215 cases in Chapter 34, converted only 5 into tests, classified 210 as 
 
 Of the remaining 48 cases of Chapter 19, one new test and 17 candidates for reuse were audited, but the quality guards rejected them mainly as “only part of the requirement” or “implementation-defined rate.” Integrated the remaining 46 requirements of Chapter 35/36 with 3 new and 4 reused cases.
 
-The official figures are design 11,000/12,319 (89.29%) and execution 7,329 (59.49%, including Ghost); counting only Icarus/Verilator/SymbiYosys without Ghost gives 6,270 (50.87%).
-
 <a id="分母レビュー完了2026-10-28"></a>
 
 ## Denominator review completed (2026-10-28)
@@ -285,5 +275,4 @@ Audited 21 interpretation rows, 25 potential duplicates and 92 unsourced rows, t
 - Duplicates: merged 21 rows, retained 5 rows, and retained 6 exact-match rows.
 - Sources: 89 rows have block-level citations; 3 rows have only section-level citations (6.24.3, 20.3.2, 20.14.2).
 - Section: 1,703 / 1,703 Completed.
-- Confirmed denominator: **12,298**; design **89.28% (10,980)**, execution **59.43% (7,309, including Ghost)**.
 - The approval is a review by an AI, not an independent review and approval by a person.

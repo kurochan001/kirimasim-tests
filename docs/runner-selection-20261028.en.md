@@ -12,7 +12,6 @@ Record of the corrections for issue #13 (the simulation runners also run formal 
 
 - The default test selection of `run_kirimasim.py`, `run_icarus.py`, `run_verilator.py` and `run_lyra.py` no longer includes `:type: formal`. Such tests are also skipped when they are named explicitly. Formal tests have `:formal_case:`, and only `tools/run_sby.py` runs them. `:type: elaboration` still runs in simulation as before.
 - `run_kirimasim.py` checks for `error: unsupported:` before "no expected value". If the expected value is only for another simulator (for example, only `:expected_stdout_verilator:`), the result is `known` (a known difference), which counts as neither a failure nor a match.
-- `run_ghost.py`, `run_sby.py` and `suite_results.py` were not changed.
 
 <a id="2-再分類される件数"></a>
 
@@ -34,7 +33,6 @@ The kirimasim run of 2026-10-28 had 462 failures. For 286 of these the reason wa
 
 Therefore only the `runner_sha256` of the 37 Icarus and Verilator snapshots used by `coverage/behavior-summary.json` was updated. The statuses, `inputs_sha256`, simulator versions and execution times were not changed.
 
-- Ghost: the hash of the executed file does not change, so the evidence is used as it is.
 - SymbiYosys: `run_sby.py` and `suite_results.py` were not changed, so the evidence is used as it is.
 - kirimasim / Lyra: the official execution evidence contains no snapshot in use.
 

@@ -65,7 +65,7 @@ def events(row: Row, from_execution: bool = False) -> list[tuple[int, int, str]]
 
     A drive executed between events acts as if executed at the next event, and
     its ## counts from there (14.16). With from_execution, the ## counts the
-    events after the execution instead, as kirimasim, Verilator and Ghost do; a
+    events following the execution itself. A
     contested row prints o only from settled(row) on, so both give one output.
     """
     delay, _, start, drive, skew = row

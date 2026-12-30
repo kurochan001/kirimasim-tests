@@ -270,7 +270,6 @@ python3 tools/coverage_depth.py --check --minimum-tests 2
 
 ## 10. Limits
 
-- Figures are based on saved evidence as of 2026-10-29. Some Ghost evidence is stale for modified tests.
 - “Unmapped” means no registered requirement mapping, not absence of tests.
 - For areas difficult to verify by execution on target tools (such as 34/40/37/38/31/H), state unsupported features and observation limits explicitly. This does not mean verification is impossible under the specification. If a corresponding tool or independent reference model is available, the verification method is to be reconsidered.
 - Confirm simulator support for additions by executing them and checking for `unsupported` before finalizing.

@@ -52,10 +52,6 @@
           "status": "completed",
           "conclusion": "success"
         },
-        "ghost": {
-          "status": "completed",
-          "conclusion": "success"
-        },
         "publish": {
           "status": "completed",
           "conclusion": "success"

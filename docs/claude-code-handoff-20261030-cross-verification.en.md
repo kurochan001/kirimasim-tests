@@ -48,9 +48,6 @@ Read [Saved-run summary](interaction-verification.en.md#保存実行の概要), 
 
 ### 2026-10-31: Issues handled in this commit
 
-- Compared against the standard the 432 cases in #22–#28, plus #36–#39, that a batch run on another simulator (Ghost) classified as “test-side issues.” Fixed approximately 90 tests; retained the remainder as standard-compliant tests that Ghost does not match.
-- #22: also excluded formal tests from `tools/run_ghost.py`. Saved Ghost results stopped counting after the runner fingerprint changed, reducing the verified-execution rate to 50.93%. Saving a new Ghost execution, such as `latest/ghost.json` from Nightly, in `coverage/results/` restores it.
-- Closed #29–#35 (unimplemented Ghost operations) with explanations. From the branch on reactive ordering, only the test change was applied again (`iverilog@13.0` was added).
 - Ran 99 cases with modified inputs using Icarus 13.0 and Verilator 5.052, and saved them in `coverage/results/issues-20261031-*.json`. All requirement mappings were reviewed again, and 3 that no longer hold were removed (see `behavior-baseline.json` for the reasons).
 - Removed `iverilog@13.0` from 7 negative tests that merely reject unsupported syntax (under the rule in README). The same problem remains in illegal-design tests such as ch8 and is recorded as oracle_issue in `test-matching-reviews.json`. The 2 FST cases remain extension tests; comments now correctly state that `$dumpfile` explicitly names VCD (21.7.1.1).
 - Remaining work includes 2 undefined/deprecated DPI cases with no standard-defined expectation, illegal-test checks requiring `file:line:` on one line, time-0 races in generator `scheduling` (14 cases), and interpretation-sensitive tests involving port forcing, compilation units, config use clauses, X/Z bins, empty checker outputs and parameter assignment.

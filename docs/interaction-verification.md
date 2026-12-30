@@ -1141,8 +1141,6 @@ python3 tools/interaction_coverage.py --model clocking_input_sampling --results 
 
 [故障注入](../coverage/interaction-qualification/20261031-return.json)は実行時のkirimasimを使い、 1ビットの先頭復帰、129ビットlogic Zのpackage内全走査、65ビットlogic Xの中間復帰の正の対照3件が一致しました。 早期returnの欠落、誤った返り値、走査回数・添字重み・呼出し回数・末尾到達回数の欠落や誤り、 別インスタンスの呼出し、return後の実行、呼出し元の同名変数の更新、ガード破壊、 case不等価の論理不等価への変更、logicのbit化の13種類を出力差で検出しました。 コンパイル・実行・正規化がすべて正常終了したものだけを検出に数えています。 故障注入は通常のテスト数や成功証跡には加算しません。
 
-この追加で通常スイートは36件増えて9,479件、生成3,042件、短時間選択は1,729件です。 [ビルド証跡](../coverage/interaction-qualification/20261031-return-build.json)に最新上流コミットと版、 未変更のソース、実行前後のバイナリハッシュ、従来1,693件の入力・結果比較を保存しています。 章対は49対から51対へ増えます。第12章×第13章は全36件、第13章×第26章はpackageの12件を対応付け、 どちらもモデル全体の36件が同一実行でPASSしたことを確認しています。 このモデル追加では要求への新しい対応付けは登録しておらず、要求カバレッジの分母を変更していません。 コミット前に上流mainのGhost全件結果`80f19e33`を取り込み、要求カバレッジ集計を再生成しました。 保存済み証跡による実行確認率77.33%（9,510/12,298）への更新は、このGhost結果によるもので、 新しいクロスモデルの要求対応付けを増やした結果ではありません。 ツール回帰413件、生成物・保存実行・章対CSV・仕分け台帳・件数・カタログ・要求照合・ 要求カバレッジの整合性検査は成功しました。メタデータは9,479件で新規問題0件（既知395件）です。 これらはローカル検査の結果で、GitHub CheckやNightlyの全件実行とは分けて扱います。
-
 <a id="loop-assignment-update-order-and-instance-independence"></a>
 
 ### ループ代入の更新順序とインスタンスの独立性
@@ -1393,8 +1391,6 @@ python3 tools/qualify_program.py --kirimasim BIN --commit VERIFIED_COMMIT \
   --icarus-bin ICARUS13_BIN \
   --output coverage/interaction-qualification/NEW-program.json
 ```
-
-この追加は通常スイート18件増で、合計9,792件・生成3,355件・短時間選択2,042件です。 [ビルド証跡](../coverage/interaction-qualification/20261031-program-build.json)に最新上流と版、 ソースの未変更、実行前後のバイナリ指紋、既存2,024件の入力と結果の不変性を保存しています。 直前45モデルの計画と125保存実行の集計値は、未コミットだった追加分も含め、 [事前の指紋](../coverage/interaction-qualification/20261031-program-prior-digests.json)と照合しています。 要求への新しい対応付けは登録していません。上流から取り込んだGhostの最新実行結果は保持し、 今回の18件を理由として要求カバレッジの分母や確認率を変更していません。 ツール回帰480件、生成物・保存実行・章対CSV・仕分け台帳・件数・カタログ・要求照合・ 要求カバレッジの整合性検査は成功しました。メタデータは9,792件で新規問題0件（既知395件）です。 これらはローカル検査の結果で、GitHub CheckやNightlyの全件実行とは分けて扱います。
 
 <a id="default_nettype-and-port-net-resolution"></a>
 
@@ -3289,7 +3285,6 @@ knownの全16件はX/Z入力が必要で、bit型への変換を調べる8件も
 
 [メタデータ修正の記録](../coverage/interaction-qualification/classimp-metadata-correction.json)に、bitのX/Zを使う8件の`fourstate`だけをnoからyesへ直した履歴を保持します。SV本体・期待値のバイト列は不変です。先行スナップショットは別に保持し、その8件のハッシュは古い証跡として扱います。最終実行は修正後のメタデータを使っています。
 
-
 ```sh
 python3 tools/interaction_coverage.py --list-tests --model class_method_package_lookup
 python3 -m unittest discover -s tools -p test_interaction_class_import.py
@@ -4903,10 +4898,7 @@ Verilator 5.054（[seed 1](../coverage/interaction-results/assertion-models-2026
 
 ### 区別すること
 
-クロックは5から10ごとに立ち上がります。2つの段で、段の番号を`cb.o`へドライブし、サイクル遅延で待ち、時刻を表示します。oの変化もすべて表示します。oは0から始まるので、2値のシミュレータでも最初のドライブで値が変わります。
-`##0`は、エッジの間では次のイベントまで待ち、イベントの後では待ちません。エッジの間からの`##1`は次のイベントで終わります（14.11）。イベントの間で実行したドライブは次のイベントで実行したものとして扱い、右辺の`##0`は効果を持たず、信号は成熟するイベントから出力スキューだけ後に変わります（14.16）。
-同じRe-NBA領域で成熟する2つのドライブは最後の値だけを駆動するので（14.16.2）、`##0`で2つの段が最初のイベントに留まると、[最初の値は現れません](../tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv)。
-最初のドライブがイベントの間で右辺に`##1`か`##(k)`を持つとき、14.16では次のイベントで実行したものとして扱うので、数え始めもそこからです。kirimasim、Verilator 5.054、Ghostは、実行時刻の後のイベントから数え、1サイクル早く更新します。この60行はどちらの読みも受け入れます。両方の読みが成熟した後の時刻に`$strobe`でoを一度表示し、その後の変化だけを表示します（[例](../tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv)）。31件のうち6件がこの行です。
+[遅延ゼロの例](../tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv)と[ループ内の式を使う例](../tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv)で、駆動するサイクルと値を読む時点を区別します。
 
 ### 独立した確認と実行
 

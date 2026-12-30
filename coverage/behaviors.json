@@ -237916,7 +237916,7 @@
       "checks": [
         {
           "test": "tests/ch20/test_stacktrace_task_and_function_results.sv",
-          "observation": "関数呼び出し区間の無出力と非空のstring戻り値を確認し、戻り値を表示した区間とタスク呼び出し区間の両方に実行中のフレームが現れることをGhostの出力から照合する。",
+          "observation": "関数呼び出し中に表示がなく、空でない string が返ることを確認する。返された文字列とタスクが表示するトレースのそれぞれについて現在のフレームを検査する。表示の書式は固定しない。",
           "evidence_profile": "ghost-stacktrace",
           "reviewer": "Codex (AI)",
           "reviewed_on": "2026-11-25",
@@ -365142,7 +365142,7 @@
           "reviewer": "Codex (AI)",
           "evidence_profile": "config-precompiled-cells-reference",
           "inputs_sha256": "118b712e08ac255fbb251a29995548ca5ca2420e3979f12d16253bf39913b28c",
-          "observation": "同じ構成をソース入力とコンパイル済みセルの入力に使い、Slangが選んだ階層とGhostの出力を、独立した結合とYosysの証明結果に照合し、構成を切り替えると二つの出力が入れ替わることを確認する。",
+          "observation": "同じ構成をソース入力とコンパイル済みセルから構築し、再利用するセルの二つのインスタンスで指定した子セルが選ばれるかを東西の出力で照合する。コンパイル済みのオブジェクトを用いる経路はソース入力だけでは確認できない。",
           "evidence": [
             {
               "file": "tests/ch33/test_config_precompiled_cells.sv",

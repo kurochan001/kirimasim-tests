@@ -176,7 +176,7 @@ jobs:
           key: ccache-verilator-v5.052-ubuntu-24.04-${{ github.run_id }}-${{ github.run_attempt }}
 
   # The tests recorded with Verilator 5.054, which are added while the pin
-  # moves from 5.052 to 5.054 (it moves with the next saved run of Ghost).
+  # moves from 5.052 to 5.054.
   # The runner counts a named test that does not list verilator@5.052 as a
   # known difference, so the step below requires every one of them to pass.
   verilator-5054:

@@ -117,7 +117,6 @@
 元の期待値とspecを保持し、観測用代入だけへ要素型キャストを加えた固定配列の補助対照は別扱いにします。
 [設計と補助対照の限界](interaction-verification.md#array-reduction-constraints-and-retention)を参照してください。
 
-
 <a id="additional-associative-query-checks-2026-11-02"></a>
 
 ### 連想配列問い合わせの追加確認（2026-11-02）
@@ -128,7 +127,6 @@
 [seed 73](../coverage/interaction-results/cross64-assocquery-verilator5052-seed73.json)に実行版と入力ハッシュを保存しています。
 固定版oracleは登録せず、合法な正例と規格に基づく期待値を保持しています。
 固定Icarusのビルド拒否、独立計算、Python仕様モデル変異の確認範囲は[モデルの設計](interaction-verification.md#associative-array-domains-and-allocation)を参照してください。
-
 
 <a id="results-1"></a>
 
@@ -1304,12 +1302,6 @@ ch30/test_illegal_specify_path_to_input                           アサーシ�
 
 ## 固定版をVerilator 5.054へ移す間（2026-11-14から）
 
-2026-11-23にGhostを再実行した後も、CheckではVerilator 5.052と5.054のジョブを分けています。従来のテストを5.054へ移すには、その版で期待値を再確認します。oracleを書き換えるとテストの入力ハッシュが変わるため、変更したテストの実行証跡を取り直す必要があります。
-それまで、`verilator@5.052`があるテストはそのままで、Checkもこれまでどおり5.052で実行します。
-2026-11-14から追加するテストは、Verilator 5.054のseed 1と73で実行し、両方が一致してIcarus Verilog 13.0が一致しなければ`verilator@5.054`を付けます。Checkのジョブ`verilator-5054`が5.054で実行し、JSONで一致しなかったテストをステップのサマリーに表示します。ジョブの成功表示の読み方は[Checkの説明](../README.ja.md#workflows)を参照してください。
-`tools/lint_metadata.py`は、`:oracle:`にVerilatorのリリースを1つまで認めます。実行カバレッジでは、違反テストをVerilatorの実行で数えるのは、`:oracle:`に書いたリリースの実行の場合だけです。
-5.054のseed 1での最初の実行では、その時点で5.052を記録していた3,060本のうち3,047本が一致しました。残る13本は、移行で全件を5.054で実行し直すときに、条項から判断します。
-
 §10.3.4 の `ch10/test_scalar_drive_strength_from_supply_sources` では、電源ネットと代入先のスカラー線の強度を区別します。Verilator 5.054 は seed 1 と 73 の両方で、最初の行に `Su0` と `We0` の代わりにどちらも `St0` と表示しました。Icarus Verilog 13.0 は両方の強度を期待どおりに表示しました。
 
 2026-11-29に追加した生成テストでは次の動作を観測しました。
@@ -1323,7 +1315,6 @@ ch30/test_illegal_specify_path_to_input                           アサーシ�
 
 - 連結を代入先とする非ブロッキング代入で、添字付き部分選択が一部だけ範囲外になると、範囲内のビットも変わらない場合があります（10.4.2、11.5.1）。右辺が `8'hd6` の例では左の値が `a54` のままで、右は期待どおり `8da` になります。Icarus Verilog 13.0では左が `a57` になり、両方が期待値と一致しました。`gen/ch10/test_gen_concat_slice_nba_descending_first_packed_low_clip`
 - `$readmemh` のファイルで指定範囲の外にあるアドレスを指定すると（21.4）、Verilatorの既定の実行はエラーを報告して停止します。Icarus Verilog 13.0ではエラー後のメモリの内容まで観測できます。`gen/ch21/test_gen_memory_window_hex_up_down_inline_below`
-- `$fread` で9バイトを65ビットのメモリ要素に読み込むと（21.3.4.4）、Verilator 5.054では宣言幅を越えるビットが残る場合があります。降順の配列では要素が `fc6fd346ba2d91047` と表示され、期待値 `65'h1c6fd346ba2d91047` と比較すると不一致になります。ビット64と63:0を個別に読むと期待値に一致します。Icarus Verilog 13.0、Ghost、kirimasimはテストの期待出力に一致しました。`gen/ch21/test_gen_fread_memory_65_down_default`
 - 1要素のキューでは `source[1:$]` の境界が1と0になり、空キューを返します（7.10.1）。Verilator 5.054では元の要素が残り、スライスを非パック連結に使った場合も同じ結果になります。`gen/ch7/test_gen_queue_slice_1_copy_tail`、`gen/ch7/test_gen_queue_slice_1_self_tail`
 - Verilator 5.054の `sort()` は符号付き33ビットのキーを符号なしとして扱い、負のキーを正のキーの後ろに並べます（7.12.2）。期待される昇順では負の2件が先頭です。また、符号なしキーを使う降順宣言の固定配列では、数値として最小の添字から順に並べます。宣言順は最大の添字から始まります。`gen/ch7/test_gen_array_order_key_33_fixed_up_signed`、`gen/ch7/test_gen_array_order_key_33_fixed_down_unsigned`
 - 個別要素を列挙したストリームの対照では、パック後の短い末尾ブロックを含む並べ替えの逆変換が一致しません（11.4.14.2、11.4.14.3）。33ビットの要素を1個選んだ例では両方向のパック結果は一致します。独立に用意した41ビットの入力をVerilator 5.054で復元すると先頭と末尾のタグは `00000/111` になり、期待値は `10110/011` です。`gen/ch11/test_gen_stream_window_33_fixed_up_explicit_one`
@@ -1879,7 +1870,6 @@ ch16/test_cover_property_negated_explicit_strong_runs_no_pass_at_end_of_trace
 | シミュレータ | 型指定なし | 行型を明示 |
 |---|---|---|
 | kirimasim `ff40ec38f617`、Lyra `e6606db171b9` | −1、0 | 7、6 |
-| Verilator 5.052・5.054、Ghost、Icarus Verilog 14.0 devel `eb2f75a2`、Xezim 0.11.8 `5b13f04931ea` | 7、6 | 7、6 |
 
 テスト全体では kirimasim と Lyra が 3 行とも一致しました。Xezim 0.11.8 は `a: 7 7 7` と表示し、`b` と `data` の行は一致しました。
 Icarus の欄は配列 `a` だけを切り出した結果です。この版では、`b` のスカラー値の default と、固定長の行を持つ動的配列 `data` が未対応です。Icarus 14.0 devel `ca6b8d376` は `a` と `b` の宣言で構文エラーになりました。
@@ -1920,7 +1910,7 @@ Verilator 5.054 は初期化シード 1 と 73 で次の結果になりました
 
 ## 2026-12-22 — 連続代入での 1 による除算
 
-[test_continuous_division_by_selected_one](../tests/ch11/test_continuous_division_by_selected_one.sv) で、Icarus 13.0 と 14.0 devel `eb2f75a2` は連続代入で求めた 65 ビットと 70 ビットの商を 0 としました。手続き内で同じ式を評価すると、どちらの版でも被除数 `157f5d4825faa4570` と `2424e17f6e425fcbee` がそのまま得られました。64 ビットの対照例、3 で割った商、両方の剰余は一致しました。kirimasim 0.7.1、Verilator 5.054（シード 1 と 73）、Ghost、Xezim 0.11.8 は全出力が一致しました。
+[選択した 1 を除数にするテスト](../tests/ch11/test_continuous_division_by_selected_one.sv)の実行記録については[最新の集計](behavior-coverage-summary.md)を参照してください。
 
 <a id="external-regressions-20261225"></a>
 

@@ -4,17 +4,11 @@
 
 [English](defect-pattern-scan-20261113.en.md) / [日本語](defect-pattern-scan-20261113.md)
 
-The review of the tests that only Ghost passes ([Clause 37](ghost-only-review-ch37-20261113.en.md), [Clauses 36, 38, 39 and 40](ghost-only-review-vpi-20261113.en.md), [the remaining clauses](ghost-only-review-rest-20261113.en.md)) found three kinds of defect that other tests may also have.
-This record gives the result of searching the whole suite for them.
-The verdicts come from the standard alone; no simulator output was used.
-No test was changed in this search.
-
 <a id="method"></a>
 
 ## Method
 
 - For patterns 1 and 2, a script that is not kept searched the 626 C files of the tests. I read the code at every place it found.
-- Pattern 3 concerns the 63 simulation tests with timing checks. For the 42 of Clauses 31 and 32 that pass on Ghost alone, the review already checked the changes at time 0. One AI review read the other 21 (the seven outside Clauses 31 and 32 that pass on Ghost alone, and 14 others), for changes at time 0 only.
 - All checks were made by AI. They are not an independent human review.
 
 <a id="pattern-1"></a>
@@ -51,8 +45,6 @@ By 36.10.2 the routines of `vlog_startup_routines` can call only `vpi_register_s
 | `ch39/test_vpi_assertion_system_control` | Registers `cbAssertionSys…` | Recorded |
 | `ch36/test_vpi_compatibility_1800v2017_mode`, `ch36/test_vpi_compatibility_1800v2023_mode` (two tests) | Calls `vpi_printf` and other routines | New; no simulator passes them now |
 | `ch20/test_assertcontrol_callbacks_system` | Registers `cbAssertionSys…` | New; no simulator passes it now |
-| `ch38/test_vpi_array_get_formats`, `ch38/test_vpi_get_array_static` (two tests) | Registers `cbAfterDelay` | New; Verilator and Ghost pass them |
-| `ch38/test_vpi_release_remove_signatures` | Registers `cbAfterDelay` | New; Icarus and Ghost pass it |
 
 - The following are not counted as defects. `ch36/test_vpi_end_of_simulation_after_final` and a few others call `vpi_printf` only when a registration fails, which does not touch the expectation. In `ch38/test_vpi_startup_routines_null_end` the `vpi_printf` is in a routine after the NULL entry of the array, which is never called; that is what the test checks.
 
@@ -69,5 +61,4 @@ At time 0 a port net changes from z to a value (6.7.1, 4.9.1, 4.9.6). When that 
 
 ## What happens next
 
-- The seven new tests (one of pattern 1 and six of pattern 2) are not among the tests that pass on Ghost alone. Like the other defects, they will be corrected when Ghost's results are saved again. For three of them the results of Icarus or Verilator change too.
-- The figures of the review of the tests that only Ghost passes are unchanged. The coverage figures are unchanged.
+Use the relevant clauses and independent controls for follow-up checks.

@@ -13,8 +13,8 @@
 | 層 | 内容 |
 | --- | --- |
 | `pass_nowhere` | どのシミュレータでも一致しない |
-| `ghost_only` | Ghostだけが一致する |
-| `kirimasim_ghost` | kirimasimとGhostだけが一致する |
+| `xezim_only` | Xezimだけが一致する |
+| `kirimasim_xezim` | kirimasimとXezimだけが一致する |
 | `reference_pass` | 最新のIcarus Verilog・Verilator・Lyraのどれかが一致する |
 
 - 結果は、その実行が記録した入力の指紋が、いまのテストの指紋と同じときだけ使います。実行の後でテストが変わっていれば、その実行の結果では分けません。
@@ -27,11 +27,11 @@
 ```sh
 git fetch origin refs/heads/results:refs/remotes/origin/results
 mkdir -p results/latest
-for s in icarus verilator kirimasim lyra ghost; do
+for s in icarus verilator kirimasim lyra xezim; do
   git show origin/results:latest/$s.json > results/latest/$s.json
 done
 python3 tools/review_sample.py sample --results results/latest --output review-sheet \
-  --seed 20261120 --count pass_nowhere=8 --count ghost_only=32 --count kirimasim_ghost=20
+  --seed 20261120 --count pass_nowhere=8 --count xezim_only=32 --count kirimasim_xezim=20
 ```
 
 - 層ごとに、シードと層の名前から作った乱数で、名前順に並べたテストから選びます。同じシード・同じ入力からは同じ標本になります。ある層の本数を変えても、ほかの層の標本は変わりません。

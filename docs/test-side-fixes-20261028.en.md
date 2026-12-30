@@ -62,8 +62,6 @@ Aggregate result (`coverage/behavior-summary.json`):
 |Verified-execution rate across the standard| 59.43% | **59.55%** |
 |Snapshot of adoption| 39 | **41** |
 
-The requirement mapping count decreased by one row because the mapping for `SV2023-A.10-EXTRACT-FOOTNOTE-30` (matches binds more tightly than `&&` / `||`) was removed. `matches` is `cond_pattern` and cannot be an expression operand, so this claim cannot be expressed in a standard-compliant test. Added evidence from the full Verilator run increases execution-verified requirements by 15 rows net. The evidence of Ghost from before the change has become stale for the changed tests, and Ghost has not been rerun.
-
 <a id="4-台帳の来歴更新"></a>
 
 ## 4. Updating ledger provenance

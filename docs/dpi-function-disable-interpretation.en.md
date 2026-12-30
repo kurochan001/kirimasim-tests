@@ -19,6 +19,14 @@ An imported function can call only exported functions (35.8), and a function can
 
 The same point of 9.6.2 without DPI is `SV2023-9.6.2-EXTRACT-FUNCTION-DISABLE-CALLER-UNDEFINED`, whose [test](../tests/ch9/test_function_disable_caller_observation.sv) compares no result of the undefined operation.
 
-## Observation
+<a id="outer-task-after-function-ack"></a>
 
-kirimasim `9559fb63b20e` follows reading b. It ends both tests with exit code 2 and the message `disable in a function of a block or task outside the function` at the disable statement. Its scheduler specification names 9.6.2 as the reason for this error.
+## Function acknowledgement and the outer task
+
+The [transfer test](../tests/ch35/test_dpi_disabled_transfer_values.sv) uses `task_stop` disabling `task_worker` as its task control. Under 35.9 it checks the exported task's return status separately from the state the importing task reads with `svIsDisabledState()` immediately on return. Both are 1 when the caller's block is disabled. Disabling only the exported task itself is a separate case.
+
+The path where `function_stop` disables `function_worker` assumes reading a. The test requires the inner imported function to call `svAckDisabledState()` once before returning if disabled. That acknowledgement alone cannot establish the state of the outer task. The outer checks independently require an exported task status of 1 and a disabled state of 1. A trial with supplied caller information is kept separate from one without it.
+
+Under reading b, 9.6.2 leaves the function path undefined. A difference on that path alone cannot establish nonconformance. The test compares values on ordinary completion. After disable, the output, inout and function return values visible to a peer process have no fixed expected values.
+
+The [checker regression tests](../tools/test_dpi_disabled_values.py) vary the inner acknowledgement, the two outer checks and the transferred values independently using synthetic inputs. They provide no simulation evidence.

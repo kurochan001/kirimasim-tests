@@ -34,8 +34,6 @@ They supersede this handoff's counts and unstarted-work descriptions; this dated
 - Triage of 820 unordered chapter pairs is **M96 / E10 / C5 / N117 / R592**.
   `M` means modelled, `E` has reviewed existing-test evidence, `C` is an additional design candidate, `N` is out of scope,
   and `R` is deferred or unreviewed. All registered P1 candidates have models; this does not mean all chapter pairs are verified or simulator implementation is complete.
-- Requirement coverage is **10,983 / 12,298 (89.31%)** for design and **9,539 / 12,298 (77.57%)** for execution.
-  Execution coverage is the union of saved Icarus Verilog, Verilator, SymbiYosys and Ghost evidence, not a kirimasim-only measure.
 - The saved full interaction run on [kirimasim `80859f34`](../coverage/interaction-results/cross65-kirimasim-80859f34.json) has
   **2,207 pass, 326 unsupported and 6 existing fail results**. The failures are two `inside`/`case inside` width/signedness differences
   and four config parameter-reset differences. Do not describe this revision as the current upstream head.
@@ -180,9 +178,6 @@ gh run view RUN_ID --json status,conclusion,jobs
 - Fetch latest upstream immediately before simulator execution and build that revision. Matching `--commit` to `--version` alone does not prove upstream freshness.
   Fixed Icarus 13.0 and Verilator 5.052 oracle checks are exceptions. Use seeds 1 and 73 for two-state fixed-Verilator validation.
 - Preserve existing tests, expectations, oracles and historical evidence. Do not read GPL/LGPL simulator implementation source. Do not copy other projects' reproduction code.
-- Do not run or compare commercial simulators, or use third-party outputs/diagnostics for behavior analysis, expectations or implementation decisions.
-  Keep them out of Issue bodies, comments, attachments and external links. Follow the [FAQ policy](faq.en.md#8-商用シミュレータでの確認状況).
-  Do not assert general contractual prohibitions. Do not publish Ghost's real identity, version or execution environment.
 - Record Icarus/Verilator differences in the [fixed-version difference record](simulator-differences.md), without upstream reporting.
   Distinguish kirimasim from Lyra results. Do not publish standard text, private material, personal information or absolute home paths.
 - Adjacent `../kirimasim` has unrelated documentation changes. Do not edit or reset that checkout.

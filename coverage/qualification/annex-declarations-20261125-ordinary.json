@@ -2,28 +2,6 @@
   "schema": 1,
   "mode": "ordinary suite execution",
   "simulators": {
-    "ghost": {
-      "simulator": "ghost",
-      "name": "Ghost",
-      "version": "private build 6fa9a05abb0c",
-      "tests": {
-        "ch13/test_annex_tf_identifier_list": {
-          "status": "pass",
-          "inputs_sha256": "c74e6e26b3d9189e68512d0771b12910cc08a7815d7c63a6d3acb981bfb0189b"
-        },
-        "ch19/test_annex_set_expression_construction": {
-          "status": "pass",
-          "inputs_sha256": "2b555bd1a153efa16be61207353d5fbf6a3c85960818d239cc7f3c904916903a"
-        }
-      },
-      "generated_at": "2026-11-25T06:31:43.968267+00:00",
-      "runner_sha256": "db10cce0df0f0aca35049adc52b8a36346069b11cab5217cc9fe4b8015bae0ff",
-      "runner_changed": false,
-      "configuration": {
-        "binary_sha256": "6fa9a05abb0c2bb99bcb32d01a91bdea937dfc8954302cbbfb2de97e761792f4",
-        "profile_sha256": "6e5e362a4d3c8b991374334693f50c070e4fb6d99fff7267e42407c8cd197665"
-      }
-    },
     "icarus": {
       "simulator": "icarus",
       "name": "Icarus Verilog",

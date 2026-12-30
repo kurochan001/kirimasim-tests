@@ -21,40 +21,26 @@
 
 ![Nightlyはmainで実行する。シミュレータ別のジョブと、Lyraのビルド・4分割テスト・統合から得られた結果JSONを公開ジョブが集約する。](diagrams/nightly-flow.ja.svg)
 
-Nightlyは毎晩`main`で、icarus・verilator・kirimasim・lyra-build・lyra-shards（4分割）・lyra（統合）・xezim-build・xezim・ghost・publishを実行します。
-[公開レポート](https://github.com/kurochan001/kirimasim-tests/blob/results/README.ja.md)で最新の結果を確認できます。以下は[12月29日のレポート](https://github.com/kurochan001/kirimasim-tests/blob/d8bd723173c4c7c5542dea6478ea34b117a0f072/README.ja.md)（[実行52433672528](https://github.com/kurochan001/kirimasim-tests/actions/runs/52433672528)）に固定した比較例です。スイート `6b2105298` の23,221本から形式検証専用272本を引いた **22,949本** が各シミュレータの対象です。
-
 | この回の指標 | 結果 | 数え方 |
 | --- | ---: | --- |
 | kirimasim `47050bf6049c` の一致数 | 22,817 / 22,949 | ほかに不一致60本、既知の差異1本、未対応71本 |
 | kirimasim の規格適合テスト一致数 | 22,819 / 22,948 | 解釈保留2本を独立プローブ2本と入れ替え、他ツール専用の1本を除外 |
-| [実行で確認できた要求](https://github.com/kurochan001/kirimasim-tests/blob/d8bd723173c4c7c5542dea6478ea34b117a0f072/behavior-coverage-summary.md) | 10,003 / 12,332 | この回の各シミュレータで確認できた要求を重複なく集計 |
+| [実行で確認できた要求](https://github.com/kurochan001/kirimasim-tests/blob/results/behavior-coverage-summary.md) | 9,849 / 12,332 (79.87%) | 公開対象の実行記録だけを使い、要求ごとに重複を除きます。 |
+
+集計対象は Icarus Verilog、Verilator、kirimasim、Lyra、Xezim です。出所を確認できない結果は過去の集計からも除外しました。
 
 [現行の収録内容](../README.ja.md#contents)や[mainの保存実行の集計](behavior-coverage-summary.md)とは、対象のテストと実行範囲が違います。比較するときはスイートのコミットを確認してください。
 
 ### 過去の公開実行と実行環境の変更
 
-Xezimは[2026-12-12（UTC）の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846)から公開履歴に含まれています。[2026-12-17の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230)では、スイート `08796c26` の23,135本からformal専用272本を除く22,863本について、6シミュレータの結果を公開しました。[この回の進捗図](diagrams/suite-progress.ja.svg)で各ビルドと集計の違いを確認できます。
+Xezimは[2026-12-12（UTC）の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846)から公開履歴に含まれています。[2026-12-17の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230)では、スイート `08796c26` の23,135本からformal専用272本を除く22,863本について、5シミュレータの結果を公開しました。[この回の進捗図](diagrams/suite-progress.ja.svg)で各ビルドと集計の違いを確認できます。
 最新の実行の結果は[`results`ブランチのレポート](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)にあります。
 
-[2026-12-06（JST）の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/47537912140)は手動でスイート `9bf0dd389` に対して起動し、全ジョブが成功しました。スイートには23,099本が収録され、各シミュレータは形式検証専用272本を除く同じ22,827本を集計しました。厳格モードのGhostは22,796本が一致、27本が未対応、4本が不一致でした。kirimasim `214df8c530d0` は18,761本が一致、235本が不一致、3,830本が未対応、既知の差異が1本でした。Lyraは19,432本が一致、1,185本が不一致、2,210本が未対応でした。
-
-その前の[2026-11-23の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/45088300638)では、スイート `c3179844` には16,338本が収録されていました。各シミュレータが集計したのは、形式検証専用267本を除く16,071本です。厳格モードのGhostは16,071本すべてが一致し、kirimasimは13,160本が一致、293本が不一致、2,618本が未対応でした。
-
-分割導入前に最後に成功したNightlyは2026-11-18の[実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/44217725110)で、suite `befffe90`を対象にしました。
-2026-11-19の[実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/44540686011)はsuite `68ce2bc2`を対象にし、Ghostを含む6ジョブは成功しましたが、lyraのテストステップが345分の上限に達しました。lyraの結果JSONはなく、ほかのシミュレータの結果は公開されています。
-この時間切れへの対策として、LyraのテストをIDのSHA-256で4分割し、全分割の担当テスト・入力とランナーの指紋・版・コンパイラ設定が揃う場合だけ統合するようにしました。分割のartifactは公開対象の`results-*`と分けます。
-
 最初に検証した4分割の実行はsuite `03b2e107`を使用し、全11ジョブが成功して結果を公開しました。Lyraはシミュレーション16,004本を収録し、テストステップの最長は91.8分でした。統合結果は13,384 pass、1,735 unsupported、885 failの判定を保持しました。担当テスト、入力とランナーの指紋、共通のビルドと設定、各テストの判定と理由を照合しました。[Nightly 44631823505](https://github.com/kurochan001/kirimasim-tests/actions/runs/44631823505) · [検証記録](../coverage/qualification/lyra-nightly-shards-20261120.json)
-
-2026-11-15の[実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/43651437455)はsuite `ed5ded9a`が対象で、Ghostのパーサ取得中に失敗し、ビルド・テストには進みませんでした。kirimasimのランダム照合とpublishを含む、ほかの6ジョブは成功しました。元の実行にはGitの直接の診断が残っていません。その後の取得専用の診断でアクセス失敗を再現し、CIの取得先設定が現在の依存先設定と食い違っていることを確認しました。
-開発を引き継ぐときは、[現在の引き継ぎ資料](../CODEX-HANDOFF.ja.md)を参照してください。この節の以下の記録は、以前の確認時点のものです。
 
 手動の[Parser checkout diagnostic](https://github.com/kurochan001/kirimasim-tests/actions/workflows/parser-checkout.yml)は、Nightlyから直接取り出した2つの取得スクリプトを、同じリポジトリのシークレットとrunnerイメージで実行します。パーサには専用の読み取り専用deploy keyでアクセスします。任意の`check_identity`入力は、失敗後に鍵の認証と取得先への適合を調べ、固定ラベルだけを出します。シミュレータのビルド・実行、生ログのアップロード、結果の公開は行いません。Nightlyの残りの処理とは分けて取得を確認する診断です。
 
 修正前の[通常のHTTPS診断](https://github.com/kurochan001/kirimasim-tests/actions/runs/43701395419)、[トークンを隔離した診断](https://github.com/kurochan001/kirimasim-tests/actions/runs/43702092207)、[匿名の診断](https://github.com/kurochan001/kirimasim-tests/actions/runs/43702094330)はいずれも、パーサのfetchを3回試して「認証またはリポジトリへのアクセス」の分類で失敗しました。依存先専用のSSH鍵を追加した後の[鍵の照合](https://github.com/kurochan001/kirimasim-tests/actions/runs/43705154602)で、CIの取得先が鍵の読める依存先と異なることを確認しました。この履歴にあるHTTPSの比較モードは削除済みです。
-
-CIの取得先を依存先の設定に合わせ、パーサの認証をジョブのトークンから専用の読み取り専用deploy keyへ変更しました。ジョブのトークンでは別の非公開リポジトリを読めないことは、[checkoutの説明](https://github.com/actions/checkout/blob/main/README.md#checkout-multiple-repos-private)に記載されています。パーサの参照先と取得先ディレクトリの指定は維持しました。`20114a39`による[修正後の1回目](https://github.com/kurochan001/kirimasim-tests/actions/runs/43705412434)と[2回目](https://github.com/kurochan001/kirimasim-tests/actions/runs/43705457958)の診断は成功しました。取得の回復は確認済みです。2026-11-19のNightlyではGhostの取得・ビルド・テストが成功しましたが、全体は上記のlyraの時間切れで失敗しました。
 
 ### 個別artifactまで照合した以前の状態
 
@@ -182,18 +168,6 @@ kirimasim `d73d8922dfa2`の固定suiteは7,863 pass・2,408 unsupported・133 fa
 **日本時間では翌日04:23に開始予定**です。結果の更新時刻は固定ではありません。
 GitHub側の開始遅延、待機中の実行、シミュレータのビルド・テスト時間によって遅くなることがあります。
 
-Icarus、Verilator、kirimasim、Lyra、Ghost、Xezimの6ジョブが終了してから、`publish`が実行されます。
-Ghostは、公開前の正体不明なシミュレータが仮名で参加する枠です。
-毎晩、他の参加者と同じテストを実行し、正体やソースを伏せたまま結果を公開します。
-ビルドの識別には実行ファイルのハッシュを使い、取得先・内部の診断・ビルドログは公開しません。
-nvcは2026年10月24日に比較対象へ加えましたが、SystemVerilogへの対応が少ないため、10月25日に外しました。それまでのnvcの結果は`history.json`に残りますが、推移図とレポートには描きません。
-Lyraはビルド用のジョブ（`lyra-build`）で実行ごとに`main`先端のコミットを取得し、テストを実行する`lyra-shards`ジョブへ渡します。そのSHAをソース取得・キャッシュキー・結果記録で共通に使い、同じコミットのビルドだけを再利用します。未キャッシュのコミットは`lyra-build`で再ビルドするので、テストのジョブはビルドの時間を使いません（[履歴](history.ja.md#2026-11-09-lyra-build-job)を参照）。`lyra-build`は先にソースを取得し、取得に失敗したときやチェックサムが合わないときは5回まで試します。そのあとで1回だけビルドします。`lyra-shards`は4つの並列ジョブで、テストIDのSHA-256で分けた互いに重ならない部分を実行し、各テストステップは345分で止まります。`lyra`ジョブは4つの分割がすべて成功したときだけ、担当テスト・入力とランナーの指紋・版・コンパイラ設定を確かめて1つの`lyra.json`に統合します。過去のGitHubランナーでのビルドには40〜90分かかりました。Lyraは各テストをランナーのGCC（`--cxx c++`）でビルドします。Lyra `4872d420`からはランナーのclang 18ではLyraのランタイムをコンパイルできず、2026-11-07と11-08のLyraのジョブが止まりました（[履歴](history.ja.md#2026-11-08-lyra-host-compiler)を参照）。
-Xezimも同じく、ビルド用のジョブ（`xezim-build`）で実行ごとに`main`先端のコミットを取得し、そのSHAをソース取得・キャッシュキー・結果記録に使って`xezim`ジョブへ渡します。未キャッシュのコミットは`xezim-build`で`cargo build --release`し、実行ファイルとVPIのビルドに使う`include/`のCヘッダをキャッシュに保存します。
-`publish`は`main`の実行だけが行います。ほかのブランチで手動実行した場合、結果はartifactとして残るだけで、公開はされません。
-`publish`が結果を集計して`results`ブランチへpushすると、READMEから参照しているグラフと結果レポートが更新されます。
-`main`へのpushと、Nightly結果の公開は別の処理です。
-
-
 ローカル結果を公開グラフにも反映する場合は、`main`への結果保存に加え、
 `tools/results_history.py update --source local`で`results`ブランチの履歴・グラフ・表を
 更新してpushします。実行時刻と実際に使ったスイートのコミットを指定し、結果JSONへのリンクを付けます。
@@ -206,7 +180,6 @@ Xezimも同じく、ビルド用のジョブ（`xezim-build`）で実行ごと�
 この時刻は`tools/results_history.py update`がレポートを生成した時刻で、ワークフローの開始時刻ではありません。
 日本時間へ換算するには9時間を足します。日付が変わる場合もあります。
 開始時刻・待機状態・終了状態は、レポートの`workflow run`リンク先で確認できます。
-
 
 <a id="starting-a-new-run-on-current-main"></a>
 
@@ -272,8 +245,6 @@ kirimasimのランダム比較も、版`2c81a591105b`、seed `41359514776`で96�
 
 - スイート：[`73af6e95`](https://github.com/kurochan001/kirimasim-tests/commit/73af6e954828221c3c7447dd13cd3a271ae5bb55)、9,203本。
 - レポート生成：2026年10月31日11:16 JST（02:16 UTC）。
-- 各シミュレータの対象：formalの268本を除く8,935本。Ghostもこの回ではformalを除いています。
-- 一致した本数：Icarus 5,701、Verilator 5,265、kirimasim 6,468、Lyra 6,933、Ghost 8,036。
 - kirimasimの版：`17b7192b4f05`。Lyraの版：`e13a017966a5`。
 
 これは対象コミットでの保存記録です。現在のスイートの本数や、別の版での保存クロス実行へ
@@ -334,10 +305,6 @@ Lyraが各テストをGCCでビルドするようになってから最初の[202
 [2026年11月19日の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/44540686011)では、ビルドを分けてもLyraのテストステップが345分の上限に達しました。
 これ以降、Lyraのテストは4分割で実行します。最初に検証した4分割の実行（suite `03b2e107`）では、テストステップの最長は91.8分でした（[上記](#latest-verified-checkpoint)）。
 
-Verilatorのジョブでは、各プロセスのアドレス空間を6GBに制限しています（`ulimit -v`）。Lyraの各分割、Ghost、Xezimのジョブにも同じ制限があります。
-名前付きシーケンスが互いを参照する規格違反のコード（`tests/ch16/test_illegal_sequence_cycle_through_bodies.sv`）で、Verilatorが再帰を止めずにランナーのメモリ（16GB）を使い切り、GitHubがジョブを止めたためです。
-制限の下では、そのテストだけが失敗します。
-
 <a id="when-current-and-nightly-test-counts-differ"></a>
 
 ## 現在のテスト数とNightlyの本数が違う場合
@@ -358,11 +325,8 @@ IEEE 1800-2023の全動作に対する網羅率とは別の指標です。
 
 ![修正前後の JSON でテスト ID・入力ハッシュ・ランナー・実行設定を照合する。比較できるケースの合否を確認し、差分や欠落があるケースは別に記録する。](diagrams/run-comparison.ja.svg)
 
-1. 両ビルドで同じテストを実行します。実行ごとに別の `--json` へ保存し、スイートと各シミュレータのコミットを記録します。ランナー、起動設定、seed を揃えます。Ghost では `configuration.profile_sha256` が実行プロファイルを、`configuration.binary_sha256` が実行ファイルを識別します。
 2. 両方の JSON で `runner_sha256` と `tests` 以下の結果を照合します。共通するテスト ID ごとに `inputs_sha256` の一致を確認し、`runner_changed` や `inputs_changed` が真の結果を比較対象から外します。入力の指紋には設計、期待出力、インクルードなどの関連ファイルが含まれます。結果がないケースと入力が変わったケースは別に記録します。
 3. 条件が揃ったケースで `fail` → `pass` と `pass` → `fail` を数え、実行対象と件数を添えて報告します。一部のテストを再実行した場合は、Nightly 全体の結果と別の記録にします。
-
-引き継ぎ資料には、追加した3,936件を実行し、58件の失敗を既報の2件に対応付けた記録があります。[Ghost のFail調査](../HANDOFF.ja.md#ghost-triage)
 
 <a id="where-to-find-requirement-coverage"></a>
 
@@ -393,17 +357,11 @@ IEEE 1800-2023の全動作に対する網羅率とは別の指標です。
 両言語は同じ保存結果を使い、公開処理でシミュレータを再実行したり、生のJSONを変更したりはしません。
 公開ブランチへの追加ファイルの反映は、更新後のツールを使った公開処理が完了してからです。
 
-mainの保存済み証跡には固定バージョンの実行、部分再実行、Ghostのローカル全件実行、kirimasimのローカル実行があり、
-Nightlyは各シミュレータの開発版で実行します。
-対象コミット・実行範囲・版が異なるため、両者の割合を同一条件の結果として比較しないでください。
-集合証拠は同じ実行回の全メンバーの成功を必要とし、別実行の部分成功は合成しません。
-
 <a id="troubleshooting-missing-updates"></a>
 
 ## 更新されていないときの確認順
 
 1. 実行一覧で開始済みか、待機中かを確認します。04:23を過ぎても開始遅延の場合があります。
-2. 開始済みならシミュレータのジョブ（icarus・verilator・kirimasim・lyra-build・4つのlyra-shards・lyra・ghost）と`publish`の状態を確認します。
 3. `publish`が成功したら、公開レポートの時刻・`suite commit`・本数を確認します。
 4. グラフだけが古く見える場合は、公開レポートと`results`ブランチの更新履歴も確認します。
 

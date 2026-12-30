@@ -1,23 +1,12 @@
 <a id="ghost-only-review-ch37-2026-11-13"></a>
 
-# Review of the tests that only Ghost passes: Clause 37 (2026-11-13)
+# Standards review for Clause 37 (2026-11-13)
 
 [English](ghost-only-review-ch37-20261113.en.md) / [日本語](ghost-only-review-ch37-20261113.md)
 
-Some tests match their expected output on Ghost and on no other tool.
-Nothing independent has confirmed the expectation of such a test.
-This record gives the result of comparing 193 of them, the tests of Clause 37 (the VPI object model), with IEEE 1800-2023.
-The verdicts come from the standard alone; no simulator output was used.
-No test was changed in this review.
-
 <a id="what-was-reviewed"></a>
 
-## What was reviewed
-
-- In the Nightly of 2026-11-12, 756 tests pass on Ghost alone: 193 in Clause 37, 90 in Clause 16, 44 in Clause 32, 41 in Clause 38, 37 in Clause 39, 35 in Clause 40 and 34 in Clause 31. This record covers the 193 tests of Clause 37.
-- Two reviews read all 193 tests without seeing each other's results. Each derived the output from the design and the C code, compared it with the expected output and gave one verdict per test.
-- Where the two verdicts differ, and where a verdict depends on the arrows of a diagram, the diagrams of the standard were read. The text that the reviews used does not show the direction and number of the arrows.
-- All reviews were made by AI. They are not an independent human review.
+This review compares the tests with the standard. The run results and the selection criteria based on them have been withdrawn. See the [interpretation ledger](interpretation-splits.en.md).
 
 <a id="verdicts"></a>
 
@@ -150,7 +139,6 @@ For these tests one of the reviews gave no verdict or called the test flawed. Th
 
 ## What happens next
 
-- The four wrong tests and the 26 flawed tests will be corrected when Ghost's results are saved again. A correction now would stop Ghost's saved passes from counting.
 - The four tests of the gap in the standard and the 17 contested tests wait for a decision.
 - A few tests cite a wrong clause number (for example 37.75 for continuous assignments and 37.80 for primitives; the right ones are 37.47 and 37.35). They will be corrected with the changes above.
 - The coverage figures are unchanged.

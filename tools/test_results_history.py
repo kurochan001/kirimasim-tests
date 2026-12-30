@@ -28,12 +28,12 @@ class ResultsHistoryTests(unittest.TestCase):
             "simulators": {"icarus": history.summarize(
                 result("icarus", "Icarus Verilog", {"ch6/test_one": "pass"}), None)},
         }
-        self.ghost = result("ghost", "Ghost", {"ch6/test_one": "pass", "ch9/test_two": "fail"})
+        self.xezim = result("xezim", "Xezim", {"ch6/test_one": "pass", "ch9/test_two": "fail"})
 
     def import_local(self):
         history.save_json(self.directory / "history.json", {"runs": [self.nightly]})
         source = self.directory / "guest.json"
-        history.save_json(source, self.ghost)
+        history.save_json(source, self.xezim)
         with mock.patch.object(history.suite_stats, "collect", return_value={
                 "totals": {"tests": 2}, "chapters": {6: {"tests": 1}, 9: {"tests": 1}}}):
             return history.update(self.directory, [source], "b" * 40,
@@ -42,14 +42,16 @@ class ResultsHistoryTests(unittest.TestCase):
 
     def test_prune_drops_simulators_without_a_runner_except_retired_ones(self):
         run = {**self.nightly, "simulators": {**self.nightly["simulators"],
-                                              "nvc": {"name": "nvc"}, "other": {"name": "x"}}}
+                                              "nvc": {"name": "nvc"}, "other": {"name": "x"},
+                                              "ghost": {"name": "Ghost"}}}
         history.save_json(self.directory / "history.json", {"runs": [run]})
-        for sim in ("icarus", "nvc", "other"):
+        for sim in ("icarus", "nvc", "other", "ghost"):
             history.save_json(self.directory / "latest" / f"{sim}.json", {"tests": {}})
         runs = history.prune(self.directory)
         self.assertEqual(list(runs[0]["simulators"]), ["icarus", "nvc"])
         saved = json.loads((self.directory / "history.json").read_text(encoding="utf-8"))
         self.assertNotIn("other", json.dumps(saved))
+        self.assertNotIn("ghost", json.dumps(saved))
         self.assertEqual(sorted(p.stem for p in (self.directory / "latest").glob("*.json")),
                          ["icarus", "nvc"])
 
@@ -69,8 +71,8 @@ class ResultsHistoryTests(unittest.TestCase):
         runs = history.load_history(self.directory)
         self.assertEqual(runs[0], before)
         self.assertEqual(imported["source"], "local")
-        self.assertEqual(set(imported["simulators"]), {"ghost"})
-        latest = json.loads((self.directory / "latest/ghost.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(imported["simulators"]), {"xezim"})
+        latest = json.loads((self.directory / "latest/xezim.json").read_text(encoding="utf-8"))
         self.assertEqual(latest["source"], "local")
         self.assertEqual(latest["suite_commit"], "b" * 40)
         self.assertEqual(latest["tests"], {"ch6/test_one": "pass", "ch9/test_two": "fail"})
@@ -87,7 +89,7 @@ class ResultsHistoryTests(unittest.TestCase):
         self.add("2026-10-27T00:00:00Z", {"ch6/test_one": "pass", "ch6/test_two": "pass"})
         newest = json.loads((self.directory / "latest/icarus.json").read_text(encoding="utf-8"))
         earlier = self.add("2026-10-25T00:00:00Z", {"ch6/test_one": "fail"})
-        self.add("2026-10-26T00:00:00Z", {"ch6/test_one": "pass"}, "ghost", "Ghost")
+        self.add("2026-10-26T00:00:00Z", {"ch6/test_one": "pass"}, "xezim", "Xezim")
         runs = history.load_history(self.directory)
         self.assertEqual([r["time"] for r in runs], [
             "2026-10-25T00:00:00Z", "2026-10-26T00:00:00Z", "2026-10-27T00:00:00Z"])
@@ -104,7 +106,7 @@ class ResultsHistoryTests(unittest.TestCase):
         latest = history.latest_snapshots(runs)
         self.assertEqual(latest["icarus"][0]["time"], "2026-10-27T00:00:00Z")
         self.assertEqual(latest["icarus"][1]["counts"]["pass"], 2)
-        self.assertEqual(latest["ghost"][0]["time"], "2026-10-26T00:00:00Z")
+        self.assertEqual(latest["xezim"][0]["time"], "2026-10-26T00:00:00Z")
         report = (self.directory / "README.md").read_text(encoding="utf-8")
         self.assertIn("Latest run: 2026-10-27 00:00 UTC", report)
         # The lines of the charts go forward in time.
@@ -136,31 +138,31 @@ class ResultsHistoryTests(unittest.TestCase):
 
     def test_a_rerun_replaces_its_record_and_is_compared_with_the_run_before(self):
         self.publish("2026-11-19T00:00:00Z", {"icarus": {"ch6/a": "fail", "ch6/b": "pass"},
-                                              "ghost": {"ch6/a": "fail", "ch6/b": "fail"}},
+                                              "xezim": {"ch6/a": "fail", "ch6/b": "fail"}},
                      "https://example.test/runs/1")
         # The first attempt of run 2 lacks Icarus, whose build failed.
-        self.publish("2026-11-20T00:00:00Z", {"ghost": {"ch6/a": "pass", "ch6/b": "fail"}},
+        self.publish("2026-11-20T00:00:00Z", {"xezim": {"ch6/a": "pass", "ch6/b": "fail"}},
                      "https://example.test/runs/2")
         # The rerun publishes every simulator again.
         again = self.publish("2026-11-20T03:00:00Z",
                              {"icarus": {"ch6/a": "pass", "ch6/b": "pass"},
-                              "ghost": {"ch6/a": "pass", "ch6/b": "fail"}},
+                              "xezim": {"ch6/a": "pass", "ch6/b": "fail"}},
                              "https://example.test/runs/2")
         runs = history.load_history(self.directory)
         self.assertEqual([r["run_url"] for r in runs],
                          ["https://example.test/runs/1", "https://example.test/runs/2"])
-        self.assertEqual(again["simulators"]["ghost"]["changes"]["passing"], 1)
+        self.assertEqual(again["simulators"]["xezim"]["changes"]["passing"], 1)
         self.assertEqual(again["simulators"]["icarus"]["changes"]["passing"], 1)
-        latest = json.loads((self.directory / "latest/ghost.json").read_text(encoding="utf-8"))
+        latest = json.loads((self.directory / "latest/xezim.json").read_text(encoding="utf-8"))
         self.assertEqual((latest["run_url"], latest["tests"]["ch6/a"]),
                          ("https://example.test/runs/2", "pass"))
-        previous = json.loads((self.directory / "latest/previous/ghost.json")
+        previous = json.loads((self.directory / "latest/previous/xezim.json")
                               .read_text(encoding="utf-8"))
         self.assertEqual(previous["run_url"], "https://example.test/runs/1")
         # A third publish of the same run still compares with run 1.
-        third = self.publish("2026-11-20T05:00:00Z", {"ghost": {"ch6/a": "pass", "ch6/b": "fail"}},
+        third = self.publish("2026-11-20T05:00:00Z", {"xezim": {"ch6/a": "pass", "ch6/b": "fail"}},
                              "https://example.test/runs/2")
-        self.assertEqual(third["simulators"]["ghost"]["changes"]["passing"], 1)
+        self.assertEqual(third["simulators"]["xezim"]["changes"]["passing"], 1)
         self.assertIn("icarus", third["simulators"])
         self.assertEqual(len(history.load_history(self.directory)), 2)
 
@@ -185,13 +187,13 @@ class ResultsHistoryTests(unittest.TestCase):
         self.import_local()
         table = history.latest_results_table(history.load_history(self.directory))
         icarus = next(line for line in table.splitlines() if "Icarus Verilog" in line)
-        ghost = next(line for line in table.splitlines() if "| Ghost |" in line)
+        xezim = next(line for line in table.splitlines() if "| Xezim |" in line)
         self.assertIn("2026-10-26 00:00", icarus)
         self.assertIn("| nightly | 1 (100.0%)", icarus)
         self.assertIn("a" * 40, icarus)
-        self.assertIn("2026-10-27 16:21", ghost)
-        self.assertIn("| local | 1 (50.0%)", ghost)
-        self.assertIn("b" * 40, ghost)
+        self.assertIn("2026-10-27 16:21", xezim)
+        self.assertIn("| local | 1 (50.0%)", xezim)
+        self.assertIn("b" * 40, xezim)
         japanese = history.latest_results_table(history.load_history(self.directory), language="ja")
         self.assertIn("| シミュレータ | バージョン | 実行 (UTC)", japanese)
         self.assertEqual(japanese.splitlines()[2:], table.splitlines()[2:])
@@ -200,7 +202,7 @@ class ResultsHistoryTests(unittest.TestCase):
         self.import_local()
         svg = (self.directory / "charts/chapters.svg").read_text(encoding="utf-8")
         ET.fromstring(svg)
-        for text in ("Icarus Verilog", "Ghost", "2026-10-26 00:00 UTC",
+        for text in ("Icarus Verilog", "Xezim", "2026-10-26 00:00 UTC",
                      "2026-10-27 16:21 UTC", "Suite aaaaaaa / nightly", "Suite bbbbbbb / local"):
             self.assertIn(text, svg)
         self.assertIn("0/1  0%", svg)
@@ -218,7 +220,7 @@ class ResultsHistoryTests(unittest.TestCase):
         self.assertIn("(local)", report)
         self.assertIn("charts/chapters.svg?v=20261027T162103", report)
         self.assertIn("Icarus Verilog", report)
-        self.assertIn("Ghost", report)
+        self.assertIn("Xezim", report)
         self.assertNotIn("Retired Simulator", report)
         japanese = (self.directory / "README.ja.md").read_text(encoding="utf-8")
         self.assertIn("[ローカル実行結果](https://example.test/local-result.json)", japanese)
@@ -247,18 +249,18 @@ class ResultsHistoryTests(unittest.TestCase):
             self.assertIn("| nightly | 1 (100.0%)", report)
         self.assertIn("charts/chapters.svg?v=20261027T162103", english)
         self.assertIn("charts/chapters.ja.svg?v=20261027T162103", japanese)
-        for name in ("overview", "rate", "chapters", "status-icarus", "status-ghost"):
+        for name in ("overview", "rate", "chapters", "status-icarus", "status-xezim"):
             for suffix in ("", ".ja"):
                 self.assertTrue((self.directory / "charts" / f"{name}{suffix}.svg").is_file())
         chapter = (self.directory / "charts/chapters.ja.svg").read_text(encoding="utf-8")
         for value in ("章別の一致テスト数", "データ型", "スイート aaaaaaa / nightly",
                       "スイート bbbbbbb / local", "0/1  0%"):
             self.assertIn(value, chapter)
-        status = (self.directory / "charts/status-ghost.ja.svg").read_text(encoding="utf-8")
+        status = (self.directory / "charts/status-xezim.ja.svg").read_text(encoding="utf-8")
         self.assertIn("一致 (pass)", status)
         self.assertIn("不一致 (fail)", status)
         self.assertEqual(history.test_count_y_max(history.load_history(self.directory)), 1000)
-        for name in ("overview.svg", "overview.ja.svg", "status-ghost.svg", "status-ghost.ja.svg"):
+        for name in ("overview.svg", "overview.ja.svg", "status-xezim.svg", "status-xezim.ja.svg"):
             root = ET.fromstring((self.directory / "charts" / name).read_text(encoding="utf-8"))
             self.assertIn("1000", [node.text for node in root.iter("{http://www.w3.org/2000/svg}text")])
 

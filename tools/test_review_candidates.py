@@ -34,33 +34,33 @@ class ReviewCandidatesTests(unittest.TestCase):
         runs = {"icarus": run(a="known", b="known", c="fail", d="pass", e="pass", f="pass", g="fail"),
                 "kirimasim": run(a="fail", b="pass", c="unsupported", d="pass", e="fail", f="pass"),
                 "lyra": run(a="fail", b="fail", c="fail", d="fail", e="pass", f="fail"),
-                "ghost": run(a="fail", b="fail", c="fail", d="fail", e="fail", f="fail")}
+                "xezim": run(a="fail", b="fail", c="fail", d="fail", e="fail", f="fail")}
         found = rc.classify(entries, runs)
         self.assertEqual(found["spec_fail_all"], ["a"])
         self.assertEqual(found["kirimasim_only"], ["b"])
         self.assertEqual(found["spec_no_pass"], ["c"])
-        self.assertEqual(found["oracle_ghost_lyra"], ["d"])
+        self.assertEqual(found["oracle_xezim_lyra"], ["d"])
 
     def test_a_test_without_any_result_is_not_a_candidate(self):
-        found = rc.classify([entry("new")], {"ghost": run(old="fail")})
+        found = rc.classify([entry("new")], {"xezim": run(old="fail")})
         self.assertEqual(sum(map(len, found.values())), 0)
 
     def test_only_the_known_simulators_are_read(self):
         with tempfile.TemporaryDirectory() as directory:
-            for name in ("ghost", "other"):
+            for name in ("xezim", "ghost", "other"):
                 Path(directory, name + ".json").write_text(json.dumps(
                     {"version": name, "time": "t", "suite_commit": "c", "tests": {"x": "pass"}}), encoding="utf-8")
             runs = rc.load(Path(directory))
-        self.assertEqual(list(runs), ["ghost"])
+        self.assertEqual(list(runs), ["xezim"])
 
     def test_report_marks_an_older_suite_commit_and_absent_simulators(self):
-        runs = {"ghost": run(a="fail"), "lyra": {**run(a="fail"), "suite_commit": "old",
+        runs = {"xezim": run(a="fail"), "lyra": {**run(a="fail"), "suite_commit": "old",
                                                   "time": "2026-11-06T00:00:00Z"}}
         found = rc.classify([entry("a")], runs)
         text = rc.render("en", runs, found, [], rc.SOURCE_URL)
         self.assertIn("`old` (older suite commit)", text)
         self.assertIn("| Icarus Verilog | not available | | |", text)
-        self.assertIn("`Lf Gf`", text)
+        self.assertIn("`Lf Xf`", text)
 
     def test_clauses_with_only_spec_only_tests(self):
         clauses = rc.spec_only_clauses([entry("a", clauses=["4.9.3"]),
@@ -70,14 +70,14 @@ class ReviewCandidatesTests(unittest.TestCase):
         self.assertEqual(clauses, [{"clause": "4.9.3", "tests": 2}])
 
     def test_contested_tests_are_listed_apart_without_changing_the_counts(self):
-        runs = {"icarus": run(a="known", s="pass"), "ghost": run(a="pass", s="fail")}
+        runs = {"icarus": run(a="known", s="pass"), "xezim": run(a="pass", s="fail")}
         found = rc.classify([entry("a"), entry("s")], runs)
         plain = rc.render("en", runs, found, [], rc.SOURCE_URL)
         splits = [{"test": "s", "kind": "contested", "status": "unresolved"}]
         text = rc.render("en", runs, found, [], rc.SOURCE_URL, splits)
         self.assertNotIn("Tests with contested readings", plain)
         self.assertIn("## Tests with contested readings", text)
-        self.assertIn("| `contested` | `unresolved` | `Ip Gf` |", text)
+        self.assertIn("| `contested` | `unresolved` | `Ip Xf` |", text)
         self.assertEqual(text.split("| Tests with contested readings | 1 |")[0],
                          plain.split("\n\nResults:")[0] + "\n")
 

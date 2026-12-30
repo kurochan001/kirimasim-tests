@@ -82,14 +82,6 @@ pywellen か libfst がなければ、これらのテストは skip します。
 | kirimasim | 設計自身のダンプ | `--wave=<file>.fst`。時刻0からすべてをダンプし、設計の `$dumpfile` と `$dumpvars` を無視する |
 | Icarus Verilog | `vvp` | `vvp ... -fst`。名前は `$dumpfile` のもの |
 | Verilator | `--trace` でビルド | `--trace-fst` でビルド。名前は `$dumpfile` のもの |
-| Ghost | 設計自身のダンプ | `--fst <file>.fst` |
-
-kirimasim の `--wave` があるので、FST も確かめるテストは、時刻0に引数なしで `$dumpfile`
-と `$dumpvars` を呼びます。これは `--wave` と同じものを選びます。Verilator の FST の書き手は
-liblz4 を使います。Homebrew の macOS では `CPATH=/opt/homebrew/include` と
-`LIBRARY_PATH=/opt/homebrew/lib` を設定します。Ghost は、`tools/run_ghost.py` と同じく
-非公開のプロファイルの引数と環境変数で動かします。記録に残すのは実行ファイルとプロファイルの
-ハッシュだけで、不一致の理由も、テキストのどの行が違うかだけを書き、中身は書きません。
 
 ファイルは求めた形式でなければならず、実行は終了コード 0（または `:expected_exit:` の値）
 で終わらなければなりません。標準出力は、いつもどおりこれらのテストを実行するシミュレーションの
@@ -103,8 +95,6 @@ liblz4 を使います。Homebrew の macOS では `CPATH=/opt/homebrew/include`
 python3 tools/run_wave.py --simulator kirimasim --exe /path/to/kirimasim
 python3 tools/run_wave.py --simulator icarus --exe /path/to/iverilog
 python3 tools/run_wave.py --simulator verilator --exe /path/to/verilator
-python3 tools/run_wave.py --simulator ghost --exe /path/to/simulator \
-  --profile /path/to/profile.json
 ```
 
 `tools/test_wave_runner.py` は、代わりのシミュレータでランナーを確かめます。
@@ -145,27 +135,20 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
 
 ## 結果（2026-12-01）
 
-| テスト | kirimasim `9d87e712` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost | Ghost（後のビルド） |
-| --- | --- | --- | --- | --- | --- |
-| `test_wave_hierarchy_and_variable_count` | 合格 | 合格 | 不合格 | 不合格（FST） | 合格 |
-| `test_wave_values_four_state_and_real` | 合格 | 合格 | 不合格 | 不合格（FST） | 合格 |
-| `test_wave_dump_off_on_all_flush_timing` | 合格 | 合格 | 不合格 | 不合格（FST） | 合格 |
-| `test_wave_dump_limit_stops_changes` | 合格 | 合格 | 不合格 | 合格 | 合格 |
-| `test_wave_viewer_sensitive_names` | 不合格（FST） | 合格 | 不合格 | 不合格 | 不合格（FST） |
-| `test_wave_alias_nets_share_values` | 合格 | 不合格（`alias` なし） | 不合格 | 不合格（FST） | 合格 |
-| `test_wave_vcd_var_types_of_net_kinds` | 合格 | 不合格 | 不合格 | 不合格（FST） | 不合格（FST） |
-| `test_wave_vcd_var_type_of_time_variable` | 合格 | 不合格 | 不合格 | 不合格（FST） | 不合格（FST） |
-| `test_wave_dumpvars_level_two_and_added_variable` | 合格 | 合格 | 不合格 | 不合格 | 合格 |
-| `test_wave_hierarchical_write_changes_one_instance` | 合格 | 合格 | 不合格 | 不合格 | 合格 |
-| `test_wave_interface_port_is_not_a_dumped_variable` | 合格 | 不合格（インターフェースのポートなし） | 不合格 | 不合格 | 合格 |
-| `test_wave_automatic_block_variables_are_not_dumped` | 合格 | 不合格（static なブロックの `automatic` なし） | 不合格 | 不合格 | 合格 |
-
-記録：[kirimasim](../coverage/wave/wave-20261201-kirimasim-9d87e712.json)（最初の `6703a5b0` での6本の実行は[こちら](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json)）、
-[Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json)、
-[Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json)、
-[Ghost](../coverage/wave/wave-20261201-ghost.json)、
-[Ghost（後のビルド）](../coverage/wave/wave-20261201-ghost-59b6819e.json)、
-[Ghost（2026-12-02 のビルド）](../coverage/wave/wave-20261202-ghost-a6bccd89.json)。
+| テスト | kirimasim `9d87e712` | Icarus Verilog 13.0 | Verilator 5.054 |
+| --- | --- | --- | --- |
+| `test_wave_hierarchy_and_variable_count` | 合格 | 合格 | 不合格 |
+| `test_wave_values_four_state_and_real` | 合格 | 合格 | 不合格 |
+| `test_wave_dump_off_on_all_flush_timing` | 合格 | 合格 | 不合格 |
+| `test_wave_dump_limit_stops_changes` | 合格 | 合格 | 不合格 |
+| `test_wave_viewer_sensitive_names` | 不合格（FST） | 合格 | 不合格 |
+| `test_wave_alias_nets_share_values` | 合格 | 不合格（`alias` なし） | 不合格 |
+| `test_wave_vcd_var_types_of_net_kinds` | 合格 | 不合格 | 不合格 |
+| `test_wave_vcd_var_type_of_time_variable` | 合格 | 不合格 | 不合格 |
+| `test_wave_dumpvars_level_two_and_added_variable` | 合格 | 合格 | 不合格 |
+| `test_wave_hierarchical_write_changes_one_instance` | 合格 | 合格 | 不合格 |
+| `test_wave_interface_port_is_not_a_dumped_variable` | 合格 | 不合格（インターフェースのポートなし） | 不合格 |
+| `test_wave_automatic_block_variables_are_not_dumped` | 合格 | 不合格（static なブロックの `automatic` なし） | 不合格 |
 
 - **kirimasim:** FST では、エスケープしたインスタンス名 `\u.x` を、バックスラッシュと
   名前を終える空白ごと（`\u.x `）書きます。そのため、ビューアには `u.x `（空白付き）という
@@ -181,25 +164,6 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
   （[差異](simulator-differences.ja.md#waveforms-read-with-wellen-2026-12-01)）。
   FST では SystemVerilog の型（`logic`、`int`、`bit`）を書きます。FST ではこれも許されますが、
   テストは FST でも 21.7.5 の VCD の型を期待します。Verilator は2値のシミュレータです。
-- **Ghost** は、設計自身のダンプの VCD では7本が期待どおりでした。階層名で1つのインスタンスの
-  変数に代入すると、シミュレーションでは別のインスタンスの値は変わらないのに、ダンプには同じモジュールの
-  すべてのインスタンスの同じ変数の変化として書きます。インターフェースのポートを通した書き込みは
-  まったくダンプせず、ポートそのものを値が x の wire としてダンプします。static なブロックで
-  `automatic` と宣言した変数をダンプし、クラスハンドルを1ビットの reg としてダンプします。VCD では、ドットを含む
-  エスケープしたインスタンス名を入れ子のスコープに分け、パラメータを `reg` の変数として書きます。
-  `--fst` のダンプでは、名前付きブロックのスコープを省き、非パック配列を書き、設計自身の
-  `$dumpvars` と一緒に使うとすべてのスコープと変数を2重に宣言します。非公開 Issue #4077〜#4084
-  として報告しました（#4082 は波形以外の Issue です）。
-- **Ghost の後のビルド**（#4077〜#4084 の修正後）は、9本で両方の形式が一致しました。FST では
-  まだ、`supply0`、`supply1`、`tri`、`tri0`、`tri1`、`triand`、`trior` のネットと `time` の変数を
-  `wire` と宣言し、generate ブロックとその中のインスタンスを `gen[0].u` という1つのスコープに
-  まとめます。どちらも VCD は正しいです。非公開 Issue #4086 と #4087 として報告しました。
-- **Ghost の 2026-12-02 のビルド**（#4086 と #4087 の修正後）は、12本すべてで両方の形式が
-  一致しました。
-
-シミュレーションのランナーでは、kirimasim と Ghost が12本すべて、Icarus Verilog 13.0 が8本の
-標準出力に一致しました。そのうち6本は、Icarus Verilog 13.0 が期待どおりの VCD と FST も書いたので、
-`:oracle:` に `iverilog@13.0` を挙げています。残りの6本は `spec` だけです。
 
 <a id="results-2026-12-02"></a>
 
@@ -207,47 +171,41 @@ FST のノートの4項目めの、同じ設計の VCD と FST が、一方の�
 
 13本目のテストを 2026-12-02 に加え、13本すべてをその日のビルドで流し直しました。
 
-| テスト | kirimasim `4133d0df` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost（2026-12-02 のビルド） |
-| --- | --- | --- | --- | --- |
-| `test_wave_hierarchy_and_variable_count` | 合格 | 合格 | 不合格 | 合格 |
-| `test_wave_values_four_state_and_real` | 合格 | 合格 | 不合格 | 合格 |
-| `test_wave_dump_off_on_all_flush_timing` | 合格 | 合格 | 不合格 | 合格 |
-| `test_wave_dump_limit_stops_changes` | 合格 | 合格 | 不合格（VCD） | 合格 |
-| `test_wave_viewer_sensitive_names` | 不合格（FST） | 合格 | 不合格 | 合格 |
-| `test_wave_alias_nets_share_values` | 合格 | 不合格（コンパイル） | 不合格 | 合格 |
-| `test_wave_vcd_var_types_of_net_kinds` | 合格 | 不合格 | 不合格 | 合格 |
-| `test_wave_vcd_var_type_of_time_variable` | 合格 | 不合格 | 不合格（VCD） | 合格 |
-| `test_wave_dumpvars_level_two_and_added_variable` | 合格 | 合格 | 不合格（VCD） | 合格 |
-| `test_wave_hierarchical_write_changes_one_instance` | 合格 | 合格 | 不合格 | 合格 |
-| `test_wave_interface_port_is_not_a_dumped_variable` | 合格 | 不合格（コンパイル） | 不合格 | 合格 |
-| `test_wave_automatic_block_variables_are_not_dumped` | 合格 | 不合格（コンパイル） | 不合格 | 合格 |
-| `test_wave_dumpon_dumps_values_written_through_hierarchical_names` | 合格 | 合格 | 不合格 | 不合格（VCD） |
+| テスト | kirimasim `4133d0df` | Icarus Verilog 13.0 | Verilator 5.054 |
+| --- | --- | --- | --- |
+| `test_wave_hierarchy_and_variable_count` | 合格 | 合格 | 不合格 |
+| `test_wave_values_four_state_and_real` | 合格 | 合格 | 不合格 |
+| `test_wave_dump_off_on_all_flush_timing` | 合格 | 合格 | 不合格 |
+| `test_wave_dump_limit_stops_changes` | 合格 | 合格 | 不合格（VCD） |
+| `test_wave_viewer_sensitive_names` | 不合格（FST） | 合格 | 不合格 |
+| `test_wave_alias_nets_share_values` | 合格 | 不合格（コンパイル） | 不合格 |
+| `test_wave_vcd_var_types_of_net_kinds` | 合格 | 不合格 | 不合格 |
+| `test_wave_vcd_var_type_of_time_variable` | 合格 | 不合格 | 不合格（VCD） |
+| `test_wave_dumpvars_level_two_and_added_variable` | 合格 | 合格 | 不合格（VCD） |
+| `test_wave_hierarchical_write_changes_one_instance` | 合格 | 合格 | 不合格 |
+| `test_wave_interface_port_is_not_a_dumped_variable` | 合格 | 不合格（コンパイル） | 不合格 |
+| `test_wave_automatic_block_variables_are_not_dumped` | 合格 | 不合格（コンパイル） | 不合格 |
+| `test_wave_dumpon_dumps_values_written_through_hierarchical_names` | 合格 | 合格 | 不合格 |
 記録：[kirimasim](../coverage/wave/wave-20261202-kirimasim-4133d0df.json)、
 [Icarus Verilog 13.0](../coverage/wave/wave-20261202-icarus13.json)、
 [Verilator 5.054](../coverage/wave/wave-20261202-verilator5.054.json)、
-[Ghost](../coverage/wave/wave-20261202-ghost-a6bccd89.json)。
 
 - **kirimasim `4133d0df`** は、FST でまだエスケープしたインスタンス名 `\u.x` を名前を終える空白ごと書きます
   （kirimasim #147）。
 - **Icarus Verilog 13.0** と **Verilator 5.054** の結果は 2026-12-01 と同じです。Icarus Verilog は新しいテストに
   一致したので、`iverilog@13.0` を挙げています。
-- **Ghost** は新しいテストの FST を正しく書きますが、VCD では `$dumpon` の後も `first.v` に `$dumpoff` の前の値を
-  書きます。ダンプを止めている間に階層名で書いた値が VCD の書き手に届かず、シミュレーションの値は新しいままです。
-  階層名の書き込みの Issue を直した時に入ったもので、非公開 Issue #4093 として報告しました。
 
 <a id="results-2026-12-03"></a>
 
 ## 結果（2026-12-03）
 
 - kirimasim `e8812898f6c5` は13本中12本が一致しました。FST のエスケープされたスコープ名に末尾の空白が残る問題は再現しました。[実行証跡](../coverage/wave/wave-20261203-kirimasim-e8812898.json)・[kirimasim #147](https://github.com/kurochan001/kirimasim/issues/147)
-- Ghost は13本すべて、Icarus Verilog 13.0 は13本中8本が一致しました。リーダーとランナーの単体テストは、libfst との突き合わせを含む17件すべてが成功しました。[Ghost の結果](../coverage/wave/wave-20261203-ghost.json)・[Icarus の結果](../coverage/wave/wave-20261203-icarus.json)
 
 <a id="results-2026-12-05"></a>
 
 ## 結果（2026-12-05）
 
 - kirimasim `402f217b5605`（0.4.1）は13本中12本が一致しました。FST のエスケープされたスコープ名に末尾の空白が残る問題は、まだ再現します（kirimasim #147）。[実行証跡](../coverage/wave/wave-20261205-kirimasim-402f217b.json)
-- Ghost のビルド `bab5ba40edd9` は13本すべて、Icarus Verilog 13.0 は前回と同じ8本が一致しました。リーダーとランナーの単体テストは、pywellen 0.25.7 で、libfst との突き合わせを含む20件すべてが成功しました。[Ghost の結果](../coverage/wave/wave-20261205-ghost.json)・[Icarus の結果](../coverage/wave/wave-20261205-icarus.json)
 
 <a id="surfer-wcp-2026-12-05"></a>
 

@@ -13,7 +13,7 @@ from program_vpi_scope import metrics
 
 SIMULATORS = {
     "icarus": "Icarus Verilog", "verilator": "Verilator",
-    "kirimasim": "kirimasim", "lyra": "Lyra", "ghost": "Ghost", "xezim": "Xezim",
+    "kirimasim": "kirimasim", "lyra": "Lyra", "xezim": "Xezim",
 }
 STATUSES = ("pass", "fail", "known", "unsupported")
 DISPLAY_STATUSES = (*STATUSES, "contested", "not_applicable")
@@ -57,8 +57,7 @@ def describe(version, updated, language):
 
     The release is the first dotted number of the version string (with
     `devel`), the commit the hash after `commit` or a `git describe` `-g`,
-    cut to 12 digits. Ghost records only the hash of its private build. A
-    version in another form is shown as it is."""
+    cut to 12 digits. Other version strings are displayed as supplied."""
     ja = language == "ja"
     version = " ".join(str(version or "").split())
     parts = []

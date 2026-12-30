@@ -19,6 +19,14 @@ import 関数が呼べるのは export した関数だけで（35.8）、関数�
 
 DPI を使わない場合の9.6.2の同じ点は `SV2023-9.6.2-EXTRACT-FUNCTION-DISABLE-CALLER-UNDEFINED` で、その[テスト](../tests/ch9/test_function_disable_caller_observation.sv)は未定義の操作の結果を比較しません。
 
-## 観測
+<a id="outer-task-after-function-ack"></a>
 
-kirimasim `9559fb63b20e` は読み方bに従います。どちらのテストも、disable 文の位置で `disable in a function of a block or task outside the function` と報告し、終了コード2で終わります。kirimasim のスケジューラ仕様は、このエラーの理由に9.6.2を挙げています。
+## 関数の確認応答と外側のタスク
+
+[転送値テスト](../tests/ch35/test_dpi_disabled_transfer_values.sv)では、`task_stop` が `task_worker` を止める経路を対照にします。35.9 に従い、export タスクの戻りステータスと、戻った直後に import タスクが `svIsDisabledState()` で読む状態を別々に調べます。停止対象が呼び出し元のブロックなら両方が 1 です。export タスク自身だけを止める場合とは区別します。
+
+`function_stop` が `function_worker` を止める経路は読み方 a を仮定しています。内側の import 関数が無効状態なら、戻る前に `svAckDisabledState()` を 1 回呼びます。確認応答は、外側のタスクの状態を判定する根拠にはなりません。外側では export タスクの戻りステータスと無効状態がそれぞれ 1 であることを検査します。呼び出し元の情報を補う試行は、補わない試行と分けます。
+
+読み方 b では 9.6.2 によってこの関数経路の結果は未定義です。この経路での差だけで規格違反とは判定できません。通常完了の対照については値を照合し、停止後に別プロセスから見える output、inout、関数の戻り値には特定の値を要求しません。
+
+[判定の回帰テスト](../tools/test_dpi_disabled_values.py)は自作の入力で、内側の確認応答、外側の 2 項目と転送値を独立に変えます。シミュレータの実行確認には数えません。

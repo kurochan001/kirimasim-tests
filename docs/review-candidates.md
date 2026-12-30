@@ -14,7 +14,7 @@
 [`tools/review_candidates.py`](../tools/review_candidates.py)が、Nightlyの`publish`ジョブのたびに、resultsブランチの`latest/`から一覧を作ります。
 
 - [英語の一覧](https://github.com/kurochan001/kirimasim-tests/blob/results/review-candidates.md) / [日本語の一覧](https://github.com/kurochan001/kirimasim-tests/blob/results/review-candidates.ja.md) / [JSON](https://github.com/kurochan001/kirimasim-tests/blob/results/review-candidates.json)
-- 読むのはIcarus Verilog・Verilator・kirimasim・Lyra・Ghostの結果だけです。
+- 読むのはIcarus Verilog・Verilator・kirimasim・Lyra・Xezimの結果だけです。
 - 一覧の初めに、各シミュレータの版・時刻・スイートのコミットを示します。ほかより古いコミットの結果には印を付けます。Lyraのジョブが失敗した日は、Lyraの結果が前の実行のままになるからです。
 - 手元では`python3 tools/review_candidates.py --results <latestのディレクトリ> --output <出力先>`で作れます。
 
@@ -24,10 +24,10 @@
 
 | 種類 | 条件 | 見直す理由 |
 | --- | --- | --- |
-| specのみで、Ghost・kirimasim・Lyraのすべてでfail | どのシミュレータでもpassせず、3つでfail（unsupportedではない） | 独立した3つの実装がそろって違う結果なので、期待値の誤りの可能性が最も高い |
+| specのみで、Xezim・kirimasim・Lyraのすべてでfail | どのシミュレータでもpassせず、3つでfail（unsupportedではない） | 独立した3つの実装がそろって違う結果なので、期待値の誤りの可能性が最も高い |
 | specのみで、kirimasimだけがpass | ほかのどれもpassしない | テストとkirimasimが同じ読み違いをしている可能性がある |
 | specのみで、どこでもpassしないその他のテスト | 上の2つ以外 | 未実装による失敗が多いが、期待値の裏付けがない |
-| 固定版のoracleがあり、GhostとLyraの両方でfail | `:oracle:`にIcarus 13.0かVerilator 5.052・5.054がある | 期待値がIcarus・Verilatorの振る舞いに引きずられた可能性がある（[`test_readmemh_address_range`の例](simulator-differences.ja.md)） |
+| 固定版のoracleがあり、XezimとLyraの両方でfail | `:oracle:`にIcarus 13.0かVerilator 5.052・5.054がある | 期待値がIcarus・Verilatorの振る舞いに引きずられた可能性がある（[`test_readmemh_address_range`の例](simulator-differences.ja.md)） |
 | 引用するテストがすべてspecのみの条項 | 3〜40章の対象範囲の末端条項（`tools/clauses.txt`）で、`:lrm:`で引用するテストがすべてspecのみ | 条項全体の裏付けが規格の読み方だけ |
 
 kirimasimとLyraはフロントエンドにslangを共有しているので、構文解析や展開についての両者の一致は独立した裏付けになりません。
@@ -38,10 +38,10 @@ kirimasimとLyraはフロントエンドにslangを共有しているので、�
 
 人が規格と照らす順番は、一覧の節の順です。
 
-1. specのみで、Ghost・kirimasim・Lyraのすべてでfail
+1. specのみで、Xezim・kirimasim・Lyraのすべてでfail
 2. specのみで、kirimasimだけがpass
 3. specのみで、どこでもpassしないその他のテスト
-4. 固定版のoracleがあり、GhostとLyraの両方でfail
+4. 固定版のoracleがあり、XezimとLyraの両方でfail
 5. 引用するテストがすべてspecのみの条項（引用するテストが少ない順）
 
 各節の中は、テストのパスの順です。
@@ -58,4 +58,3 @@ kirimasimとLyraはフロントエンドにslangを共有しているので、�
 
 - [2026-11-09](spec-only-review-20261109.md)
 - [2026-11-12：どのシミュレータでも合格しないテスト](pass-nowhere-review-20261112.md)
-- 2026-11-13：Ghostだけが一致するテスト（この一覧の候補の外）：[37章](ghost-only-review-ch37-20261113.md)、[16章](ghost-only-review-ch16-20261113.md)、[36・38・39・40章](ghost-only-review-vpi-20261113.md)、[残りの章](ghost-only-review-rest-20261113.md)

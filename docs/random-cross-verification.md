@@ -613,13 +613,6 @@ python3 tools/run_random_cross.py \
 シミュレータ固有期待値の優先順位とknownの分類を維持します。一致や多数決だけで正しさを判断せず、
 規格由来のモデルと照合します。固定版oracleは自動登録しません。
 
-パック配列の保存刺激にX/Zが一つでもあれば、bitへの変換も含めてVerilatorは保守的にunsupportedにします。
-2値の結果から4値の動作を合格にしません。Verilatorの初期化seedは刺激seedと別に記録します。
-各ツールの乱数列や制約解の一致は仮定しません。将来randomize()を扱う場合は、制約充足や状態保持を
-検査します。Lyra／Ghostのrunnerと外部シミュレータの利用方針は維持し、今回のadapterはGhostを扱わず、
-非公開のbuild・profile・診断を公開しません。過去の他ツール結果はその版・日時の観測であり、
-今回のkirimasimのpassとして流用しません。
-
 <a id="failure-regression"></a>
 
 ## 失敗を切り分けて機構別の固定回帰候補を作る

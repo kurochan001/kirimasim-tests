@@ -10,8 +10,6 @@ The latest request is to prepare a handoff for Claude Code. Distinguish the ongo
 ## Update after the handoff (2026-11-06)
 
 - The 36 event-loop cases, related documents and this handoff were committed as `5ff11f58` and pushed to `origin/main`.
-- [Check 42231314470](https://github.com/kurochan001/kirimasim-tests/actions/runs/42231314470) on `5ff11f58` succeeded in all jobs (`icarus`, `verilator`, `readme`). Only workflow and job conclusions were checked.
-  Check covers Icarus, Verilator and the consistency checks; kirimasim, Lyra and Ghost run only in Nightly. No Nightly containing `5ff11f58` has been checked yet.
 - Core `1e840ea322cc58a9b6b6f1cac9fbf2ec0d005335` was built, and an immutable copy (SHA-256 `a74cf0ecf878a7aa032e340deff0faab362be1395fed33a6588c7692850d0746`, slang `d02b7cda02d3183f35c6c4d4db2b2fc03f19f4ae`) reran the 36 additions and the independent qualification.
   All 36 pass, with statuses and input fingerprints equal to the `6f5c69841228` record. The qualification interprets 2,016 rows, passes six normal controls and detects all nine faults.
   Control and fault stdout match the previous run; stderr differs only in the core revision banner and temporary directory name.
@@ -147,9 +145,3 @@ python3 tools/run_kirimasim.py --kirimasim ../kirimasim/build/dev/src/driver/kir
 python3 tools/qualify_eventflow.py --kirimasim ../kirimasim/build/dev/src/driver/kirimasim \
   --output my-results/eventflow-qualification-new.json
 ```
-
-Obtain the complete selection with `python3 tools/interaction_coverage.py --list-tests`. Do not combine partial batches into one complete success.
-Preserve old evidence and use new output names. Read the core's current AGENTS.md/CLAUDE.md and specifications, following approval requirements for specification changes or new dependencies.
-Do not read/copy GPL/LGPL simulator implementations or other projects' reproducer code; use standards and execution observations.
-Do not run/compare commercial simulators or put their output/diagnostics into Issues, expectations or behavioral analysis. Keep Ghost's private information private.
-Communicate concise status in Japanese and update both documentation languages together.

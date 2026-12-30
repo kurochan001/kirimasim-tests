@@ -12,11 +12,6 @@
       "quoted_user_value": 41,
       "angle_standard_value": 73,
       "without_system_path": "file not found"
-    },
-    "ghost": {
-      "binary_sha256_prefix": "84e9883c2828",
-      "quoted_user_value": 41,
-      "user_path_only": "CouldNotOpenIncludeFile for the angle form"
     }
   }
 }

@@ -13,9 +13,6 @@ a simulator.
 
 ## What was reviewed
 
-- 148 tests pass on none of the simulators that the project runs: the pinned
-  releases Icarus Verilog 13.0 and Verilator 5.052, kirimasim `7de185f776a1`,
-  and the simulators of the Nightly, which include Lyra and Ghost.
 - A first review read every test and the clauses it cites, and gave each test
   one verdict.
 - A second, independent review took the tests that the first one judged wrong
@@ -137,12 +134,6 @@ always true or the pass action belongs to an assertion without an implication.
   withdrawn at first (11,085). With the owner's approval the requirement is
   now a normal requirement, like the five run-time error requirements of
   2026-11-09, and it is mapped to the run-time test.
-- Execution coverage without Ghost stays at 50.20% (6,174/12,298). With the
-  results of Ghost and of kirimasim added it is 77.57% (9,540/12,298); it was
-  9,542. Two requirements of 37.16 lost their evidence. Their test,
-  `ch37/test_vpi_net_bits_constant_select`, passed in Ghost's saved runs, and
-  its C code changed, so those saved passes no longer count. They can count
-  again when Ghost's results are saved again.
 - Verilator 5.052 runs the corrected test of 18.5.11 and reports no error, and
   Icarus Verilog 13.0 gives a wrong `$increment` for dynamic arrays. Both are
   in the [list of differences](simulator-differences.md#icarus-increment-dynamic-20261112).

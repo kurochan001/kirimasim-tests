@@ -157,24 +157,6 @@
       "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
       "runner_changed": false,
       "configuration": {}
-    },
-    "ghost": {
-      "simulator": "ghost",
-      "name": "Ghost",
-      "version": "private build c494c95b55bc",
-      "tests": {
-        "ch34/test_protect_reset_restores_default_before_reconfiguration": {
-          "status": "pass",
-          "inputs_sha256": "3dafb85ee85a67f9a736eda3769972cd5a8b7c48742d8415aeac94ffae0f579d"
-        }
-      },
-      "generated_at": "2026-11-26T14:43:51.340931+00:00",
-      "runner_sha256": "db10cce0df0f0aca35049adc52b8a36346069b11cab5217cc9fe4b8015bae0ff",
-      "runner_changed": false,
-      "configuration": {
-        "binary_sha256": "c494c95b55bc8a1ee1f60a2e43b2a0d9e9247cee21cd82669fcd0bd22e954c41",
-        "profile_sha256": "8bda81c3f96ebd7bf49f498e5bd16b4d8700cfe9bf217c25541f6bedddc43465"
-      }
     }
   }
 }

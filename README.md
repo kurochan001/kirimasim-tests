@@ -11,7 +11,7 @@ Do not run, compare, reverse engineer or inspect commercial simulators or other 
 [![Speed benchmarks](https://github.com/kurochan001/kirimasim-tests/actions/workflows/benchmark.yml/badge.svg)](https://github.com/kurochan001/kirimasim-tests/actions/workflows/benchmark.yml)
 [![License: Apache-2.0 WITH LLVM-exception](https://img.shields.io/badge/license-Apache--2.0%20WITH%20LLVM--exception-blue)](LICENSE)
 
-This suite checks the simulation semantics of **IEEE 1800-2023 SystemVerilog**. Each test cites the relevant clauses and states what a simulator should print, diagnose or reject. The same tests run on [kirimasim](https://github.com/kurochan001/kirimasim) and five other simulators.
+This suite checks the simulation semantics of **IEEE 1800-2023 SystemVerilog**. Each test cites the relevant clauses and states what a simulator should print, diagnose or reject. The same tests run on [kirimasim](https://github.com/kurochan001/kirimasim) and four other simulators.
 
 [Run one test](#quick-start) · [Catalog](docs/tests/README.md) · [Nightly](#nightly-results) · [Runner reference](docs/suite-reference.md) · [Documentation](docs/README.md) · [History](docs/history.md)
 
@@ -24,14 +24,16 @@ This suite checks the simulation semantics of **IEEE 1800-2023 SystemVerilog**. 
 | Measure | Requirements | Share |
 | --- | ---: | ---: |
 | Linked to reviewed test observations | 12,327 / 12,332 | 99.96% |
-| Confirmed by a passing run in at least one environment | 11,392 / 12,332 | 92.38% |
+| Confirmed by a passing run in at least one environment | 11,138 / 12,332 | 90.32% |
 | Confirmed with Icarus Verilog, Verilator or SymbiYosys | 6,810 / 12,332 | 55.22% |
+
+The totals exclude results whose provenance could not be verified. A requirement without another qualifying pass remains unconfirmed.
 
 The last row is a subset of the preceding row. The provisional percentages use the full [requirement ledger](coverage/README.en.md). Five requirements await interpretation, one on [same-named cells](docs/portable-fixtures-20261216.en.md#bindings) and four on [VPI relations between programs and interfaces](docs/vpi-program-interface-port-interpretation.en.md#program-interface-port-ownership). An AI model checked the tests against the standard. [Independent human review](docs/review-sample.en.md) is still pending.
 
 The [latest published Nightly](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) below uses its own suite commit and only that run’s results. Check the revision and test count on the chart before comparing with `main`.
 
-[![Nightly requirement coverage, six simulator results and normative test match rates](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/suite-progress.en.svg)](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)
+[![Nightly requirement coverage, five simulator results and normative test match rates](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/suite-progress.en.svg)](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)
 
 <a id="1本試す"></a>
 
@@ -278,10 +280,6 @@ python3 tools/run_xezim.py --xezim /path/to/xezim --include /path/to/xezim/inclu
 ```
 
 Use matching headers and executable from the same build. [Options and setup](docs/suite-reference.md#xezim)
-
-### Ghost
-
-Ghost is the alias of a private participant. Its runner needs a private profile. Published evidence identifies the build by hash and records verdicts. [Options and setup](docs/suite-reference.md#ghost)
 
 ### SymbiYosys
 

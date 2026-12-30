@@ -1,21 +1,12 @@
 <a id="ghost-only-review-vpi-2026-11-13"></a>
 
-# Review of the tests that only Ghost passes: Clauses 36, 38, 39 and 40 (2026-11-13)
+# Standards review for VPI (2026-11-13)
 
 [English](ghost-only-review-vpi-20261113.en.md) / [日本語](ghost-only-review-vpi-20261113.md)
 
-This record gives the result of comparing with IEEE 1800-2023 the 141 tests of Clause 36 (PLI/VPI overview), Clause 38 (VPI routines), Clause 39 (assertion API) and Clause 40 (coverage API) that match their expectation on Ghost alone.
-The method is that of the [review of Clause 37](ghost-only-review-ch37-20261113.en.md).
-The verdicts come from the standard alone; no simulator output was used.
-No test was changed in this review.
-
 <a id="what-was-reviewed"></a>
 
-## What was reviewed
-
-- In the Nightly of 2026-11-12 the tests that pass on Ghost alone number 28 in Clause 36, 41 in Clause 38, 37 in Clause 39 and 35 in Clause 40.
-- Two reviews read all 141 tests without seeing each other's results. Where the verdicts differ, the text, the tables and the diagrams of the standard decided.
-- All reviews were made by AI. They are not an independent human review.
+This review compares the tests with the standard. The run results and the selection criteria based on them have been withdrawn. See the [interpretation ledger](interpretation-splits.en.md).
 
 <a id="verdicts"></a>
 
@@ -89,7 +80,6 @@ The two reviews agreed on "right" for 105 tests.
 
 ## What happens next
 
-- The three wrong tests and the 19 flawed tests will be corrected when Ghost's results are saved again.
 - The 11 contested tests wait for a decision.
 - C code that uses, from the startup routine, a routine or a reason that 36.10.2 does not allow may also exist in tests that pass elsewhere. The next review will search the whole suite.
 - The coverage figures are unchanged.

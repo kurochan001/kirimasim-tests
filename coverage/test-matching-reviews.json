@@ -57516,7 +57516,7 @@
             "SV2023-19.5-EXTRACT-DEFAULT-VALUES"
           ],
           "disposition": "partial_observation",
-          "explanation": "通常ランナーで明示ビンの集計値を確認する。Ghost のレポートを別の検査で読み、値の default ビンと、遷移候補の消滅時の default sequence のヒットも確認する。",
+          "explanation": "値と遷移のカバレッジを集計した割合だけを表示する。個別の default ビンがどのサンプルを記録したかは区別できない。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
           "evidence": [
@@ -57920,7 +57920,7 @@
             "SV2023-32.9-EXTRACT-SDF-LOG-FILE"
           ],
           "disposition": "partial_observation",
-          "explanation": "シミュレーションの出力は別々の遅延を確認する。ファイルが生成され、注釈ごとの行を含むことは、別の Ghost 用実行テストで終了後に検査する。",
+          "explanation": "二つの経路で遅延を測りログ名を指定するが、テスト自身はログを開いて各経路の記載を照合しない。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
           "evidence": [
@@ -59006,7 +59006,7 @@
             "SV2023-5.6.4-EXTRACT-DIRECTIVE-UNIT-EXTENT"
           ],
           "disposition": "partial_observation",
-          "explanation": "前のファイルが定義したマクロを次のファイルの条件分岐と定数展開で使う。同じ単位の実行に加えて別単位の比較は Ghost のコンパイルモード検査で観測する。",
+          "explanation": "同じコンパイル単位の前のファイルで定義したマクロの可視性を確認する。別のコンパイル単位への影響を調べるには、単位を分けた対照が必要になる。",
           "reviewed_on": "2026-11-24",
           "reviewer": "Codex (AI)",
           "evidence": [

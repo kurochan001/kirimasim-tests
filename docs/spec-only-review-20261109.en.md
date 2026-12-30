@@ -8,7 +8,6 @@
 
 At the request of an external review, the first two kinds of [review candidates](review-candidates.en.md) were checked against the text of the standard:
 
-- the 30 spec-only tests failing on Ghost, kirimasim and Lyra
 - the 21 spec-only tests passing on kirimasim alone
 
 The candidates come from the first record (results branch `32fb7b7f`) of the manual Nightly of 2026-11-08 ([run 42477954992](https://github.com/kurochan001/kirimasim-tests/actions/runs/42477954992), suite commit `36ba5dd1`).
@@ -22,7 +21,6 @@ kirimasim and Lyra share slang as their front end, so their agreement on parsing
 
 | Kind | Tests | Result of the review |
 | --- | ---: | --- |
-| Spec only, failing on Ghost, kirimasim and Lyra | 30 | Four tests had wrong expectations and two contained a point where the standard disagrees with itself; all six were fixed. The other 24 expectations are right, and the simulators lack the feature or get it wrong |
 | Spec only, passing on kirimasim alone | 21 | All 21 expectations were confirmed. Six of them also pass on Lyra `ed6c62dc` |
 
 <a id="fixed-tests"></a>

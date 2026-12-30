@@ -46,12 +46,6 @@ of saved SIR. A native request can still use the VM for some operations.
 | Known values | 72 | 72 | 72 |
 | Declared X/Z and a one-bit miss | 72 | 0 | 72 |
 
-In `e7a1e0c8ec14` the cast on line four rejects the exact encoding and leaves `HIGH` in place.
-The following miss preserves that value. The checker recognizes this outcome
-only if all other fields also agree. Ghost and Xezim 0.11.8 matched all 144
-original tests. Icarus 14.0 devel `eb2f75a2` stopped at the enum cast in 96 tests and
-at the unpacked structure in the other 48.
-
 The [decision in kirimasim #335](https://github.com/kurochan001/kirimasim/issues/335)
 and the [updated value specification](https://github.com/kurochan001/kirimasim/blob/76cc86356/docs/spec/VALUE_SEMANTICS.md)
 use exact four-state membership. The [recheck at `76cc86356`](../coverage/qualification/enum-runtime-20261222-76cc86356.json)
@@ -76,7 +70,6 @@ in the fail column alone says little about support.
 | [Icarus 14.0 devel](../coverage/results/composition-20261222-icarus14-eb2f75a2.json) | 4 | 0 | 0 | 14 |
 | Verilator 5.054 ([1](../coverage/results/composition-20261222-verilator5.054-seed1.json), [73](../coverage/results/composition-20261222-verilator5.054-seed73.json)) | 10 | 0 | 0 | 8 |
 | [Xezim 0.11.8](../coverage/results/composition-20261222-xezim-5b13f049.json) | 8 | 10 | 0 | 0 |
-| [Ghost](../coverage/results/composition-20261222-ghost.json) | 10 | 8 | 0 | 0 |
 
 Verilator’s known differences include a [queue row reference](simulator-differences.md#queue-row-20261222)
 checked at two positions with the standard as the oracle.
@@ -195,7 +188,6 @@ observes each once at elaboration and once in a procedural call.
 |---|---:|---:|---:|---:|---:|
 | [kirimasim 0.7.1](../coverage/qualification/composition-widths-20261222.json) | 1,008 | 504 | 0 | 60 | 4 |
 | [kirimasim `c0d876873`](../coverage/qualification/composition-widths-20261222-c0d876873.json) | 1,512 | 0 | 0 | 64 | 0 |
-| Ghost | 1,260 | 252 | 0 | 60 | 4 |
 | Xezim 0.11.8 | 840 | 672 | 0 | 56 | 8 |
 | Verilator 5.054 | 840 | 96 | 576 | 64 | 0 |
 
@@ -240,15 +232,6 @@ The two arithmetic conversions are reductions of seeds 20300002522 and
 20300003545. Both require a two-state input copy before reading a
 function parameter. See the [comparison notes](simulator-differences.md#target-capture-20261222).
 
-Raw results for these eleven tests are available for
-[kirimasim](../coverage/results/composition-targets-20261222-kirimasim-e7a1e0c8.json),
-[Ghost](../coverage/results/composition-targets-20261222-ghost.json),
-[Xezim](../coverage/results/composition-targets-20261222-xezim-5b13f049.json),
-[Icarus 13.0](../coverage/results/composition-targets-20261222-icarus13.json),
-[Icarus 14.0 devel](../coverage/results/composition-targets-20261222-icarus14-eb2f75a2.json),
-[Verilator 5.054 (1)](../coverage/results/composition-targets-20261222-verilator5.054-seed1.json),
-[Verilator 5.054 (73)](../coverage/results/composition-targets-20261222-verilator5.054-seed73.json).
-
 <a id="macro-values"></a>
 
 ## Isolated header checks
@@ -268,13 +251,6 @@ export SVDPI_INCLUDE="$KIRIMASIM_INCLUDE"
 python3 -m unittest test_svdpi_header_preprocessing.SvdpiHeaderPreprocessing.test_numeric_boundaries
 python3 -m unittest test_svdpi_header_preprocessing.SvdpiHeaderPreprocessing
 ```
-
-All 2,244 pairs of N and input matched on kirimasim, Verilator 5.054 and
-Ghost ([per-header results](../coverage/qualification/svdpi-header-preprocessing-20261222.json)). Both kirimasim builds differed on the two macro definitions. The
-`XXTERN` declaration check failed at `e7a1e0c8e` and passed at `c4081323f`.
-Verilator
-differed on the `SV_MASK` definition. Those failures remain visible even
-when every numeric check passes.
 
 <a id="recheck"></a>
 
@@ -356,8 +332,6 @@ site, accepted both event arguments and could not run the three positive
 tests. Icarus stops before the invalid calls or lacks the queue conversion.
 A `known` result alone cannot confirm a type error.
 
-[Verilator 5.054 (1)](../coverage/results/composition-arguments-20261222-verilator5.054-seed1.json) · [Verilator 5.054 (73)](../coverage/results/composition-arguments-20261222-verilator5.054-seed73.json) · [Icarus 13.0](../coverage/results/composition-arguments-20261222-icarus13.json) · [Icarus 14.0 devel](../coverage/results/composition-arguments-20261222-icarus14-eb2f75a2.json) · [Ghost](../coverage/results/composition-arguments-20261222-ghost.json) · [Xezim](../coverage/results/composition-arguments-20261222-xezim-5b13f049.json)
-
 <a id="open-output"></a>
 
 ## Unsized DPI outputs
@@ -384,12 +358,6 @@ legal control. Of 47 tests, 42 passed. Three DPI token checks differed and
 both prohibited calls ran ([#342](https://github.com/kurochan001/kirimasim/issues/342)).
 To repeat all 47 use the [44-test command](#arguments) with the linked
 47-test file as `p`.
-
-The other runs cover just these three DPI tests. Both Verilator runs
-and Ghost passed all three. Xezim accepted both illegal calls. Icarus
-did not reach those calls.
-
-[Verilator 5.054 (1)](../coverage/results/composition-open-output-20261222-verilator5.054-seed1.json) · [Verilator 5.054 (73)](../coverage/results/composition-open-output-20261222-verilator5.054-seed73.json) · [Icarus 13.0](../coverage/results/composition-open-output-20261222-icarus13.json) · [Icarus 14.0 devel](../coverage/results/composition-open-output-20261222-icarus14-eb2f75a2.json) · [Ghost](../coverage/results/composition-open-output-20261222-ghost.json) · [Xezim](../coverage/results/composition-open-output-20261222-xezim-5b13f049.json)
 
 <a id="fixed-revisions"></a>
 

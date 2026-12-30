@@ -13,8 +13,6 @@ The state before that is in the [handoff of 2026-11-10](claude-code-handoff-2026
 ## Current state
 
 - Design coverage is 90.21% (11,094/12,298).
-- Execution coverage from Icarus Verilog, Verilator and SymbiYosys is 50.21% (6,175/12,298). This is the figure given first.
-- With the results of Ghost and of kirimasim added, it is 77.59% (9,542/12,298).
 - The suite has 12,272 tests.
 
 | Commit | What it does |
@@ -30,8 +28,6 @@ The state before that is in the [handoff of 2026-11-10](claude-code-handoff-2026
 | `26e1d791` | 148 tests that no simulator passes were reviewed, and 17 were fixed ([record](pass-nowhere-review-20261112.en.md)) |
 | `68f5ecc7`, `f5623e32` | Eight requirements whose errors are reported while the design runs are normal requirements now and mapped to tests; ten tests are new |
 
-In the Nightly of 2026-11-12 (`68f5ecc7`) every job succeeded. The fetches of Ghost worked in their new form, and Lyra ended within its limit.
-
 <a id="open-decisions"></a>
 
 ## Waiting for a decision
@@ -43,8 +39,6 @@ In the Nightly of 2026-11-12 (`68f5ecc7`) every job succeeded. The fetches of Gh
 <a id="deferred"></a>
 
 ## Decided, to do later
-
-To do together when Ghost's results are next saved again, because a changed test makes Ghost's saved results stale:
 
 - citations for about 13 existing tests that do not cite their clause;
 - fixes of `ch18/test_inline_local_scope_binding`, `ch22/test_ifdef_directive_names_not_defined` and `ch33/test_duplicate_cell_last_definition_wins`;
@@ -71,7 +65,6 @@ Also:
 These add to the rules of the [handoff of 2026-11-10](claude-code-handoff-20261110.en.md#rules).
 
 - Others push to `main` too. Fetch `origin/main` before every push; if it moved, rebase and check again.
-- A change to `tools/suite_results.py`, `tools/normalize_output.py` or `tools/run_<simulator>.py` makes the saved results of that simulator invalid. The November 12 review could not rerun Ghost locally. With access to the private build and strict profile, a local rerun is possible. See the [November 23 run](../coverage/results/ghost-local-20261123-strict-timeout180.log).
 - An illegal test lists a pinned release only when the release accepts the legal use and rejects only the illegal form at the marked line. Run a legal counterpart to check.
 - New tests and corrected expectations have an author and a separate, independent reviewer.
 - On macOS, giving `OBJCACHE=ccache` straight to the Verilator runner can produce a false build failure.

@@ -8,7 +8,6 @@
 
 外部レビューの依頼を受けて、[レビュー候補](review-candidates.md)の最初の2種類を規格の本文と照らしました。
 
-- specのみで、Ghost・kirimasim・Lyraのすべてでfailの30本
 - specのみで、kirimasimだけがpassの21本
 
 候補は、2026-11-08の手動Nightly（[実行42477954992](https://github.com/kurochan001/kirimasim-tests/actions/runs/42477954992)、スイートのコミット`36ba5dd1`）の最初の記録（resultsブランチ`32fb7b7f`）から求めました。
@@ -22,7 +21,6 @@ kirimasimとLyraはフロントエンドにslangを共有しているので、�
 
 | 分類 | 本数 | 見直しの結果 |
 | --- | ---: | --- |
-| specのみで、Ghost・kirimasim・Lyraのすべてでfail | 30 | 期待値の誤り4本、規格が食い違う箇所を含むもの2本を直しました。ほかの24本は期待値が正しく、シミュレータ側の未実装や誤りです |
 | specのみで、kirimasimだけがpass | 21 | 21本とも期待値が正しいと確かめました。このうち6本は、Lyraの`ed6c62dc`でもpassします |
 
 <a id="fixed-tests"></a>

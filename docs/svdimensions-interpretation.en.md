@@ -23,8 +23,6 @@ The following 168 tests follow reading a. They and their expectations stay as th
 | [`test_dpi_open_array_2d`](../tests/ch35/test_dpi_open_array_2d.sv) | 1 | The value of `svDimensions` is one more. |
 | [`test_svdpi_h_open_array_queries_and_whole_pointer`](../tests/ch35/test_svdpi_h_open_array_queries_and_whole_pointer.sv) | 1 | The value of `svDimensions` is one more. |
 
-Three of the tests in `gen/ch20` have been in the ledger since the [review of 2026-11-13](ghost-only-review-rest-20261113.en.md#contested).
-
 ## Observation
 
 These are the results of the [Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/52020793986) that ended on 2026-12-27.

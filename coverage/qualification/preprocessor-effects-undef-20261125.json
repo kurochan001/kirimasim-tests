@@ -6,7 +6,6 @@
     "iverilog": "5df81b269e1ff2c965dd00ad5a8071ca17717f416003b3661a18b2dde430e73c",
     "vvp": "1a9bdf1f40102f64f015514f5069f99a5dd9f9f38de343743ef4c169fb358392",
     "slang": "5fcf043a7b6a40f2d4747d0a726ddf0c428ff3a19c6ebf3e49d85e870c9a74fd",
-    "ghost": "6fa9a05abb0c2bb99bcb32d01a91bdea937dfc8954302cbbfb2de97e761792f4",
     "profile": "6e5e362a4d3c8b991374334693f50c070e4fb6d99fff7267e42407c8cd197665"
   },
   "expected": [
@@ -29,15 +28,6 @@
       "slang": {
         "compile_exit": 0,
         "diagnostics": []
-      },
-      "ghost": {
-        "simulation_exit": 0,
-        "diagnostics": [],
-        "observed": [
-          "before=11 surviving=37",
-          "unknown macro absent",
-          "known macro removed"
-        ]
       }
     },
     "unknown": {
@@ -54,15 +44,6 @@
       "slang": {
         "compile_exit": 0,
         "diagnostics": []
-      },
-      "ghost": {
-        "simulation_exit": 0,
-        "diagnostics": [],
-        "observed": [
-          "before=11 surviving=37",
-          "unknown macro absent",
-          "known macro removed"
-        ]
       }
     }
   }

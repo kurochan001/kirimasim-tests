@@ -50,18 +50,6 @@
         "test_prior_prototype_guard_keeps_caller_import_and_export_macros": "pass",
         "test_signed_macro_has_the_printed_replacement_list": "pass"
       }
-    },
-    {
-      "simulator": "Ghost",
-      "svdpi_h_sha256": "3eed92cf81ac778b5a70536e9531ae8c4bf70ed636a448c7a9a0ea4b0a0c8506",
-      "checks": {
-        "test_caller_extern_reaches_the_import_declarations": "pass",
-        "test_import_and_export_macros_use_the_default_extern": "pass",
-        "test_mask_has_the_printed_replacement_list": "pass",
-        "test_numeric_boundaries": "pass",
-        "test_prior_prototype_guard_keeps_caller_import_and_export_macros": "pass",
-        "test_signed_macro_has_the_printed_replacement_list": "pass"
-      }
     }
   ]
 }

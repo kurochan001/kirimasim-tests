@@ -91,41 +91,6 @@
     }
   },
   "ordinary": {
-    "ghost": {
-      "simulator": "ghost",
-      "name": "Ghost",
-      "version": "private build 2f3874bf7b63",
-      "tests": {
-        "ch37/test_vpi_frame_and_thread_handle_release": {
-          "status": "pass",
-          "inputs_sha256": "6954b83c20c1ec5d6d683c59fdc336889895549b2feff6fc4b7cae7faf7e5cc8"
-        },
-        "ch37/test_vpi_lifetime_properties": {
-          "status": "pass",
-          "inputs_sha256": "66c1d3d4d104a155e0bda8cf9cd6d7e6e33115ef2fe8741bffb708733f59542d"
-        },
-        "ch38/test_vpi_assign_force_disable_callbacks": {
-          "status": "pass",
-          "inputs_sha256": "6bda5aa6d568b81a3925e0ee24fb98bef0f8530333734fddb41b80d08003ac3b"
-        },
-        "ch38/test_vpi_class_reclaim_lifetimes": {
-          "status": "pass",
-          "inputs_sha256": "5daecfaac1dcb5a30599a9d1f4665a89c1a1cd8c88f12c5e9ba8c23dcafc7a6e"
-        },
-        "ch38/test_vpi_value_change_traces_expression_primitive_terminal_and_net": {
-          "status": "fail",
-          "reason": "output differs",
-          "inputs_sha256": "295aebb7e6d19c0b581d1c7b2203395451b93ce6798e2904dcc215549859206f"
-        }
-      },
-      "generated_at": "2026-11-26T19:25:34.349895+00:00",
-      "runner_sha256": "db10cce0df0f0aca35049adc52b8a36346069b11cab5217cc9fe4b8015bae0ff",
-      "runner_changed": false,
-      "configuration": {
-        "binary_sha256": "2f3874bf7b6341e6313cea2d5f8bf2a4e967819ced35ff1cab2338ada954e6be",
-        "profile_sha256": "8bda81c3f96ebd7bf49f498e5bd16b4d8700cfe9bf217c25541f6bedddc43465"
-      }
-    },
     "icarus": {
       "simulator": "icarus",
       "name": "Icarus Verilog",
@@ -201,16 +166,5 @@
         }
       }
     }
-  },
-  "ghost_value_change_registration": {
-    "case": "ch38/test_vpi_value_change_traces_expression_primitive_terminal_and_net",
-    "inputs_sha256": "295aebb7e6d19c0b581d1c7b2203395451b93ce6798e2904dcc215549859206f",
-    "exit": 0,
-    "registration_errors": [],
-    "output": [
-      "expression same-handle=1",
-      "input-terminal same-handle=1",
-      "output-net 10:1 20:0 same-handle=1"
-    ]
   }
 }

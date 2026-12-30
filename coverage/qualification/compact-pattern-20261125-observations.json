@@ -5,32 +5,6 @@
   "runtime_arg": "+observe_patterns",
   "scope": "Aggregate representations and lengths are observations from this input and these tool versions.",
   "simulators": {
-    "ghost": {
-      "version": "private build 6fa9a05abb0c",
-      "runtime_exit": 0,
-      "normal_output": [
-        "singular=\"stencil\"",
-        "aggregate results=1"
-      ],
-      "short_formats": {
-        "full": "'{first: \"caliper\", second: \"stencil\"}",
-        "compact": "'{first: \"caliper\", second: \"stencil\"}"
-      },
-      "long_formats": {
-        "full": {
-          "length": 1224,
-          "first_string_count": 600,
-          "second_string_count": 600,
-          "output_sha256": "62c684a02ede0b6dac09b361fb57f4ac5ab33881eaec092916e49028cb7eb000"
-        },
-        "compact": {
-          "length": 1224,
-          "first_string_count": 600,
-          "second_string_count": 600,
-          "output_sha256": "62c684a02ede0b6dac09b361fb57f4ac5ab33881eaec092916e49028cb7eb000"
-        }
-      }
-    },
     "verilator": {
       "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
       "runtime_exit": 0,

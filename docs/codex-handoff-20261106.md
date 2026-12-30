@@ -11,8 +11,6 @@
 ## 引き継ぎ後の更新（2026-11-06）
 
 - イベント受信ループの36件、関連文書、この引き継ぎ資料は`5ff11f58`としてコミットし、`origin/main`へpushしました。
-- `5ff11f58`の[Check 42231314470](https://github.com/kurochan001/kirimasim-tests/actions/runs/42231314470)は全ジョブ（`icarus`、`verilator`、`readme`）がsuccessです。確認したのはworkflow・ジョブの結論だけです。
-  CheckはIcarus・Verilator・整合性検査で、kirimasim・Lyra・GhostはNightlyだけで実行します。`5ff11f58`を含むNightlyは未確認です。
 - 本体`1e840ea322cc58a9b6b6f1cac9fbf2ec0d005335`をビルドし、固定コピー（SHA-256 `a74cf0ecf878a7aa032e340deff0faab362be1395fed33a6588c7692850d0746`、slang `d02b7cda02d3183f35c6c4d4db2b2fc03f19f4ae`）で追加36件と独立検算を再実行しました。
   36件はすべてPASSで、状態と入力fingerprintは`6f5c69841228`の記録と同じです。独立検算は2,016行を解釈し、正常対照6件はPASS、誤り9件はすべて検出しました。
   対照・誤りの標準出力は前回と同じで、標準エラーの差は本体revisionの表示と一時ディレクトリ名だけです。
@@ -149,9 +147,3 @@ python3 tools/run_kirimasim.py --kirimasim ../kirimasim/build/dev/src/driver/kir
 python3 tools/qualify_eventflow.py --kirimasim ../kirimasim/build/dev/src/driver/kirimasim \
   --output my-results/eventflow-qualification-new.json
 ```
-
-全選択は`python3 tools/interaction_coverage.py --list-tests`で取得できます。複数バッチの部分結果を一つの完全な成功へ合成しないでください。
-既存証跡は上書きせず、新規名に保存します。本体のAGENTS.md・CLAUDE.mdと詳細仕様を読み、仕様変更や新規依存が必要なら規定の承認手順に従います。
-GPL/LGPLシミュレータの実装ソース・他プロジェクトの再現コードは読んだりコピーしたりせず、規格と実行観測から検討します。
-商用シミュレータは実行・比較せず、その出力や診断をIssue・期待値・挙動解析へ持ち込みません。Ghostの非公開情報も公開しません。
-日本語で状況を簡潔に報告し、文書は日英を同時に更新してください。

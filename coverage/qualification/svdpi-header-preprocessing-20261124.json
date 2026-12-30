@@ -14,11 +14,6 @@
   ],
   "headers": [
     {
-      "simulator": "Ghost",
-      "svdpi_h_sha256": "3eed92cf81ac778b5a70536e9531ae8c4bf70ed636a448c7a9a0ea4b0a0c8506",
-      "status": "pass"
-    },
-    {
       "simulator": "Verilator 5.054",
       "svdpi_h_sha256": "478f1b254420b06f3827df55490a729ec76e106de626d8d0135c35dc37732ff6",
       "status": "pass"

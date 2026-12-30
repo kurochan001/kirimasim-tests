@@ -641,16 +641,6 @@ The shared simulator-specific expectation precedence and known-difference
 classification remain intact. Matching tools or a majority vote prove nothing
 without the standard-derived model. No fixed-version oracle is auto-registered.
 
-Any saved packed stimulus containing X/Z, including conversion to `bit`, is
-conservatively `unsupported` for Verilator. Its two-state output cannot prove
-four-state behavior. The Verilator initialization seed is recorded separately;
-it does not generate the SV stimuli. No assumption is made about equal tool
-PRNG streams or equal constraint solutions. Future `randomize()` exploration
-must check constraint satisfaction/state retention instead of solution equality.
-Lyra/Ghost runners and external-simulator policy are unchanged; these adapters
-do not handle Ghost or expose its private build/profile/diagnostics. Past tool
-observations remain dated/versioned evidence, never a current kirimasim pass.
-
 <a id="failure-regression"></a>
 
 ## Triage failures and prepare mechanism regressions

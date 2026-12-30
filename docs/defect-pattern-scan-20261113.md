@@ -4,17 +4,11 @@
 
 [English](defect-pattern-scan-20261113.en.md) / [日本語](defect-pattern-scan-20261113.md)
 
-Ghostだけが一致するテストの見直し（[37章](ghost-only-review-ch37-20261113.md)、[36・38・39・40章](ghost-only-review-vpi-20261113.md)、[残りの章](ghost-only-review-rest-20261113.md)）で、ほかのテストにもありそうな欠陥の型が3つ見つかりました。
-その3つを、テスト全体で探した結果です。
-判定は規格だけから行い、シミュレータの出力は使っていません。
-この検索では、テストを変えていません。
-
 <a id="method"></a>
 
 ## 方法
 
 - 型1と型2は、テストのCファイル626本を、保存しないスクリプトで機械的に探しました。見つかった箇所は、すべて私がコードを読んで確かめました。
-- 型3は、タイミングチェックを含むシミュレーションのテスト63本が対象です。そのうちGhostだけが一致する31章・32章の42本は、見直しの中で時刻0の変化も確かめました。残りの21本（Ghostだけが一致する31章・32章以外の7本と、ほかの14本）を、1つのAIレビューが時刻0の変化に絞って読みました。
 - どの確認もAIによるものです。人による独立したレビューではありません。
 
 <a id="pattern-1"></a>
@@ -51,8 +45,6 @@ Ghostだけが一致するテストの見直し（[37章](ghost-only-review-ch37
 | `ch39/test_vpi_assertion_system_control` | `cbAssertionSys…`を登録します | 記録済み |
 | `ch36/test_vpi_compatibility_1800v2017_mode`、`ch36/test_vpi_compatibility_1800v2023_mode`（2本） | `vpi_printf`などを呼びます | 新たに見つかったもの。いまはどのシミュレータでも一致しません |
 | `ch20/test_assertcontrol_callbacks_system` | `cbAssertionSys…`を登録します | 新たに見つかったもの。いまはどのシミュレータでも一致しません |
-| `ch38/test_vpi_array_get_formats`、`ch38/test_vpi_get_array_static`（2本） | `cbAfterDelay`を登録します | 新たに見つかったもの。VerilatorとGhostで一致します |
-| `ch38/test_vpi_release_remove_signatures` | `cbAfterDelay`を登録します | 新たに見つかったもの。IcarusとGhostで一致します |
 
 - 次のものは欠陥に数えていません。`ch36/test_vpi_end_of_simulation_after_final`などは、登録に失敗したときだけ`vpi_printf`を呼び、期待値には関わりません。`ch38/test_vpi_startup_routines_null_end`の`vpi_printf`は、配列のNULLのあとにある呼ばれない関数の中にあり、それを確かめるのがこのテストです。
 
@@ -69,5 +61,4 @@ Ghostだけが一致するテストの見直し（[37章](ghost-only-review-ch37
 
 ## このあとの扱い
 
-- 新たに見つかった7本（型1の1本と型2の6本）は、Ghostだけが一致するテストではありません。ほかの欠陥と同じく、次にGhostの結果を保存し直すときに直します。そのうち3本は、IcarusかVerilatorの結果も変わります。
-- Ghostだけが一致するテストの見直しの数字は変わりません。カバレッジの数字も変わりません。
+今後の確認には規格の該当節と自作の対照テストを使います。

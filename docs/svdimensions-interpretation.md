@@ -23,8 +23,6 @@ IEEE 1800-2023 の H.12.2 は、オープン配列を調べる関数について
 | [`test_dpi_open_array_2d`](../tests/ch35/test_dpi_open_array_2d.sv) | 1 | `svDimensions` の値が 1 多くなります。 |
 | [`test_svdpi_h_open_array_queries_and_whole_pointer`](../tests/ch35/test_svdpi_h_open_array_queries_and_whole_pointer.sv) | 1 | `svDimensions` の値が 1 多くなります。 |
 
-`gen/ch20` のうち 3 本は、[2026-11-13 の見直し](ghost-only-review-rest-20261113.md#contested)で台帳に載せたものです。
-
 ## 観測
 
 2026-12-27 に終わった [Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/52020793986) の結果です。

@@ -154,8 +154,6 @@ After the first pass, 1,975 tests were illegal designs; 918 of them listed
 | Tests with `verilator@5.052` and no `iverilog@13.0` | 2,246 | 2,243 |
 | Tests with `spec` alone | 3,368 | 3,625 |
 | Design coverage | 90.14% (11,086/12,298) | 90.14% (11,086/12,298) |
-| Execution coverage without Ghost | 51.29% (6,308/12,298) | 50.27% (6,182/12,298) |
-| Execution coverage with Ghost and kirimasim | 78.68% (9,676/12,298) | 77.65% (9,550/12,298) |
 
 126 requirements lost their execution evidence. All of them are requirements
 of the kind error, and each has a test whose token was removed. No other
@@ -167,16 +165,6 @@ requirement changed. By chapter:
 
 These requirements stay mapped to their tests. They need a simulator that
 diagnoses the rule before they count as executed again.
-
-The input digests of 273 tests changed: the 259 tests, the 3 kept tests whose
-comment changed, and 11 tests of `tests/ch22` that hash the whole directory.
-These and 73 tests that share a check group with one of them ran again, 346
-in all, and the results are in `coverage/results/oracle-tokens-20261112-*.json`.
-Icarus Verilog 13.0 has 305 pass and 41 known; Verilator 5.052 has 175 pass
-and 171 known for both seeds 1 and 73; kirimasim `7de185f776a1` has 303 pass,
-33 unsupported and 10 fail. Every status equals that of the full run of the
-same day. The saved results of Ghost for these tests are stale now; no
-requirement lost evidence for that reason.
 
 The ledger keeps the mappings. The input digests of 263 checks of 188
 requirements and of 31 records in `coverage/test-matching-reviews.json` were
@@ -270,8 +258,6 @@ Verilator observes the rule; it was reworded in the same lines. No line that
 | Illegal tests with `iverilog@13.0` | 918 | 910 |
 | Illegal tests with `verilator@5.052` | 544 | 541 |
 | Design coverage | 90.14% (11,086/12,298) | 90.14% (11,086/12,298) |
-| Execution coverage without Ghost | 50.27% (6,182/12,298) | 50.24% (6,178/12,298) |
-| Execution coverage with Ghost and kirimasim | 77.65% (9,550/12,298) | 77.62% (9,546/12,298) |
 
 Four requirements of the kind error lost their execution evidence, one each
 in 10.9, 21.4, 23.11 and 35.5.4. The requirements of 7.12 and 13.5.2 keep
@@ -374,8 +360,6 @@ same lines. No line that `:expected_stderr_regex:` names moved.
 | Illegal tests with `iverilog@13.0` | 910 | 910 |
 | Illegal tests with `verilator@5.052` | 541 | 532 |
 | Design coverage | 90.14% (11,086/12,298) | 90.14% (11,086/12,298) |
-| Execution coverage without Ghost | 50.24% (6,178/12,298) | 50.20% (6,174/12,298) |
-| Execution coverage with Ghost and kirimasim | 77.62% (9,546/12,298) | 77.59% (9,542/12,298) |
 
 Four requirements of the kind error lost their execution evidence, one each
 in 16.10, 16.12, 25.7 and 29.3.4. The requirement of 29.3.4 has a check group

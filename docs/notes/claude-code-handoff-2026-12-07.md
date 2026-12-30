@@ -9,7 +9,6 @@ Written on 2026-12-07 at the maintainer's request, at commit `ee849e95`, by a Cl
 - The README has a table of the kirimasim series, which links every repository of the series and kirimasim's [Revisions run together](https://github.com/kurochan001/kirimasim/blob/main/docs/COMPATIBILITY.md).
 - New files: `CODE_OF_CONDUCT.md`, the Contributor Covenant 2.1 as kirimasim has it, with its official Japanese translation; `SECURITY.md`; their Japanese versions; and this note. They are registered in `docs/languages.json`.
 - Not done: private vulnerability reporting, which `SECURITY.md` asks for, is still off. The session could not change the repository's settings; the maintainer turns it on there, under Code security.
-- Left as it is, by the maintainer's decision of 2026-12-07: the real name of the simulator called Ghost, in the Ghost tools and in the VPI tests of chapter 37 that need it. Do not rename or remove it as part of this task.
 
 ## Why docs/ needs work
 

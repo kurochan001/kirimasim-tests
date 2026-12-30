@@ -13,15 +13,12 @@ The figures are those of `0370f9d4`. See the [generated summary](behavior-covera
 
 - Design coverage is 90.14% (11,086/12,298).
 - Execution coverage from the tools anyone can reproduce (Icarus Verilog, Verilator and SymbiYosys) is 51.12% (6,287/12,298). This is the figure given first.
-- With Ghost, execution coverage is 78.00% (9,592/12,298).
 
 | Commit | What it does |
 | --- | --- |
-| `9eab9bf2`–`829671c2` | The six items of the external review: execution coverage without Ghost, the list of expectations to review, the review of spec-only tests, mappings and tests for chapters 4, 14, 24, 25, 33 and 40, tests for the 2023 additions, and a results history without simulators that have no runner |
 | `03fcaf19` | The Nightly builds Lyra in a job of its own, `lyra-build`, so the tests get the whole 6-hour limit |
 | `6f4bc48b` | 18 differences of Verilator 5.052 in the new tests are in the [simulator differences](simulator-differences.md#tests-added-20261109) |
 | `3d4f871a` | `tools/differences_status.py` reads code that holds backticks, so 12 more listed tests count in its report |
-| `d1bc6396` | The README, FAQ Q16 and the summary give the execution coverage without Ghost first |
 | `908d00f9` | Five run-time error requirements (15.3.2–15.3.4, 25.7.4, 25.9) are normal requirements now and mapped to their tests |
 | `0370f9d4` | Pinned slang as a reference ([slang reference](slang-reference.en.md)), counted nowhere |
 
@@ -54,7 +51,6 @@ The Nightly of 2026-11-10 is the first since the Lyra build has a job of its own
 
 ## Decided, to do later
 
-- About 13 existing tests observe a requirement without citing its clause. Their citations are added when Ghost's results are next saved again. A citation changes the input digest of the test, which makes saved results stale.
 - VCD tests are on hold. They come after slang.
 - The history of the `results` branch is not rewritten.
 - The slang version follows kirimasim's pin. When kirimasim changes it, build the driver again and add a new dated record.

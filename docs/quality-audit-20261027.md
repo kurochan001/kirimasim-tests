@@ -207,8 +207,6 @@ weakの内訳は、充足不能なcover 9件、定数参照14件、期待値ル�
 
 normal要求を規格違反テストで観測する案は、品質ガードが一貫して拒否した。 これは「要求の条件を正の刺激で観測する」という方針の帰結であり、誤リンクを 避けるために受け入れた。
 
-並行してGhostシミュレータの証跡が追加された。公式値はGhostを含む **実行7,214 / 12,319（58.56%）**、Ghostを除くIcarus/Verilator/SymbiYosysのみでは **6,154 / 12,319（49.96%）**である。本監査の対象は後者である。
-
 <a id="addendum-chapters-37-and-38-vpi-2026-10-28"></a>
 
 ## 追補: 37章・38章 VPI（2026-10-28）
@@ -233,8 +231,6 @@ normal要求を規格違反テストで観測する案は、品質ガードが�
 - 23章: ANSI/非ANSIポート、パラメータ上書き、bind、階層名、uwire、net collapse。 同型netのcollapseは値で区別できないため、再利用候補を棄却。
 - 31 章：タイミングイベント，setuphold／recremの負限界とdelayed data／reference，fullskewのアクティブフラグ。Icarus は「Timing checks are not supported」と明示するため、 違反時刻・notifierトグル・負チェック内部遅延の多くは not_testable 。
 
-公式値は **設計10,904 / 12,319（88.51%）**、実行 **7,254（58.88%、Ghost含む）**、 Ghostを除くIcarus/Verilator/SymbiYosysのみでは **6,192（50.26%）**。
-
 <a id="addendum-chapters-19-and-40-coverage-2026-10-28"></a>
 
 ## 追補: 19章・40章カバレッジ（2026-10-28）
@@ -247,8 +243,6 @@ covergroupとcoverage APIを最小例でプローブした。
 
 19章は9リンク（新規8・再利用1）を統合し、43件を not_testable とした。 40章は46件すべて not_testable である。カバレッジ率の丸め・自動ビン数・ レポート形式は実装定義なので、0/100が規格から一意な場合だけ期待値にした。
 
-公式値は **設計10,913 / 12,319（88.59%）**、実行 **7,262（58.95%、Ghost含む）**、 Ghostを除くIcarus/Verilator/SymbiYosysのみでは **6,200（50.33%）**。
-
 <a id="addendum-annexes-a-and-h-chapters-35-and-36-2026-10-28"></a>
 
 ## 追補: 附属書A・H、35章・36章（2026-10-28）
@@ -258,8 +252,6 @@ covergroupとcoverage APIを最小例でプローブした。
 - **附属書A**: 16の新規テストを構文を所有する章に配置し、24要求を観測。 11件はlibrary mapやbind instance-target、DPI文字列などツール未対応で不能。
 - **附属書H・35章**: VerilatorのDPI-Cで6要求を新規に、25要求を既存テストの 再利用で観測。60件はABI・未定義・deprecated（svdpi_src.h不在）・ Verilatorの内部エラーで不能。
 - **36章**: ユーザシステムタスク名・VPIコールバック・起動APIを11要求で観測。 15件はvpi_get_dataのsegfault、互換ヘッダ不在、実装裁量で不能。
-
-品質ガードを通ったのは**70リンク**。公式値は **設計10,982 / 12,319（89.15%）**、 実行 **7,325（59.46%、Ghost含む）**、Ghostを除くIcarus/Verilator/SymbiYosysのみでは **6,264（50.85%）**。
 
 <a id="addendum-chapter-34-boundaries-and-remaining-chapter-193536-items-2026-10-28"></a>
 
@@ -273,8 +265,6 @@ covergroupとcoverage APIを最小例でプローブした。
 
 19章の残り48件は1件を新規、17件を再利用候補として監査したが、品質ガードは 主に「要求の一部のみ」「実装定義の率」として棄却した。35/36章の残り46件は 3件を新規、4件を再利用で統合した。
 
-公式値は **設計11,000 / 12,319（89.29%）**、実行 **7,329（59.49%、Ghost含む）**、 Ghostを除くIcarus/Verilator/SymbiYosysのみでは **6270（50.87%）**。
-
 <a id="denominator-review-completed-2026-10-28"></a>
 
 ## 分母レビュー完了（2026-10-28）
@@ -285,5 +275,4 @@ covergroupとcoverage APIを最小例でプローブした。
 - 重複: 21行を統合、5行を保持、完全一致6行を保持。
 - 出典: 89行にブロック出典、3行は節単位のみ（6.24.3、20.3.2、20.14.2）。
 - 節: 1,703 / 1,703 完了。
-- 確定分母: **12,298**、設計 **89.28%（10,980）**、実行 **59.43%（7,309、Ghost含む）**。
 - 承認はAIレビューであり、人による独立したレビュー・承認ではない。

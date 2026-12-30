@@ -90,15 +90,6 @@ with `$dumpfile`:
 | kirimasim | the design's own dump | `--wave=<file>.fst`, which dumps everything from time 0 and ignores the design's `$dumpfile` and `$dumpvars` |
 | Icarus Verilog | `vvp` | `vvp ... -fst`, under the name of `$dumpfile` |
 | Verilator | built with `--trace` | built with `--trace-fst`, under the name of `$dumpfile` |
-| Ghost | the design's own dump | `--fst <file>.fst` |
-
-Because of kirimasim's `--wave`, the tests that check FST call `$dumpfile` and
-`$dumpvars` without arguments at time 0, which selects the same as `--wave`.
-Verilator's FST writer needs liblz4; on macOS with Homebrew, set
-`CPATH=/opt/homebrew/include` and `LIBRARY_PATH=/opt/homebrew/lib`. Ghost
-runs with the arguments and environment of its private profile, as in
-`tools/run_ghost.py`; its records keep only hashes of the executable and the
-profile, and a failure says on which line the text differs, not what it holds.
 
 The file has to be of the format asked for, and the run has to end with exit
 code 0 (or that of `:expected_exit:`). The standard output is left to the
@@ -114,8 +105,6 @@ there.
 python3 tools/run_wave.py --simulator kirimasim --exe /path/to/kirimasim
 python3 tools/run_wave.py --simulator icarus --exe /path/to/iverilog
 python3 tools/run_wave.py --simulator verilator --exe /path/to/verilator
-python3 tools/run_wave.py --simulator ghost --exe /path/to/simulator \
-  --profile /path/to/profile.json
 ```
 
 `tools/test_wave_runner.py` checks the runner with a stand-in simulator.
@@ -159,27 +148,20 @@ VCD only. `$dumpfile` itself is not checked with FST, because kirimasim's
 
 ## Results (2026-12-01)
 
-| Test | kirimasim `9d87e712` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost | Ghost, later build |
-| --- | --- | --- | --- | --- | --- |
-| `test_wave_hierarchy_and_variable_count` | pass | pass | fail | fail (FST) | pass |
-| `test_wave_values_four_state_and_real` | pass | pass | fail | fail (FST) | pass |
-| `test_wave_dump_off_on_all_flush_timing` | pass | pass | fail | fail (FST) | pass |
-| `test_wave_dump_limit_stops_changes` | pass | pass | fail | pass | pass |
-| `test_wave_viewer_sensitive_names` | fail (FST) | pass | fail | fail | fail (FST) |
-| `test_wave_alias_nets_share_values` | pass | fail (no `alias`) | fail | fail (FST) | pass |
-| `test_wave_vcd_var_types_of_net_kinds` | pass | fail | fail | fail (FST) | fail (FST) |
-| `test_wave_vcd_var_type_of_time_variable` | pass | fail | fail | fail (FST) | fail (FST) |
-| `test_wave_dumpvars_level_two_and_added_variable` | pass | pass | fail | fail | pass |
-| `test_wave_hierarchical_write_changes_one_instance` | pass | pass | fail | fail | pass |
-| `test_wave_interface_port_is_not_a_dumped_variable` | pass | fail (no interface port) | fail | fail | pass |
-| `test_wave_automatic_block_variables_are_not_dumped` | pass | fail (no `automatic` in a static block) | fail | fail | pass |
-
-Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-9d87e712.json) (the first run, of six tests on `6703a5b0`: [record](../coverage/wave/wave-20261201-kirimasim-6703a5b0.json)),
-[Icarus Verilog 13.0](../coverage/wave/wave-20261201-icarus13.json),
-[Verilator 5.054](../coverage/wave/wave-20261201-verilator5.054.json),
-[Ghost](../coverage/wave/wave-20261201-ghost.json),
-[Ghost, later build](../coverage/wave/wave-20261201-ghost-59b6819e.json),
-[Ghost, build of 2026-12-02](../coverage/wave/wave-20261202-ghost-a6bccd89.json).
+| Test | kirimasim `9d87e712` | Icarus Verilog 13.0 | Verilator 5.054 |
+| --- | --- | --- | --- |
+| `test_wave_hierarchy_and_variable_count` | pass | pass | fail |
+| `test_wave_values_four_state_and_real` | pass | pass | fail |
+| `test_wave_dump_off_on_all_flush_timing` | pass | pass | fail |
+| `test_wave_dump_limit_stops_changes` | pass | pass | fail |
+| `test_wave_viewer_sensitive_names` | fail (FST) | pass | fail |
+| `test_wave_alias_nets_share_values` | pass | fail (no `alias`) | fail |
+| `test_wave_vcd_var_types_of_net_kinds` | pass | fail | fail |
+| `test_wave_vcd_var_type_of_time_variable` | pass | fail | fail |
+| `test_wave_dumpvars_level_two_and_added_variable` | pass | pass | fail |
+| `test_wave_hierarchical_write_changes_one_instance` | pass | pass | fail |
+| `test_wave_interface_port_is_not_a_dumped_variable` | pass | fail (no interface port) | fail |
+| `test_wave_automatic_block_variables_are_not_dumped` | pass | fail (no `automatic` in a static block) | fail |
 
 - **kirimasim:** in FST, the escaped instance name `\u.x` is written with its
   backslash and the white space that ends it (`\u.x `), so a viewer shows a
@@ -198,31 +180,6 @@ Records: [kirimasim](../coverage/wave/wave-20261201-kirimasim-9d87e712.json) (th
   In FST it writes the types of SystemVerilog (`logic`, `int`, `bit`), which
   FST allows; the tests expect the VCD types of 21.7.5 there too. It is a
   two-state simulator.
-- **Ghost** writes the VCD of the design's own dump as expected in seven tests.
-  A write through a hierarchical name to one instance's variable is dumped as
-  a change of the same variable in every instance of the module, although the
-  other instance keeps its value in the simulation. Writes through an
-  interface port are not dumped at all, and the port is dumped as a wire of
-  value x. Variables declared `automatic` in a static block are dumped, and a
-  class handle as a 1-bit reg.
-  In VCD it splits an escaped instance name that holds a dot into nested
-  scopes and declares parameters as `reg` variables. Its `--fst` dump leaves
-  out the scopes of named blocks, dumps unpacked arrays, and, together with
-  the design's own `$dumpvars`, declares every scope and variable twice. These
-  were reported as private issues #4077 to #4084 (#4082 is not a waveform issue).
-- **Ghost, later build** (after the fixes for #4077 to #4084) matches nine
-  tests in both formats. Its FST still declares the nets `supply0`, `supply1`,
-  `tri`, `tri0`, `tri1`, `triand` and `trior` and a `time` variable as `wire`,
-  and it merges a generate block and the instance inside it into one scope
-  named `gen[0].u`. The VCD is right in both. These were reported as private
-  issues #4086 and #4087.
-- **Ghost, build of 2026-12-02** (after the fixes for #4086 and #4087) matches
-  all twelve tests in both formats.
-
-The simulation runners matched the standard output of all twelve tests on
-kirimasim and Ghost and of eight on Icarus Verilog 13.0. Six list
-`iverilog@13.0` in `:oracle:`, because Icarus Verilog 13.0 also wrote the
-expected VCD and FST files. The other six list `spec` only.
 
 <a id="results-2026-12-02"></a>
 
@@ -231,50 +188,42 @@ expected VCD and FST files. The other six list `spec` only.
 The thirteenth test was added on 2026-12-02, and all thirteen were run again
 on the builds of that day.
 
-| Test | kirimasim `4133d0df` | Icarus Verilog 13.0 | Verilator 5.054 | Ghost, build of 2026-12-02 |
-| --- | --- | --- | --- | --- |
-| `test_wave_hierarchy_and_variable_count` | pass | pass | fail | pass |
-| `test_wave_values_four_state_and_real` | pass | pass | fail | pass |
-| `test_wave_dump_off_on_all_flush_timing` | pass | pass | fail | pass |
-| `test_wave_dump_limit_stops_changes` | pass | pass | fail (VCD) | pass |
-| `test_wave_viewer_sensitive_names` | fail (FST) | pass | fail | pass |
-| `test_wave_alias_nets_share_values` | pass | fail (compile) | fail | pass |
-| `test_wave_vcd_var_types_of_net_kinds` | pass | fail | fail | pass |
-| `test_wave_vcd_var_type_of_time_variable` | pass | fail | fail (VCD) | pass |
-| `test_wave_dumpvars_level_two_and_added_variable` | pass | pass | fail (VCD) | pass |
-| `test_wave_hierarchical_write_changes_one_instance` | pass | pass | fail | pass |
-| `test_wave_interface_port_is_not_a_dumped_variable` | pass | fail (compile) | fail | pass |
-| `test_wave_automatic_block_variables_are_not_dumped` | pass | fail (compile) | fail | pass |
-| `test_wave_dumpon_dumps_values_written_through_hierarchical_names` | pass | pass | fail | fail (VCD) |
+| Test | kirimasim `4133d0df` | Icarus Verilog 13.0 | Verilator 5.054 |
+| --- | --- | --- | --- |
+| `test_wave_hierarchy_and_variable_count` | pass | pass | fail |
+| `test_wave_values_four_state_and_real` | pass | pass | fail |
+| `test_wave_dump_off_on_all_flush_timing` | pass | pass | fail |
+| `test_wave_dump_limit_stops_changes` | pass | pass | fail (VCD) |
+| `test_wave_viewer_sensitive_names` | fail (FST) | pass | fail |
+| `test_wave_alias_nets_share_values` | pass | fail (compile) | fail |
+| `test_wave_vcd_var_types_of_net_kinds` | pass | fail | fail |
+| `test_wave_vcd_var_type_of_time_variable` | pass | fail | fail (VCD) |
+| `test_wave_dumpvars_level_two_and_added_variable` | pass | pass | fail (VCD) |
+| `test_wave_hierarchical_write_changes_one_instance` | pass | pass | fail |
+| `test_wave_interface_port_is_not_a_dumped_variable` | pass | fail (compile) | fail |
+| `test_wave_automatic_block_variables_are_not_dumped` | pass | fail (compile) | fail |
+| `test_wave_dumpon_dumps_values_written_through_hierarchical_names` | pass | pass | fail |
 Records: [kirimasim](../coverage/wave/wave-20261202-kirimasim-4133d0df.json),
 [Icarus Verilog 13.0](../coverage/wave/wave-20261202-icarus13.json),
 [Verilator 5.054](../coverage/wave/wave-20261202-verilator5.054.json),
-[Ghost](../coverage/wave/wave-20261202-ghost-a6bccd89.json).
 
 - **kirimasim `4133d0df`** still writes the escaped instance name `\u.x` with
   its ending white space in FST (kirimasim #147).
 - **Icarus Verilog 13.0** and **Verilator 5.054** give the same results as on
   2026-12-01; Icarus Verilog matches the new test, so it lists
   `iverilog@13.0`.
-- **Ghost** writes the new test's FST right, but its VCD keeps, after
-  `$dumpon`, the value that `first.v` had before `$dumpoff`: a write through
-  a hierarchical name while dumping is off does not reach the VCD writer,
-  although the simulation has the new value. This came with the fix of the
-  hierarchical-write issue and was reported as private issue #4093.
 
 <a id="results-2026-12-03"></a>
 
 ## Results (2026-12-03)
 
 - kirimasim `e8812898f6c5` matched 12 of 13 cases. A terminating space in an escaped FST scope name still reproduces. [Run evidence](../coverage/wave/wave-20261203-kirimasim-e8812898.json) · [kirimasim #147](https://github.com/kurochan001/kirimasim/issues/147)
-- Ghost matched all 13 cases. Icarus Verilog 13.0 matched 8 of 13. The reader and runner unit tests passed all 17 checks, including the comparison with libfst. [Ghost results](../coverage/wave/wave-20261203-ghost.json) · [Icarus results](../coverage/wave/wave-20261203-icarus.json)
 
 <a id="results-2026-12-05"></a>
 
 ## Results (2026-12-05)
 
 - kirimasim `402f217b5605` (0.4.1) matched 12 of 13 cases. The escaped FST scope name still keeps its terminating space (kirimasim #147). [Run evidence](../coverage/wave/wave-20261205-kirimasim-402f217b.json)
-- Ghost, build `bab5ba40edd9`, matched all 13 cases. Icarus Verilog 13.0 matched 8 of 13, the same eight as before. The reader and runner unit tests passed all 20 checks with pywellen 0.25.7, including the comparison with libfst. [Ghost results](../coverage/wave/wave-20261205-ghost.json) · [Icarus results](../coverage/wave/wave-20261205-icarus.json)
 
 <a id="surfer-wcp-2026-12-05"></a>
 

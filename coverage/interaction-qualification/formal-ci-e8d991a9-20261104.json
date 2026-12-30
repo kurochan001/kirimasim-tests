@@ -40,10 +40,6 @@
           "status": "completed",
           "conclusion": "success"
         },
-        "ghost": {
-          "status": "completed",
-          "conclusion": "success"
-        },
         "icarus": {
           "status": "completed",
           "conclusion": "success"

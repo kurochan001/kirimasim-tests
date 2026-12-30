@@ -1,21 +1,12 @@
 <a id="ghost-only-review-ch16-2026-11-13"></a>
 
-# Review of the tests that only Ghost passes: Clause 16 (2026-11-13)
+# Standards review for Clause 16 (2026-11-13)
 
 [English](ghost-only-review-ch16-20261113.en.md) / [日本語](ghost-only-review-ch16-20261113.md)
 
-This record gives the result of comparing with IEEE 1800-2023 the 90 tests of Clause 16 (assertions) that match their expectation on Ghost alone.
-The method is that of the [review of Clause 37](ghost-only-review-ch37-20261113.en.md).
-The verdicts come from the standard alone; no simulator output was used.
-No test was changed in this review.
-
 <a id="what-was-reviewed"></a>
 
-## What was reviewed
-
-- In the Nightly of 2026-11-12, 90 tests of Clause 16 pass on Ghost alone. Of these, 89 are simulation tests and one is a test of an illegal design.
-- Two reviews read all 90 tests without seeing each other's results. Each followed the sampled values and the attempts time step by time step, derived the output and compared it with the expected output.
-- All reviews were made by AI. They are not an independent human review.
+This review compares the tests with the standard. The run results and the selection criteria based on them have been withdrawn. See the [interpretation ledger](interpretation-splits.en.md).
 
 <a id="verdicts"></a>
 
@@ -55,8 +46,6 @@ This suite removes the messages of severity tasks before the comparison. The six
 <a id="notes"></a>
 
 ## Wrong citations and comments
-
-They do not affect an expectation. They will be corrected when Ghost's results are saved again.
 
 - `ch16/test_property_statement_forms`: the comment says that `a3` fails at the "third, fifth and sixth tick"; it is the second, fifth and sixth. restrict is 16.14.4, not 16.14.3.
 - `ch16/test_sequence_formal_arguments_substitution`: the rule that a direction needs local is in 16.8.2, not 16.8.1.

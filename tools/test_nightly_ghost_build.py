@@ -1,5 +1,6 @@
 """Exercise the build step of the private simulator without building it."""
 
+from itertools import takewhile
 import os
 from pathlib import Path
 import subprocess
@@ -17,8 +18,11 @@ class PrivateBuildStepTests(unittest.TestCase):
     def setUpClass(cls):
         workflow = (ROOT / ".github/workflows/nightly.yml").read_text(encoding="utf-8")
         step = workflow.split("      - name: Build the private simulator\n", 1)[1]
-        step = step.split("\n      - ", 1)[0]
-        cls.script = textwrap.dedent(step.split("        run: |\n", 1)[1])
+        # The build can be the final step. Stop at the end of the YAML
+        # block even when the next item is another job.
+        lines = step.split("        run: |\n", 1)[1].splitlines(keepends=True)
+        block = takewhile(lambda line: not line.strip() or line.startswith(" " * 10), lines)
+        cls.script = textwrap.dedent("".join(block))
 
     def run_build(self, log: str, status: int) -> subprocess.CompletedProcess:
         """Run the step with a cmake that prints the given log and exits with the status."""

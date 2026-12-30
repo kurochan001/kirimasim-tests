@@ -117,7 +117,6 @@ The 8 fixed-array cases do not retain the narrow result on assignment to a wide 
 Original expectations and spec oracles are retained. Fixed-array auxiliary controls add an element-type cast only to the observation assignment and remain separate.
 See [design and auxiliary-control limits](interaction-verification.en.md#array-reduction-constraints-and-retention).
 
-
 <a id="連想配列問い合わせの追加確認2026-11-02"></a>
 
 ### Additional associative-query checks (2026-11-02)
@@ -129,7 +128,6 @@ For the initial empty array, `$right` returns zero and `$increment` one, instead
 No fixed oracle is registered; the legal positive cases and standard-derived expectations are retained.
 See [model design](interaction-verification.en.md#associative-array-domains-and-allocation) for fixed Icarus build rejection,
 independent calculations and the limits of Python specification-model mutation checks.
-
 
 <a id="結果-1"></a>
 
@@ -1305,12 +1303,6 @@ ch30/test_illegal_specify_path_to_input                           failed asserti
 
 ## Verilator 5.054 while the pin moves (from 2026-11-14)
 
-Check still runs separate jobs for Verilator 5.052 and 5.054 after the Ghost reruns of 2026-11-23. Migrating the older tests requires verifying their expectations on 5.054. Changing an oracle token changes the test input digest, so evidence for that test must be collected again.
-Until then the tests that list `verilator@5.052` keep it, and the Check runs them with 5.052 as before.
-Tests added from 2026-11-14 are run with Verilator 5.054 at seeds 1 and 73 instead, and list `verilator@5.054` when both match and Icarus Verilog 13.0 does not; the job `verilator-5054` of the Check runs them with 5.054 and lists any non-passing JSON results in its step summary. See the [Check workflow notes](../README.md#workflows) for how to read its status.
-`tools/lint_metadata.py` allows one Verilator release in `:oracle:`, and the execution coverage counts an illegal test with a Verilator run only when the run is of the release that `:oracle:` names.
-In a first run on 5.054 at seed 1, 3,047 of the 3,060 tests then recorded with 5.052 matched; the 13 others are decided from their clauses at the migration, when every test runs again on 5.054.
-
 In `ch10/test_scalar_drive_strength_from_supply_sources` (§10.3.4), the supply net and the scalar assignment target have different strengths. At seeds 1 and 73, Verilator 5.054 printed `St0` for both on the first line. Icarus Verilog 13.0 printed the expected `Su0` and `We0`.
 
 The generated boundary tests added on 2026-11-29 include these observations.
@@ -1324,7 +1316,6 @@ The generated boundary tests added on 2026-11-28 include these observations.
 
 - A concatenation NBA can leave the in-range bits of a partly out-of-range indexed part-select unchanged (10.4.2, 11.5.1). When the right-hand side is `8'hd6`, the left word stays `a54` instead of becoming `a57`, while the right word becomes `8da` as expected. Icarus Verilog 13.0 matches both words. `gen/ch10/test_gen_concat_slice_nba_descending_first_packed_low_clip`
 - When a `$readmemh` record specifies an address outside the requested window (21.4), the default Verilator run aborts after reporting the address error. The fixture checks the memory after the error, which Icarus Verilog 13.0 permits. `gen/ch21/test_gen_memory_window_hex_up_down_inline_below`
-- When `$fread` loads nine bytes into a 65-bit memory word (21.3.4.4), Verilator 5.054 can retain bits beyond the declared width. In the descending-memory case an element displays as `fc6fd346ba2d91047` and compares unequal to the expected `65'h1c6fd346ba2d91047`. A direct read of bits 64 and 63:0 gives the expected values. Icarus Verilog 13.0, Ghost and kirimasim match the fixture. `gen/ch21/test_gen_fread_memory_65_down_default`
 - When a queue contains one element, `source[1:$]` has bounds 1 and 0 and yields an empty queue (7.10.1). Verilator 5.054 returns the original element, including when the slice is used in an unpacked concatenation. `gen/ch7/test_gen_queue_slice_1_copy_tail`, `gen/ch7/test_gen_queue_slice_1_self_tail`
 - Verilator 5.054 orders a signed 33-bit record key as unsigned and places the negative keys after the positive keys in `sort()` (7.12.2). The expected ascending order starts with the two negative keys. In a descending fixed array with an unsigned key, the same release sorts from the lowest numeric index. The declaration order starts at the highest index. `gen/ch7/test_gen_array_order_key_33_fixed_up_signed`, `gen/ch7/test_gen_array_order_key_33_fixed_down_unsigned`
 - In the explicit-element stream controls, right-to-left unpacking fails to invert a block permutation with a short final block after packing (11.4.14.2, 11.4.14.3). Both pack results match in the 33-bit one-element case. The independently supplied 41-bit stream unpacks to head and tail `00000/111` on Verilator 5.054. The expected tags are `10110/011`. `gen/ch11/test_gen_stream_window_33_fixed_up_explicit_one`
@@ -1914,7 +1905,6 @@ All 16 elements agreed within each run.
 | Simulator | Untyped | Explicit row type |
 |---|---|---|
 | kirimasim `ff40ec38f617`, Lyra `e6606db171b9` | −1, 0 | 7, 6 |
-| Verilator 5.052 and 5.054, Ghost, Icarus Verilog 14.0 devel `eb2f75a2`, Xezim 0.11.8 `5b13f04931ea` | 7, 6 | 7, 6 |
 
 kirimasim and Lyra matched all three lines of the full test. Xezim 0.11.8
 printed `a: 7 7 7` and matched the lines for `b` and `data`.
@@ -2007,13 +1997,7 @@ record the mismatch.
 
 ## 2026-12-22 — Continuous division by one
 
-In [test_continuous_division_by_selected_one](../tests/ch11/test_continuous_division_by_selected_one.sv),
-Icarus 13.0 and 14.0 devel `eb2f75a2` returned zero for the 65- and 70-bit
-continuous quotients. In both versions the same expressions evaluated
-procedurally preserved the dividends `157f5d4825faa4570` and
-`2424e17f6e425fcbee`. The 64-bit control, division by three and both
-remainders matched. The complete output matched with kirimasim 0.7.1,
-Verilator 5.054 (seeds 1 and 73), Ghost and Xezim 0.11.8.
+The [selected divisor test](../tests/ch11/test_continuous_division_by_selected_one.sv) exercises division by one in a continuous assignment. See the [current summary](behavior-coverage-summary.en.md) for coverage.
 
 <a id="external-regressions-20261225"></a>
 

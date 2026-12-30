@@ -11,7 +11,7 @@
 [![Speed benchmarks](https://github.com/kurochan001/kirimasim-tests/actions/workflows/benchmark.yml/badge.svg)](https://github.com/kurochan001/kirimasim-tests/actions/workflows/benchmark.yml)
 [![License: Apache-2.0 WITH LLVM-exception](https://img.shields.io/badge/license-Apache--2.0%20WITH%20LLVM--exception-blue)](LICENSE)
 
-**IEEE 1800-2023 SystemVerilog** のシミュレーション動作を検証するテストスイートです。各テストに根拠となる条項と、期待する出力・診断・拒否条件を記載しています。[kirimasim](https://github.com/kurochan001/kirimasim) を含む6つのシミュレータで同じテストを比較できます。
+**IEEE 1800-2023 SystemVerilog** のシミュレーション動作を検証するテストスイートです。各テストに根拠となる条項と、期待する出力・診断・拒否条件を記載しています。[kirimasim](https://github.com/kurochan001/kirimasim) を含む5つのシミュレータで同じテストを比較できます。
 
 [1本試す](#quick-start) · [テスト一覧](docs/tests/README.ja.md) · [Nightly](#nightly-results) · [実行リファレンス](docs/suite-reference.ja.md) · [資料一覧](docs/README.ja.md) · [履歴](docs/history.ja.md)
 
@@ -24,14 +24,16 @@
 | 指標 | 要求数 | 割合 |
 | --- | ---: | ---: |
 | テストの観測内容をレビューして対応付けた要求 | 12,327 / 12,332 | 99.96% |
-| 少なくとも1つの環境で合格を確認した要求 | 11,392 / 12,332 | 92.38% |
+| 少なくとも1つの環境で合格を確認した要求 | 11,138 / 12,332 | 90.32% |
 | うち Icarus Verilog・Verilator・SymbiYosys のいずれかで確認した要求 | 6,810 / 12,332 | 55.22% |
+
+出所を確認できない実行結果は集計から除外しています。ほかに合格記録がない要求は実行未確認として扱います。
 
 割合は[要求台帳](coverage/README.md)を分母とした暫定値です。残り5件は、[同名セルの扱い1件](docs/portable-fixtures-20261216.md#bindings)と[program とインターフェースのVPI上の関係4件](docs/vpi-program-interface-port-interpretation.md#program-interface-port-ownership)です。いずれも解釈保留のまま分母に含めています。規格との照合はAIが行っており、[人による独立レビュー](docs/review-sample.md)は未実施です。
 
 下の図は[公開済みの最新Nightly](https://github.com/kurochan001/kirimasim-tests/blob/results/README.ja.md)の実行結果です。その回に使ったスイートのコミットとテスト本数を図で確認してから、`main` の集計と比較してください。
 
-[![Nightlyの要求カバレッジ、6シミュレータの結果と規格適合テスト一致率](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/suite-progress.ja.svg)](https://github.com/kurochan001/kirimasim-tests/blob/results/README.ja.md)
+[![Nightlyの要求カバレッジ、5シミュレータの結果と規格適合テスト一致率](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/suite-progress.ja.svg)](https://github.com/kurochan001/kirimasim-tests/blob/results/README.ja.md)
 
 <a id="quick-start"></a>
 
@@ -278,10 +280,6 @@ python3 tools/run_xezim.py --xezim /path/to/xezim --include /path/to/xezim/inclu
 ```
 
 実行ファイルと同じビルドのヘッダーを指定します。[設定と実行条件](docs/suite-reference.ja.md#xezim)
-
-### Ghost
-
-Ghost は非公開のシミュレータの仮名です。実行には専用プロファイルが必要です。公開記録ではビルドをハッシュで識別し、判定結果を示します。[設定と実行条件](docs/suite-reference.ja.md#ghost)
 
 ### SymbiYosys
 

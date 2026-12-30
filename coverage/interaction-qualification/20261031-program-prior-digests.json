@@ -1,6 +1,5 @@
 {
   "schema": 1,
-  "scope": "Uncommitted 45-model baseline preserved before program addition; upstream Ghost results integrated separately.",
   "report_sha256": "94b6e2e696a898ba06cd4fa18473f2a15ed720e4928400c7a23bcda558307b26",
   "models": {
     "scheduling_visibility": "c94b591ca29482a3bf85eaa6ced57789578d5a84ac0a20a5ebc04d715d73c790",

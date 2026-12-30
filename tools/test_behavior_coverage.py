@@ -67,15 +67,22 @@ class BehaviorCoverageTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "result.json"
             path.write_text(json.dumps(result), encoding="utf-8")
-            return coverage.execution(rows or self.validated()[1], [path])
+            # Exercise profile validation on synthetic inputs, independently of
+            # the publication policy for actual result files.
+            with mock.patch.object(coverage, "EXCLUDED_SIMULATORS", set()):
+                return coverage.execution(rows or self.validated()[1], [path])
 
-    def test_ghost_results_with_fresh_provenance_count(self):
+    def test_excluded_simulator_is_never_published_even_with_fresh_provenance(self):
         result = self.result(simulator="ghost")
         result["name"] = "Ghost"
         result["version"] = "private build 123456789abc"
-        execution, ignored = self.execute(result)
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "renamed.json"
+            path.write_text(json.dumps(result), encoding="utf-8")
+            execution, ignored = coverage.execution(self.validated()[1], [path])
         self.assertEqual(ignored, [])
-        self.assertIn(self.reg["requirements"][0]["id"], execution["executed"])
+        self.assertEqual(execution["executed"], [])
+        self.assertEqual(execution["snapshots"], [])
 
     def test_evcd_file_evidence_requires_matching_profile_and_fresh_checker(self):
         row = copy.deepcopy(next(r for r in self.registry["requirements"]

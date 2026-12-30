@@ -61,7 +61,6 @@ SIMULATORS = {
     "verilator": ("#8250df", "#ab7df8"),
     "kirimasim": ("#1a7f37", "#3fb950"),
     "lyra": ("#bf3989", "#db61a2"),
-    "ghost": ("#bc4c00", "#f0883e"),
     "xezim": ("#1b7c83", "#39c5cf"),
 }
 OTHER_COLORS = [("#953800", "#db6d28"), ("#6e7781", "#8c959f")]
@@ -73,15 +72,8 @@ RETIRED = ("nvc",)
 # The shape of each simulator's markers in the line charts. They are drawn as
 # outlines, so that markers of equal or close values stay visible together.
 MARKERS = {"icarus": "circle", "verilator": "square", "kirimasim": "diamond",
-           "lyra": "triangle-down", "ghost": "triangle", "xezim": "cross"}
+           "lyra": "triangle-down", "xezim": "cross"}
 OTHER_MARKERS = ["triangle", "circle", "square", "diamond"]
-# Shown in the report under the table of the latest run, for the simulators in
-# that run.
-NOTES = {
-    "ghost": "Ghost is an unidentified simulator taking part before its "
-             "public debut. For now, only its test results step out from behind the curtain. "
-             "Its name, source and build logs remain private; build IDs are executable hashes.",
-}
 STATUS_COLORS = {
     "pass": ("#1a7f37", "#3fb950"),
     "fail": ("#cf222e", "#f85149"),
@@ -99,11 +91,6 @@ STATUS_LABELS_JA = {
     "fail": "不一致 (fail)",
     "known": "既知の差異 (known)",
     "unsupported": "未対応 (unsupported)",
-}
-NOTES_JA = {
-    "ghost": "Ghost は正式公開前に参加している匿名のシミュレータです。"
-             "現在公開しているのはテスト結果のみです。名称、ソースコード、ビルドログは非公開で、"
-             "ビルドIDには実行ファイルのハッシュを使用します。",
 }
 
 
@@ -129,8 +116,12 @@ def load_history(directory: Path) -> list[dict]:
     if not path.is_file():
         return []
     runs = json.loads(path.read_text(encoding="utf-8"))["runs"]
-    return in_time_order([{**r, "simulators": {s: v for s, v in r["simulators"].items()
-                                               if kept(s)}} for r in runs])
+    selected = []
+    for run in runs:
+        simulators = {s: v for s, v in run["simulators"].items() if kept(s)}
+        if simulators:
+            selected.append({**run, "simulators": simulators})
+    return in_time_order(selected)
 
 
 def in_time_order(runs: list[dict]) -> list[dict]:
@@ -244,7 +235,7 @@ def update(directory: Path, results: list[Path], commit: str, run_url: str, time
         result = json.loads(path.read_text(encoding="utf-8"))
         sim = result["simulator"]
         if not kept(sim):
-            print(f"results_history: {path.name}: no runner for this simulator; left out",
+            print(f"results_history: {path.name}: simulator excluded from publication",
                   file=sys.stderr)
             continue
         scoped = {}
@@ -282,6 +273,9 @@ def update(directory: Path, results: list[Path], commit: str, run_url: str, time
                            **scoped,
                            **({"special_results": special_results(result)}
                               if special_results(result) else {})})
+    if not run["simulators"]:
+        render(directory, prune(directory))
+        return run
     runs = prune(directory)
     earlier = [r for r in runs if run_url and r.get("run_url") == run_url]
     if earlier:
@@ -652,7 +646,8 @@ def has_runner(sim: str) -> bool:
     """Whether the suite has a runner for the simulator, tools/run_<sim>.py.
     The history keeps the results of a RETIRED simulator whose runner was
     removed, but they are no longer drawn."""
-    return (ROOT / "tools" / f"run_{sim}.py").is_file()
+    # A local runner does not imply permission to publish its output.
+    return sim != "ghost" and (ROOT / "tools" / f"run_{sim}.py").is_file()
 
 
 def render(directory: Path, runs: list[dict]) -> None:
@@ -940,7 +935,6 @@ def report(runs: list[dict], sims: list[str], language: str = "en") -> str:
         "",
         latest_results_table(runs, language),
         "",
-        *[f"{(NOTES_JA if language == 'ja' else NOTES)[sim]}\n" for sim in sims if sim in NOTES],
         f"![{tr('Tests that match their expected results', '期待結果に一致するテスト数')}]({chart('overview.svg')})",
         "",
         f"![{tr('Share of the tests that match', '一致したテストの割合')}]({chart('rate.svg')})",

@@ -19,40 +19,26 @@
 
 ![Nightly runs on main. The independent simulator jobs and the Lyra build, four test shards and merge supply result JSON to the publication job.](diagrams/nightly-flow.en.svg)
 
-The Nightly runs on `main` every night with icarus, verilator, kirimasim, lyra-build, lyra-shards (four parts), lyra (merge), xezim-build, xezim, ghost and publish.
-The [published report](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) tracks the most recent results. To reproduce the comparison below, open the [December 29 report](https://github.com/kurochan001/kirimasim-tests/blob/d8bd723173c4c7c5542dea6478ea34b117a0f072/README.md) for [run 52433672528](https://github.com/kurochan001/kirimasim-tests/actions/runs/52433672528). The suite revision was `6b2105298`. Subtracting 272 formal tests from 23,221 leaves **22,949 simulation tests** per simulator.
-
 | Measure for this run | Result | What it counts |
 | --- | ---: | --- |
 | kirimasim `47050bf6049c` | 22,817 / 22,949 | 60 differences, one known difference and 71 unsupported |
 | kirimasim normative matches | 22,819 / 22,948 | Two independent probes replace two contested tests. One other-tool expectation is excluded. |
-| [Requirements with passing evidence](https://github.com/kurochan001/kirimasim-tests/blob/d8bd723173c4c7c5542dea6478ea34b117a0f072/behavior-coverage-summary.en.md) | 10,003 / 12,332 | Union of confirmed requirements across that run’s simulators |
+| [Requirements with passing evidence](https://github.com/kurochan001/kirimasim-tests/blob/results/behavior-coverage-summary.en.md) | 9,849 / 12,332 (79.87%) | Count each requirement once across runs eligible for publication. |
+
+The reports cover Icarus Verilog, Verilator, kirimasim, Lyra and Xezim. Historical totals also exclude runs of uncertain provenance.
 
 The [current suite](../README.md#contents) and the [saved evidence on main](behavior-coverage-summary.en.md) have different inputs and execution scopes. Use the suite commit to compare like with like.
 
 ### Earlier published runs and infrastructure changes
 
-Xezim appears in the published history from the [2026-12-12 UTC run](https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846). The [2026-12-17 run](https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230) reported results for all six simulators on suite `08796c26`. Of 23,135 entries, 272 were formal-only, leaving 22,863 simulation tests. The [progress chart for this run](diagrams/suite-progress.en.svg) identifies each build and the two match rates.
+Xezim appears in the published history from the [2026-12-12 UTC run](https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846). The [2026-12-17 run](https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230) reported results for all five simulators on suite `08796c26`. Of 23,135 entries, 272 were formal-only, leaving 22,863 simulation tests. The [progress chart for this run](diagrams/suite-progress.en.svg) identifies each build and the two match rates.
 The results of the latest run are in the [report on the `results` branch](https://github.com/kurochan001/kirimasim-tests/tree/results#readme).
 
-In the [2026-12-06 JST run](https://github.com/kurochan001/kirimasim-tests/actions/runs/47537912140), started manually on suite `9bf0dd389`, every job passed. The suite contained 23,099 tests, and each simulator reported on the same 22,827 simulation cases; the other 272 were formal-only tests. Ghost in strict LRM mode matched 22,796, reported 27 unsupported and differed on 4. kirimasim `214df8c530d0` matched 18,761, differed on 235, reported 3,830 unsupported and had one known difference. Lyra matched 19,432 and differed on 1,185, with 2,210 unsupported.
-
-Before that, in the [2026-11-23 run](https://github.com/kurochan001/kirimasim-tests/actions/runs/45088300638) on suite `c3179844`, the suite contained 16,338 tests. Each simulator reported on 16,071 simulation cases. The other 267 were formal-only tests. Ghost in strict LRM mode matched all 16,071. kirimasim matched 13,160, differed on 293 and reported 2,618 unsupported.
-
-Before partitioning, the most recent successful Nightly was the [run](https://github.com/kurochan001/kirimasim-tests/actions/runs/44217725110) of 2026-11-18, on suite `befffe90`.
-The [run of 2026-11-19](https://github.com/kurochan001/kirimasim-tests/actions/runs/44540686011), on suite `68ce2bc2`, passed six jobs including Ghost, but lyra's test step reached its 345-minute limit. It has no Lyra result JSON; the other simulators' results were published.
-To address that timeout, Lyra's tests now run in four parts selected by the SHA-256 of each test id. They are combined only when all assigned tests, input and runner fingerprints, versions and compiler settings agree. Shard artifacts are separate from the publishable `results-*` artifacts.
-
 The first verified four-part run used suite `03b2e107` and published results after all 11 jobs finished successfully. Lyra covered all 16,004 simulation tests. Its longest test step took 91.8 minutes. The combined result preserved 13,384 passes, 1,735 unsupported verdicts and 885 failures. The verification checked every assigned test, the input and runner fingerprints, the shared build and settings, and the verdict and reason for each test. [Nightly 44631823505](https://github.com/kurochan001/kirimasim-tests/actions/runs/44631823505) · [Verification record](../coverage/qualification/lyra-nightly-shards-20261120.json)
-
-The [run of 2026-11-15](https://github.com/kurochan001/kirimasim-tests/actions/runs/43651437455), on suite `ed5ded9a`, failed while checking out Ghost's parser, before its build or tests. The other six jobs, including kirimasim's random comparisons and publish, succeeded. The original run did not preserve the underlying Git diagnostic. Subsequent checkout-only runs reproduced the access failure and exposed a mismatch between the CI repository setting and the current dependency configuration.
-For resuming development, see the [current handoff](../CODEX-HANDOFF.md). The records below in this section are from earlier checkpoints.
 
 The manual [Parser checkout diagnostic](https://github.com/kurochan001/kirimasim-tests/actions/workflows/parser-checkout.yml) runs the two checkout scripts taken directly from Nightly, using the same repository secrets and runner image. Parser access uses a dedicated read-only deploy key. The optional `check_identity` input checks key authentication and repository scope after a failure, reporting only fixed labels. No simulator is built or run, raw logs are not uploaded, and no results are published. This verifies checkout separately from the rest of Nightly.
 
 Before correction, the [normal HTTPS diagnostic](https://github.com/kurochan001/kirimasim-tests/actions/runs/43701395419), [isolated-token diagnostic](https://github.com/kurochan001/kirimasim-tests/actions/runs/43702092207), and [anonymous diagnostic](https://github.com/kurochan001/kirimasim-tests/actions/runs/43702094330) all exhausted three parser fetch attempts with the fixed category “authentication or repository access.” After adding a dependency-specific SSH key, the [identity check](https://github.com/kurochan001/kirimasim-tests/actions/runs/43705154602) confirmed that the configured repository did not match the repository that the key could read. These historical HTTPS comparison modes have been removed.
-
-The CI repository setting now matches the dependency configuration, and parser authentication uses a dedicated read-only deploy key instead of the job-scoped token. A job token cannot read another private repository, as the [checkout documentation](https://github.com/actions/checkout/blob/main/README.md#checkout-multiple-repos-private) explains. The parser ref and checkout path were preserved. The [first corrected diagnostic](https://github.com/kurochan001/kirimasim-tests/actions/runs/43705412434) and [second corrected diagnostic](https://github.com/kurochan001/kirimasim-tests/actions/runs/43705457958), both on `20114a39`, passed. Checkout recovery is verified. Ghost's checkout, build and tests passed in the Nightly of 2026-11-19, while the full run failed at the Lyra timeout described above.
 
 ### Earlier artifact-reviewed details
 
@@ -180,8 +166,6 @@ remain unchanged. These are observations of the earlier run, not results from th
 
 The [Nightly schedule](../.github/workflows/nightly.yml) is 19:23 UTC daily, or **04:23 JST the following day**. Publication has no fixed time: GitHub scheduling delays, queued runs, simulator builds and tests can delay it.
 
-`publish` runs after the six Icarus, Verilator, kirimasim, Lyra, Ghost and Xezim jobs finish. Ghost is a pre-release simulator participating under an alias, using the same tests while its identity and source remain private. An executable hash identifies its build; download locations, internal diagnostics and build logs are not published. nvc joined on 2026-10-24 and was removed on 2026-10-25 for limited SystemVerilog support; its old results remain in `history.json` but are not plotted.
-
 Lyra's build job (`lyra-build`) resolves upstream main once per run and passes that SHA to the `lyra-shards` jobs, which run the tests; the SHA is used consistently for source checkout, cache identity and result metadata. Only an identical commit can reuse a build; uncached revisions are rebuilt in `lyra-build`, so the test jobs spend no time on the build (see [history](history.md#2026-11-09-lyra-build-job)). `lyra-build` first downloads the sources and tries up to five times when a download fails or does not match its checksum; it then builds once. `lyra-shards` is four parallel jobs, each running a disjoint part of the tests selected by the SHA-256 of the test id; each test step stops after 345 minutes. Only when all four shards succeed does the `lyra` job check the assigned tests, the input and runner fingerprints, the version and the compiler settings and combine them into one `lyra.json`. Previous GitHub runner builds took 40–90 minutes. Lyra builds each test with the runner's GCC (`--cxx c++`): the runner's clang 18 cannot compile Lyra's runtime since Lyra `4872d420`, which stopped the Lyra job on 2026-11-07 and 2026-11-08 (see [history](history.md#2026-11-08-lyra-host-compiler)). Xezim works the same way: its build job (`xezim-build`) resolves upstream main once per run and passes that SHA to the `xezim` job, using it for source checkout, cache identity and result metadata. An uncached commit is built with `cargo build --release` in `xezim-build`, which caches the executable and the C headers of `include/` that the VPI tests are built with. Only main runs publish; manually running another branch retains artifacts without publishing. When `publish` pushes history, charts and the report to results, README-linked charts update. Pushing main is a separate operation.
 
 To include local execution in published charts, saving evidence on main is insufficient: update results history/charts/tables with `tools/results_history.py update --source local`, specifying actual execution time and suite commit and linking the JSON, then push results. The public report and chapter table use each simulator's latest result, identifying its time, suite and `nightly`/`local` source. Earlier execution is not presented as part of a newer run. The history is kept in time order: a run imported with an earlier time than a simulator's latest recorded run goes to its place by time, is not compared with another run and does not replace that simulator's latest result.
@@ -250,8 +234,6 @@ On 2026-11-01, all five simulator jobs and publish were confirmed successful for
 
 - Suite: [`73af6e95`](https://github.com/kurochan001/kirimasim-tests/commit/73af6e954828221c3c7447dd13cd3a271ae5bb55), 9,203 tests.
 - Report generated: 2026-10-31 11:16 JST (02:16 UTC).
-- Each simulator selected 8,935 tests, excluding 268 formal tests; Ghost also excluded formal tests in this run.
-- Matches: Icarus 5,701; Verilator 5,265; kirimasim 6,468; Lyra 6,933; Ghost 8,036.
 - kirimasim revision: `17b7192b4f05`; Lyra revision: `e13a017966a5`.
 
 This is evidence for that commit, not current suite counts or another cross-run revision. Use the [live report](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) for subsequent publication. Workflow success and every test matching are different claims.
@@ -302,8 +284,6 @@ In the [run of November 8, 2026](https://github.com/kurochan001/kirimasim-tests/
 In the [run of November 9, 2026](https://github.com/kurochan001/kirimasim-tests/actions/runs/42532762726) (12,165 tests), a new Lyra commit took 1 hour 32 minutes to build and the job stopped at the limit while running the generated tests, so that run has no Lyra results. The build has run in a job of its own since then.
 In the [run of November 19, 2026](https://github.com/kurochan001/kirimasim-tests/actions/runs/44540686011), Lyra's test step reached its 345-minute limit even with the separate build. Since then, Lyra's tests run in four parts. In the first verified four-part run (suite `03b2e107`), the longest test step took 91.8 minutes ([above](#latest-verified-checkpoint)).
 
-The Verilator job limits each process's address space to 6 GB with `ulimit -v`; each Lyra shard, the Ghost job and the Xezim job have the same limit. An illegal cyclic named-sequence test, `tests/ch16/test_illegal_sequence_cycle_through_bodies.sv`, otherwise recursively exhausted the runner's 16 GB memory and GitHub terminated the job. With the limit, that test alone fails.
-
 <a id="現在のテスト数とnightlyの本数が違う場合"></a>
 
 ## When current and Nightly test counts differ
@@ -318,11 +298,8 @@ The Match percentage counts matching tests for that simulator. It is not coverag
 
 ![Compare the before and after JSON files by test ID, input hash, runner and settings. Read verdict changes for comparable cases and record changed or missing cases separately.](diagrams/run-comparison.en.svg)
 
-1. Run the same test selection on both builds. Save each run to a separate `--json` file and record the suite commit and each simulator revision. Hold the runner, launch settings and any seeds constant. For Ghost, `configuration.profile_sha256` identifies the runtime profile and `configuration.binary_sha256` identifies the executable.
 2. In both JSON files, compare `runner_sha256` and the test entries under `tests`. For each common test ID, require the same `inputs_sha256`. Exclude results if `runner_changed` or `inputs_changed` is true. The input fingerprint covers the design, expected outputs and related inputs such as includes. List missing entries and changed inputs separately before comparing results.
 3. Count `fail` → `pass` and `pass` → `fail` among the comparable cases. Report the tested selection and its size alongside the counts. For a targeted replay, keep the full Nightly results as a separate record.
-
-The handoff records an added-test run of 3,936 cases and the two issues that account for its 58 failures. [Ghost failure triage](../HANDOFF.md#ghost-triage)
 
 <a id="要求カバレッジを確認する場所"></a>
 
@@ -337,14 +314,11 @@ For feature interactions, publish separately writes `interaction-coverage.md` an
 
 Publication generates `README.md` in English and `README.ja.md` in Japanese, with matching English/Japanese charts. The three coverage Markdown reports use Japanese `.md` and English `.en.md` filenames with language-switch links. Both versions use the same recorded results; publication does not rerun a simulator or change the raw JSON. These additional files appear on the public branch after publication using the updated tools completes.
 
-Main includes fixed-release runs, partial reruns, local full-suite Ghost results and local kirimasim runs; Nightly executes development versions. Commits, scope and versions differ, so their percentages are not results under identical conditions. Set-level evidence requires every member in the same run.
-
 <a id="更新されていないときの確認順"></a>
 
 ## Troubleshooting missing updates
 
 1. Check whether the workflow started or remains queued; passing 04:23 JST does not rule out scheduling delay.
-2. Inspect the simulator jobs (icarus, verilator, kirimasim, lyra-build, the four lyra-shards, lyra and ghost) and publish.
 3. After successful publish, check timestamp, suite commit and counts in the report.
 4. If charts alone look stale, inspect the public report and results branch history too.
 

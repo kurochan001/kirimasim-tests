@@ -215,12 +215,6 @@ Follow the README sections "Test format", "Metadata", "How a test is judged", "T
 - If simulators print the expected output in different formats, add `:expected_stdout_icarus:`, `:expected_stdout_verilator:`, `:expected_stdout_kirimasim:` or `:expected_stdout_lyra:`, and keep the common `:expected_stdout:`. The field for a simulator takes precedence. This is allowed only when the outputs differ in a format that the standard leaves to the tool, such as the spaces of `%p`, and both conform to the standard. Record both outputs from actual runs, and explain the difference in a comment of the test and in the work notes. If the standard does not define the order of execution, do not fix an order as the expected value of one simulator; observe a result that does not depend on the order. All referenced files with expected values are part of the input hash, so a change to any of them invalidates the execution evidence.
 - One test verifies one requirement, or a few closely related ones, completely. Include contrasting cases so that the output changes with a wrong implementation (true and false, both sides of a boundary, both x and z for requirements about x/z). Print only values that the standard defines, and print the actual values.
 - Write the expected value first and check it with `runsim`. If it does not match, first recheck your expected value against the standard. If the simulator is wrong, describe it in `docs/simulator-differences.md` and in a comment of the test (do not record unsupported syntax).
-- How to set `:oracle:`:
-  - If Icarus 13.0 matches, add `iverilog@13.0`.
-  - If Verilator matches with both seed 1 and seed 73, add `verilator@5.052`. Tests added from 2026-11-14 until the pin moves to 5.054 are checked with 5.054 and get `verilator@5.054` ([the interim pin](simulator-differences.md#verilator-5054-interim)).
-  - If neither matches, use only `spec`.
-  - Do not record results of kirimasim, Lyra or Ghost in `:oracle:`. They are used for comparison, to add support for the expected values (they run in Nightly).
-  - Set `:fourstate:` and `` `timescale `` to what the test really uses.
 - Use standard-violation tests only for `kind: error` requirements. Include exactly one intended violation, and specify valid diagnostic positions and the required content of the diagnostic in `:expected_stderr_regex:`. If several positions are valid, allow all of them. Do not mistake an unsupported-syntax error for the detection of a violation.
 - When the standard leaves the result of a prohibited input undefined and makes diagnosis optional, use an execution profile scoped to the requirement. Check the legal control output and confirm that execution reaches the operation with the prohibited input. Record any diagnostics and return values as observations.
 - Do not start a comment line with the word "Verilator" (it causes BADVLTPRAGMA). Avoid tests that run for several seconds or more or that use a large amount of memory.
@@ -350,8 +344,6 @@ Holes found in the reviews so far (a checklist for avoiding the same kinds of mi
    git diff --check
    ```
 
-8. After the push, confirm in the first Nightly (or a manual run) that the jobs of all simulators (for Lyra: `lyra-build`, the four `lyra-shards` and the merging `lyra`) ran to the end, because a new test can make a simulator run away. On 2026-10-24, Verilator recursed without end on a cycle of sequences that violates the standard, used up the memory of the runner and stopped the job. The jobs of Verilator, each Lyra shard and Ghost now limit the address space of each process to 6 GB.
-
 <a id="計測の読み方"></a>
 
 ### Reading the measures
@@ -402,7 +394,7 @@ percentages or the denominator. Earlier git commits are not rewritten.
 
 ## 12. Known limits and unfinished work
 
-- Of the 12,332 requirements, 12,327 have reviewed test mappings (99.96%). Saved results confirm 11,392 (92.38%), including 6,810 (55.22%) confirmed with Icarus Verilog, Verilator or SymbiYosys. The [coverage summary](behavior-coverage-summary.en.md#remaining-work) separates 935 mapped requirements without a recorded pass for the current inputs from five that await interpretation. Earlier lists of candidate tests are the [Gap investigation](coverage-gap-recommendations-20261029.en.md) (2026-10-29) and the [triage of the requirements without tests](unmapped-requirements-20261120.en.md) (2026-11-20).
+- Of the 12,332 requirements, 12,327 have reviewed test mappings (99.96%). Saved results confirm 11,138 (90.32%), including 6,810 (55.22%) confirmed with Icarus Verilog, Verilator or SymbiYosys. The [coverage summary](behavior-coverage-summary.en.md#remaining-work) separates 1,189 mapped requirements without a recorded pass for the current inputs from five that await interpretation. Earlier lists of candidate tests are the [Gap investigation](coverage-gap-recommendations-20261029.en.md) (2026-10-29) and the [triage of the requirements without tests](unmapped-requirements-20261120.en.md) (2026-11-20).
 - All 253 requirements of Annex F have mappings and recorded passes. This result applies to the registered models and conditions; it does not prove arbitrary SVA or the whole implementation of a simulator.
 - Clauses 34 and 40, VPI, DPI and the timing checks still have requirements that cannot be observed with the available tools. [Boundary of protected envelopes](protected-envelope-boundary.en.md) and [Gap investigation](coverage-gap-recommendations-20261029.en.md#8-追加しない方がよい領域) record their range and the reasons. They also stay in the denominator.
 - The registry counts 12,332 requirements, including the 34 rows from the November 14 and 15 splits. Five requirements remain on interpretation hold. Four concern program/interface ownership and one concerns [duplicate cell definitions](portable-fixtures-20261216.en.md#bindings). See the [program/interface interpretation note](vpi-program-interface-port-interpretation.en.md). The independent review and approval by humans is not carried out. [Limits of denominator reviews](denominator-review-20261028.en.md#6-限界) also remain, including 3 rows with only clause-level sources.

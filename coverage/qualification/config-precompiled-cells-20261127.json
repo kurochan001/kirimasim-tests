@@ -12,14 +12,12 @@
       "yosys": "435b1d43de6985eeaad8330b0636d0f7bb1143311fd27382bf258d04fb2873c4",
       "slang": "b39835de795dc088cf54d14923312c9b97f8bd4a6834afc48913e411ca7918f3",
       "verilator": "d74a5f9cbe9665135fcdcfe2415894e26951d98eb5f01621c38955e6845003d9",
-      "ghost": "2f3874bf7b6341e6313cea2d5f8bf2a4e967819ced35ff1cab2338ada954e6be",
       "verilator_bin": "180edf74772c11a9cb094e5d252b186acc20eca640534cca182bd3a18e92c9e5"
     },
     "versions": {
       "yosys": "Yosys 0.70+post (git sha1 0c11ea098be065e585a90a06e7b7da49936cf231, Release, AppleClang clang++ 21.0.0.21000334)",
       "slang": "slang version 12.0.0+0",
-      "verilator": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
-      "ghost": "Ghost version 0.9.9.2"
+      "verilator": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101"
     },
     "tests": {
       "ch33/test_config_precompiled_cells": {
@@ -60,20 +58,6 @@
               "exit": 0,
               "output": [
                 "west=a2 east=a2"
-              ]
-            }
-          },
-          "ghost": {
-            "precompiled_crossed": {
-              "exit": 0,
-              "output": [
-                "west=a2 east=a1"
-              ]
-            },
-            "precompiled_local": {
-              "exit": 0,
-              "output": [
-                "west=a1 east=a2"
               ]
             }
           }
@@ -157,10 +141,8 @@
           "alternate_configuration_falsifies_crossed_expectation": true,
           "missing_cell_diagnosed_during_descent": true,
           "missing_compiled_configuration_rejected": true,
-          "reused_objects_and_configuration_unchanged": true,
-          "ghost_source_outputs_agree": true
-        },
-        "pass": true
+          "reused_objects_and_configuration_unchanged": true
+        }
       },
       "ch33/test_config_precompiled_transitive_cells": {
         "inputs_sha256": "67965b89940c8916eb3e9b5a0bded5f10ee5827c0dd7b0d9572a218f2c0eb023",
@@ -202,20 +184,6 @@
               "exit": 0,
               "output": [
                 "west=a1 east=a1"
-              ]
-            }
-          },
-          "ghost": {
-            "precompiled_crossed": {
-              "exit": 0,
-              "output": [
-                "west=a2 east=a1"
-              ]
-            },
-            "precompiled_local": {
-              "exit": 0,
-              "output": [
-                "west=a1 east=a2"
               ]
             }
           }
@@ -305,10 +273,8 @@
           "alternate_configuration_falsifies_crossed_expectation": true,
           "missing_cell_diagnosed_during_descent": true,
           "missing_compiled_configuration_rejected": true,
-          "reused_objects_and_configuration_unchanged": true,
-          "ghost_source_outputs_agree": true
-        },
-        "pass": true
+          "reused_objects_and_configuration_unchanged": true
+        }
       }
     }
   },

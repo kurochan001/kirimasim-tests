@@ -3,11 +3,6 @@
   "requirement": "SV2023-23.11-EXTRACT-BIND-LIBRARY-MAPPING",
   "fixture": "tools/test_bind_library_mapping.py",
   "fixture_sha256": "648eac06a952235e74872905c818c218bce8b5a6918bcbcdf9820210beaa6e81",
-  "ghost": {
-    "binary_sha256_prefix": "84e9883c2828",
-    "status": "pass",
-    "stdout": "target native=29 bound=17 scope native=17 bound=17"
-  },
   "slang": {
     "source_commit": "82ed79add4bdc3bc730c00b8fe0c04b1a7714fdb",
     "status": "pass",

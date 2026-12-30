@@ -49,8 +49,6 @@ tools/run_verilator.py          Verilatorでの実行
 tools/run_kirimasim.py          kirimasimでの実行
 tools/run_lyra.py               Lyraでの実行
 tools/run_xezim.py              Xezimでの実行
-tools/run_ghost.py              公開前のゲストを仮名で実行
-tools/run_ghost_nightly.py      NightlyでのGhostの実行（特別な準備が要るテストを含む）
 tools/run_program_vpi.py        Nightlyのprogram/interfaceのVPIプローブの結果を未対応も含めて記録
 tools/suite_progress.py         公開したNightlyからREADMEのテスト進捗図を描く
 tools/run_slang.py              固定版slangでの参考判定（どこにも数えない）
@@ -177,33 +175,9 @@ publishジョブは、その実行の要求カバレッジとして`behavior-cov
 
 X/Z・bit/logic・幅と符号で観測が変わる理由は[SVの小さな具体例](faq.md#q50-sv-values-change-observations)、`:lrm:`と`:oracle:`の役割は[Q4](faq.md#q4-are-expected-outputs-copied-from-a-simulator)を参照してください。
 
-標準出力から空行、空白文字だけの行、シミュレータ自身のバナーを取り除き、期待出力と完全一致すれば合格です
-（`tools/normalize_output.py`と各実行スクリプト）。文字を含む行の空白は保持します。
-`$info`・`$warning`・`$error`・`$fatal`のメッセージは、形式がツールに委ねられ（20.10）、
-Icarus VerilogとVerilatorが標準出力に出すため、取り除きます。
-終了コードや実行時のメッセージは、`:expected_exit:`や`:expected_stderr_regex:`で
-要求された場合だけ確認します。実行時診断の正規表現は、Icarus・Verilator・Lyra・Ghost・Xezimでは
-除去前の標準出力と標準エラーの両方、kirimasimでは標準エラーだけを対象にします。
-連想配列の診断テストは、正規化後の出力が一致していても、警告の欠落や余計な警告を検出できます。
-警告の重大度を示す印を使い、全文の言い回しやソース位置を固定しません。
-[追加報告](associative-gap-tests-20261023.md)を参照してください。
-
 不正な設計（`:should_fail_because:`）は、指定した箇所のエラーで拒否されれば合格し、
 受理されたり別の箇所でエラーが出たりすると不合格です。kirimasimで未対応の構文などに
 よるエラーの場合は、他のテストと同じく未対応に分類します。
-
-シグナルで終わった実行（クラッシュ）は、期待出力を出した後でも不合格です。
-シグナルで終わったコンパイラも不合格です。不正な設計を拒否したことにはなりません。
-各段階には制限時間があります。Icarus VerilogはコンパイルとVPIのビルドが300秒、実行が60秒、
-Verilatorはビルドが900秒、実行が60秒、kirimasimはCのビルドが60秒、実行が120秒、Lyraは300秒、XezimはVPIのビルドと実行がそれぞれ120秒です。
-Ghostの上限はCのビルドが60秒、実行が通常90秒で、[33ビット符号なし動的配列の積制約テスト](../tests/gen/ch18/test_gen_cross_randreduce_33_unsigned_dynamic_product_wide_3_fail_sat_fail.sv)は180秒です。
-Nightlyでは並列実行中に繰り返し時間切れになったため、[制約ブロックの全形式](../tests/ch18/test_constraint_block_all_forms.sv)と
-[8ビット符号付き動的配列の和制約](../tests/gen/ch18/test_gen_cross_randreduce_8_signed_dynamic_sum_wide_2_fail_sat_fail.sv)の2件も暫定的に180秒としています。
-超えた段階は「timed out」として不合格です。Icarus・Verilator・kirimasim・Lyra・Xezimは、テスト処理中の予期しない例外をそのテストの失敗として記録し、次へ進みます。Ghostでは予期しない例外が起きると実行全体が止まることがあります。実行スクリプトが記録する理由には、
-実行した機械のディレクトリ名を残しません。リポジトリのファイルは相対パスで示し、
-一時ディレクトリ、シミュレータのディレクトリ、ホームディレクトリは`<tmp>`、
-`<icarus>`（または`<verilator>`、`<kirimasim>`、`<lyra>`、`<xezim>`）、`<home>`と表します。
-シミュレータがメッセージの中で途中まで切ったディレクトリ名は`<path>`と表します。
 
 時間単位や精度に結果が依存するテスト（`%t`の非ゼロ時刻、`$timeformat`、`$printtimescale`、
 小数の遅延、単位付き遅延）は、最初の設計要素より前に`` `timescale ``を置きます。
@@ -330,7 +304,6 @@ Verilator の合否は結果 JSON のケース別 `status` で確認します。
 
 | オプション | 意味 |
 | --- | --- |
-| `TEST ...` | 指定したテストだけを実行。どのシミュレーションランナーも明示指定でも`:type: formal`を除外する。Verilatorの既定は`verilator@5.052`があるテスト、`--all`はformal以外の全テスト。Icarus・kirimasim・Lyra・Ghost・Xezimの既定もformal以外の全テスト |
 | `-j N`、`--jobs N` | 同時にN本を実行（既定：1） |
 | `--json FILE` | 各テストの結果をFILEにも保存（`tools/suite_results.py`） |
 
@@ -343,12 +316,9 @@ Verilator の合否は結果 JSON のケース別 `status` で確認します。
 | [kirimasim](#kirimasim) | `run_kirimasim.py` | formal以外の全テスト | あり | あり | Cのビルド60、実行120 | 未対応の構文・実行条件は`unsupported`。他のシミュレータ専用の期待出力しかなければ`known` |
 | [Lyra](#lyra) | `run_lyra.py` | formal以外の全テスト | あり | なし | 300 | 未対応の構文と、`:vpi_c:`のある全テストは`unsupported` |
 | [Xezim](#xezim) | `run_xezim.py` | formal以外の全テスト | あり | あり | VPIのビルド120、実行120 | 未対応の構文・実行条件は`unsupported` |
-| [Ghost](#ghost) | `run_ghost.py` | formal以外の全テスト | あり | あり | Cのビルド60、実行90 | 未対応の実行条件は`unsupported` |
 | [SymbiYosys](#symbiyosys) | `run_sby.py` | `:type: formal`だけ | – | – | フォーマルジョブごとに`--timeout`（既定30） | なし |
 
 上限を長くした少数のテストは[合否の判定方法](#how-a-test-is-judged)に示します。
-
-以下の5つのランナーは、実行条件のメタデータを表の形式で渡します。[Ghostランナー](#ghost)は非公開の実行プロファイルも読み込みます。
 
 | フィールド | Icarus Verilog | Verilator | kirimasim | Lyra | Xezim |
 | --- | --- | --- | --- | --- | --- |
@@ -504,61 +474,13 @@ severityメッセージは、比較の前に標準出力から除きます。
 構文などが"is not supported"というエラーは未対応に分類します。
 Xezimを根拠に記録した期待出力はなく、formal以外の全テストを集計対象にします。
 
-### Ghost
+### 実行結果の採用条件
 
-Ghost のテストは、1件だけの再現実行も含め、毎回 LRM の厳格モードを有効にした非公開プロファイルで実行します。
-Nightly の `GHOST_PROFILE` にも同じ設定を使います。
-
-```sh
-python3 tools/run_ghost.py --simulator /path/to/simulator \
-  --profile /path/to/private-strict-profile.json --include /path/to/include -j 8 \
-  --json out/ghost.json
-```
-
-Ghost は、設定したシミュレータをランナーで表示する名前です。このリポジトリの記録では、
-実行に使った非公開ビルドを指します。非公開の実行プロファイルに
-`arguments`、`environment`、`include_subdirs`、`trailer`、`banner_pattern`、
-`severity_pattern`を指定し、このリポジトリの外に置きます。
-共通の`:expected_stdout:`を使い、終了コードと必要な診断も確認します。
-DPI/VPIのCコードは共有ライブラリにビルドします。formal以外の全テストを集計対象とし、既知の差異として除外しません。
-プロファイルに従ってツール自身のバナーとseverityメッセージを除き、テストの出力は残します。
-`$stacktrace` の2本はフレームの順序と各テストが記録する値を照合します。
-[ライブラリマップ](../tools/run_verilator_libmap.py)と
-[事前コンパイル済みセル](../tools/run_config_precompiled_cells.py)は専用チェッカーで検証できます。
-汎用の Ghost ランナーでは、これらの実行条件を未対応として記録します。
-対話的な再開、キーワード集合の選択、標準インクルード専用の検索パスが必要なテストも、
-汎用ランナーでは未対応として記録します。
-[Icarus の実行制御](../tools/run_icarus_control.py)、
-[言語の既定値](../tools/run_language_defaults.py)、
-[Slang のソース検査](../tools/run_slang_source_checks.py)の専用チェッカーで検証します。
-他のシミュレータ専用の期待出力を持つテストも未対応と記録します。
-`:negative_timing: enabled` のテストでは、非公開プロファイルの
-`negative_timing_arguments` を使います。対照実行で `$setuphold` と `$recrem` の両方について
-既定時のエッジのコピーと有効時の遅延を確認できた場合に限り、その引数を適用します。
-確認できない実行条件は未対応と記録します。また、`:requires_vectored_select: yes` のテストで
-vectored ネットのビット選択や部分選択を制限する診断が出た場合は、未対応と記録します（§6.9.2）。
-[SDF 設定の専用チェッカー](../tools/run_sdf_config_override.py)は、参考の設定ファイルで実際に遅延が
-変わることを確認してから、明示引数による上書きを検査します。
-[ch32 のスケーリングテスト](../tests/ch32/test_sdf_scale_type_members.sv)は共通のタスク引数を検査します。
-公開結果に含めるのは、一般化した不一致理由と、実行ファイルを識別するハッシュです。
-実行ファイルの版表示と内部の診断は公開しません。実行中に実行ファイルやプロファイルが変わった場合、結果は破棄します。
-再実行時は、シミュレータのコミットと実行ファイルのハッシュでビルドを特定します。
-[修正前後の実行の比較](nightly-results.md#compare-run-snapshots)
-
-NightlyはリポジトリのSecretsから`GHOST_REPOSITORY`、`GHOST_DEPLOY_KEY`、
-`GHOST_PARSER_REPOSITORY`、`GHOST_PARSER_REF`、`GHOST_PARSER_PATH`、
-`GHOST_BUILD_TARGET`、`GHOST_EXECUTABLE`（非公開チェックアウト内の相対パス）、
-`GHOST_PROFILE`を読みます。このジョブは本リポジトリだけで動き、forkでは公開シミュレータを実行できます。
-ゲスト参加を終えるときは、ジョブと`publish.needs`の項目、実行スクリプトを外します。
-過去の履歴は、他の比較対象を外した場合と同じ仕組みで残ります。
+出所を確認できない結果は集計と公開の対象から除外します。
 
 ### SymbiYosys
 
 [BMC・証明・coverのPASSと予定したFAILの違い](faq.md#q21-do-bmc-and-pdr-pass-mean-the-same-thing)を確認してから、モデル名と検証範囲を選んでください。
-
-スイートには`:type: formal`のテストが272本あります。`:formal_case:`に検証ケース名を
-指定し、`tools/run_sby.py`が参照評価器と独立したRTLモデルを比較します。
-Icarus・Verilator・kirimasim・Lyra・Ghost・Xezimのランナーはこれらを除外します。
 
 ```sh
 python3 tools/run_sby.py --sby "$SBY_BIN" --json /tmp/sby.json
@@ -672,13 +594,6 @@ GitHubが混雑していると数時間遅れることがあります。実行�
   実行ファイルと`include/`のCヘッダをキャッシュに保存します。
 - **xezim**：そのビルドを復元してformal以外の全テストを実行します。Verilatorのジョブと同じく、
   各プロセスのアドレス空間を最大6 GBに制限します。テストのステップはジョブの制限時間の15分前に止まり、途中までのログを残します。
-- **ghost**：公開前のゲストを非公開でビルドし、`tools/run_ghost_nightly.py`でformal以外の全テストを実行します。
-  通常のテストは汎用ランナーに任せ、特別な準備が要るテスト（ライブラリマップ、事前コンパイル済みセル、
-  対話的な再開、標準インクルード専用の検索パス、既定のキーワード集合の選択）は自分で実行します。
-  第37章のprogramのVPIテストのうち解釈が分かれるものは、確認済みの別解釈の出力と一致すれば既知の差異とし、
-  他のシミュレータ専用の期待出力しかないテストは適用対象外（件数では未対応）とします。
-  取得先と実行プロファイルはSecretsから読みます。公開するのは仮名・ビルドのハッシュ・テスト結果で、
-  ソースや取得・ビルドの出力はランナー内に留めます。
 - **publish**：完了したジョブの`--json`結果を集め、`tools/results_history.py update`で
   `results`ブランチの履歴に追加し、その実行の結果ファイルだけで要求カバレッジを測定し、
   [差異一覧](simulator-differences.ja.md)が挙げる各テストの最新`master`での結果を
@@ -686,7 +601,7 @@ GitHubが混雑していると数時間遅れることがあります。実行�
   `review-candidates.md`・`review-candidates.ja.md`・`review-candidates.json`に書いて
   （`tools/review_candidates.py`）、pushします。
   実行の要約には、各シミュレータの件数、結果が変わったテスト、要求カバレッジを載せます。
-  失敗したものも含めて6シミュレータすべての完了を待ち、publish成功時にグラフとレポートが更新されます。
+  失敗したものも含めて5シミュレータすべての完了を待ち、publish成功時にグラフとレポートが更新されます。
   公開するのは`main`の実行だけです。別ブランチでの手動実行は、シミュレータを動かして結果を
   アップロードしますが、公開はしません。
 

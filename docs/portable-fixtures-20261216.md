@@ -18,7 +18,7 @@
 
 ## 駆動強度
 
-[#147](https://github.com/kurochan001/kirimasim-tests/issues/147) では、10.3.4 からベクタ全体や電源ネットへの強度指定に対する必須のエラーを導けません。[プル駆動との競合](../tests/ch10/test_scalar_continuous_drive_strength_resolves_against_pull_driver.sv)、[ビットごとの強度](../tests/ch10/test_continuous_strength_on_individual_net_bits.sv)、[電源を入力に使った代入](../tests/ch10/test_scalar_drive_strength_from_supply_sources.sv)の3件が同じ実行で合格したときだけ、この要件の実行を確認済みとします。Ghost は各ビットの論理値を正しく表示しますが、個別の駆動強度を区別しません。
+[スカラーの駆動強度](../tests/ch10/test_scalar_continuous_drive_strength_resolves_against_pull_driver.sv)、[ビットごとの強度](../tests/ch10/test_continuous_strength_on_individual_net_bits.sv)、[供給源の強度](../tests/ch10/test_scalar_drive_strength_from_supply_sources.sv)を個別のテストで扱います。
 
 <a id="limits"></a>
 
@@ -26,16 +26,8 @@
 
 [#148](https://github.com/kurochan001/kirimasim-tests/issues/148) の `$setuphold` について、31.3.3 は負の制限値がある場合に和が精度1単位を超えるという条件を示します。これを静的な制約と読む処理系もありますが、拒否や特定の診断文は明記されていません。31.9.1 は精度2単位より短い窓では違反が生じないとし、両立しない制限値の扱いも定めています。単独の検査で警告が必須かどうかは保留します。
 
-[和が −3 の例](../tests/ch31/test_setuphold_negative_sum_below_precision.sv)と[和が 1 の例](../tests/ch31/test_setuphold_negative_sum_at_one_precision_unit.sv)では、警告を許し、シミュレーションが表示まで進むことを求めます。Ghost は両方を拒否します。この差は解釈の相違として記録します。負の制限値を有効にした[和が 2 の例](../tests/ch31/test_setuphold_negative_sum_two_precision_units.sv)だけを要件に対応付けます。時刻20のクロックに対し、時刻15、16、17のデータ変化のうち、窓の内部にある16だけで通知が反転します。
-
-実行記録は [kirimasim](../coverage/results/portable-fixtures-20261216-kirimasim.json)、[Ghost](../coverage/results/portable-fixtures-20261216-ghost.json)、[Icarus Verilog](../coverage/results/portable-fixtures-20261216-icarus.json)、[Verilator](../coverage/results/portable-fixtures-20261216-verilator.json) にあります。22章のインクルード検索ディレクトリが変わったため、同じディレクトリを使う11件も再実行しました。
-
 <a id="recrem"></a>
 
 ## recovery と removal の順序
 
-[#149](https://github.com/kurochan001/kirimasim-tests/issues/149) では、31.3.6 と 31.9.1 に基づいて `$recrem` の検査も分けました。和が1の例は、[負の recovery](../tests/ch31/test_recrem_negative_recovery_sum_at_one_precision_unit.sv) と[負の removal](../tests/ch31/test_recrem_negative_removal_sum_at_one_precision_unit.sv) のどちらも警告を許し、実行開始を確認します。Ghost は両方を拒否します。この差は解釈記録に残します。
-
 和が2の場合は負の制限値を有効にします。[負の recovery](../tests/ch31/test_recrem_negative_recovery_two_tick_window.sv) ではクロックの後にリセットを解除し、[負の removal](../tests/ch31/test_recrem_negative_removal_two_tick_window.sv) ではリセット解除の後にクロックを変化させます。イベント間隔が3、4、5のうち4のときだけ違反が生じます。両方が同じ実行で合格した場合だけ、要件の実行を確認済みとします。
-
-[テストの変更](https://github.com/kurochan001/kirimasim-tests/commit/d15eb955d3ae7e0072a5f0147dd0b634bbb62081)・[kirimasim](../coverage/results/recrem-boundary-20261216-kirimasim.json)・[Ghost](../coverage/results/recrem-boundary-20261216-ghost.json)・[Icarus Verilog](../coverage/results/recrem-boundary-20261216-icarus.json)・[Verilator](../coverage/results/recrem-boundary-20261216-verilator.json)

@@ -1136,8 +1136,6 @@ All 36 additions on the [saved run of kirimasim at the addition](../coverage/int
 
 [Fault injection](../coverage/interaction-qualification/20261031-return.json) uses runtime kirimasim; 3 positive controls matched, covering an early return with 1 bit, a full package traversal with 129-bit logic Z, and a midway return with 65-bit logic X. Output differences detected 13 fault kinds: missing early return; incorrect return value; missing or incorrect scan counts, index weights, call counts, or end-of-scan counts; calling another instance; execution after return; updating the caller's same-named variable; guard corruption; replacing case inequality with logical inequality; and converting logic to bit. Count detection only when compilation, execution, and normalization all terminate normally. Fault injection does not count toward ordinary test counts or success evidence.
 
-These additions increase the ordinary suite by 36 to 9,479 cases; generation has 3,042 cases, and the short selection has 1,729. The [Build evidence](../coverage/interaction-qualification/20261031-return-build.json) stored the latest upstream commit and version, unchanged source, binary hash before and after execution, and the input and result comparison of the previous 1,693. Chapter pairs increase from 49 to 51. Map all 36 cases to Chapter 12 × Chapter 13 and 12 package cases to Chapter 13 × Chapter 26; for both, verify that all 36 model cases returned PASS in one run. This model addition registers no new requirement mappings and does not change the requirement-coverage denominator. Before committing, incorporated upstream main's full Ghost results `80f19e33` and regenerated requirement-coverage aggregates. The update to saved-evidence verified-execution rate 77.33% (9,510/12,298) comes from these Ghost results, not additional requirement mappings for new cross models. Passed 413 tool regression tests and consistency checks of generated artifacts, saved runs, chapter-pair CSV, the triage registry, counts, catalogs, requirement matching, and requirement coverage. Metadata covers 9,479 cases with 0 new issues (395 known issues). These are local check results, treated separately from full runs of GitHub Check and Nightly.
-
 <a id="ループ代入の更新順序とインスタンスの独立性"></a>
 
 ### Loop-assignment update order and instance independence
@@ -1388,8 +1386,6 @@ python3 tools/qualify_program.py --kirimasim BIN --commit VERIFIED_COMMIT \
   --icarus-bin ICARUS13_BIN \
   --output coverage/interaction-qualification/NEW-program.json
 ```
-
-These additions increase the ordinary suite by 18, to 9,792 total cases, 3,355 generated cases, and 2,042 short-selection cases. [Build evidence](../coverage/interaction-qualification/20261031-program-build.json) stores the latest upstream and version, unchanged source, binary fingerprints before/after execution, and unchanged inputs/results for 2,024 existing cases. Compare the preceding 45 models' plans and 125 saved-run aggregates, including uncommitted additions, against [Fingerprints before execution](../coverage/interaction-qualification/20261031-program-prior-digests.json). No new requirement mappings are registered. Retain the latest upstream Ghost execution results; the 18 cases in this work do not change the requirement-coverage denominator or verification rate. Passed 480 tool regression tests and consistency checks of generated artifacts, saved runs, chapter-pair CSV, the triage registry, counts, catalogs, requirement matching, and requirement coverage. Metadata covers 9,792 cases with 0 new issues (395 known issues). These are local check results, treated separately from full runs of GitHub Check and Nightly.
 
 <a id="default_nettypeとポートnetの解決"></a>
 
@@ -3311,7 +3307,6 @@ Expectations remain standard-derived. At this introduction, formal Check/Nightly
 
 The [metadata correction](../coverage/interaction-qualification/classimp-metadata-correction.json) records eight bit X/Z cases changing only `fourstate` from no to yes. Their SV bodies and expectations are byte-identical. Earlier snapshots remain separate and stale for those eight fingerprints; final runs use the corrected metadata.
 
-
 ```sh
 python3 tools/interaction_coverage.py --list-tests --model class_method_package_lookup
 python3 -m unittest discover -s tools -p test_interaction_class_import.py
@@ -4928,10 +4923,7 @@ All 240 rows are legal. 31 cases cover 169 targets including three groups of thr
 
 ### What it distinguishes
 
-The clock rises at 5 and every 10 after that. In each of two steps the program drives the step number to `cb.o`, waits with the cycle delay and prints the time; every change of o is printed. o starts at 0, so the first drive is a change in a two-state simulator as well.
-`##0` waits for the next event between edges and does not wait after the event, and `##1` from between edges ends at the next event (14.11). A drive executed between events acts as if executed at the next event, `##0` on its right side has no effect, and the signal changes after the maturing event by the output skew (14.16).
-Of two drives that mature in the same Re-NBA region only the last is driven (14.16.2), so [the first value is skipped](../tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv) when `##0` keeps both steps at the first event.
-When the first drive runs between events with `##1` or `##(k)` on its right side, 14.16 has it act as if executed at the next event, so its count starts there. kirimasim, Verilator 5.054 and Ghost instead count the events after the execution time and update one cycle earlier. These 60 rows accept either reading: they print o once with `$strobe` at the time by which both readings have matured, and print its changes after that time ([example](../tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv)). Six of the 31 cases are such rows.
+Compare the [zero-delay case](../tests/gen/ch14/test_gen_cross_cycledrive_zero_block_between_now_noskew.sv) with the [expression in a loop](../tests/gen/ch14/test_gen_cross_cycledrive_expr_for_between_rhsk_skew2.sv). The checks distinguish the cycle of a drive from the time its value is sampled.
 
 ### Independent check and runs
 

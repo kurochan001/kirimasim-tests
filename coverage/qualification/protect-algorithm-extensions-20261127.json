@@ -101,24 +101,6 @@
       "runner_changed": false,
       "configuration": {}
     },
-    "ghost": {
-      "simulator": "ghost",
-      "name": "Ghost",
-      "version": "private build b7abb6b0569f",
-      "tests": {
-        "ch34/test_protect_registered_algorithm_extensions": {
-          "status": "pass",
-          "inputs_sha256": "3e954f1dcc0bbdbb834ffd3a869ef595935402e38c1191218d709688cc4ec0d5"
-        }
-      },
-      "generated_at": "2026-11-26T15:10:35.297153+00:00",
-      "runner_sha256": "db10cce0df0f0aca35049adc52b8a36346069b11cab5217cc9fe4b8015bae0ff",
-      "runner_changed": false,
-      "configuration": {
-        "binary_sha256": "b7abb6b0569f5ec5abb9226d18c490358e4dc522cab5a0b1a3eb0d5d0e42381c",
-        "profile_sha256": "8bda81c3f96ebd7bf49f498e5bd16b4d8700cfe9bf217c25541f6bedddc43465"
-      }
-    },
     "verilator": {
       "simulator": "verilator",
       "name": "Verilator",
