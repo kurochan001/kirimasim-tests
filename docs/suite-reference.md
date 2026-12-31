@@ -336,7 +336,7 @@ also changes the input fingerprint. [Contributing](#contributing) ·
 
 ## Running the suite
 
-The simulation runners need Python 3.10 or later, and have these options in common:
+The simulation runners need Python 3.12 or later, and have these options in common:
 
 | Option | Meaning |
 | --- | --- |
@@ -562,7 +562,7 @@ Check [bounded, proof and cover PASS versus expected FAIL](faq.en.md#q21-do-bmc-
 python3 tools/run_sby.py --sby "$SBY_BIN" --json /tmp/sby.json
 ```
 
-This runner needs Python 3.10 or later and a working SymbiYosys/Yosys/solver
+This runner needs Python 3.12 or later and a working SymbiYosys/Yosys/solver
 environment. It runs cases sequentially. `--no-prove` omits PDR proofs;
 BMC, registered cover jobs and deliberate-error checks still run.
 `--timeout N` is passed as the timeout for each formal job. See the

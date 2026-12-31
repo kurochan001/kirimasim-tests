@@ -132,7 +132,7 @@ Nは、手元のMac 1台での正しさの事前確認で、kirimasimの差分�
 
 Actionsの**Daily and weekly benchmarks → Run workflow**で`profile=daily`・`weekly`・`holdout`のどれかと`mode=formal`を選びます。日次は**20:17 UTC／翌日05:17 JST**、週次は**日曜23:47 UTC／月曜08:47 JST**です。機能Nightlyは19:23 UTC／04:23 JSTのままです。日次・週次・別枠の3プロファイルは同じconcurrency groupとローカルロックで排他し、予定時刻をずらすだけには依存しません。GitHub側の遅延もあるため実際の開始・終了時刻を保存します。測定ジョブの上限は準備を含め180分です。`mode=smoke`は日次の`wide_arith`・`fourstate_mix`・`fifo_stream`・`resolved_bus`、週次の`large_memory`、別枠の`real_filter`・`file_output`・`bus_fabric_vcd`を、固定した完全なNで1反復します。出力・処理回数・終了の検証は残し、正式な性能履歴には入れません。
 
-同じCLIをmacOSとLinuxで使えます。Git、Python 3.10以上、本体が対応するC++23コンパイラ、CMake 3.28以上、Ninja、圧縮ライブラリの開発ファイル、OSSのビルドに必要な道具を用意してください。Ubuntuの導入一覧はワークフローにあります。Homebrewでは十分新しいbison・flexをPATHへ追加します。静かなマシンと新しい出力先を使ってください。
+同じCLIをmacOSとLinuxで使えます。Git、Python 3.12以上、本体が対応するC++23コンパイラ、CMake 3.28以上、Ninja、圧縮ライブラリの開発ファイル、OSSのビルドに必要な道具を用意してください。Ubuntuの導入一覧はワークフローにあります。Homebrewでは十分新しいbison・flexをPATHへ追加します。静かなマシンと新しい出力先を使ってください。
 
 ```sh
 WORK=/path/to/private/benchmark-work

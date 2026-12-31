@@ -61,7 +61,7 @@ python3 tools/run_icarus.py --iverilog-bin "$IVERILOG13_BIN" \
   tests/ch10/test_declaration_initialization_is_not_driver.sv
 ```
 
-ランナーにはPython 3.10以上が必要です。複数本の指定、並列数の`-j N`、記録先の`--json FILE`も使えます。シミュレータやCコードのビルドに必要なものはツールごとに異なります。全件を回す前に[各ランナーの前提条件](../README.ja.md#running-the-suite)を確認してください。
+ランナーにはPython 3.12以上が必要です。複数本の指定、並列数の`-j N`、記録先の`--json FILE`も使えます。シミュレータやCコードのビルドに必要なものはツールごとに異なります。全件を回す前に[各ランナーの前提条件](../README.ja.md#running-the-suite)を確認してください。
 
 初めてコードを読む場合は、[Q49の実在テストの読み解き](#q49-read-a-real-test)で、入力・観測・期待値の順に確認できます。
 

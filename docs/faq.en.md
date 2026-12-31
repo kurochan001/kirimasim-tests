@@ -61,7 +61,7 @@ python3 tools/run_icarus.py --iverilog-bin "$IVERILOG13_BIN" \
   tests/ch10/test_declaration_initialization_is_not_driver.sv
 ```
 
-The runners require Python 3.10 or later. They also accept multiple paths, `-j N` for concurrency and `--json FILE` for evidence. Simulator and C build prerequisites vary; check [each runner's requirements](../README.md#running-the-suite) before running the full suite.
+The runners require Python 3.12 or later. They also accept multiple paths, `-j N` for concurrency and `--json FILE` for evidence. Simulator and C build prerequisites vary; check [each runner's requirements](../README.md#running-the-suite) before running the full suite.
 
 For a first code reading, [Q49 walks through a real test](#q49-read-a-real-test) in input, observation and expectation order.
 

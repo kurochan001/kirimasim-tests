@@ -53,7 +53,7 @@
 
 ## 1本試す
 
-Python 3.10 以降と Icarus Verilog 13.0 を用意し、`iverilog` と `vvp` にパスを通します。リポジトリのルートで次のコマンドを実行します。
+Python 3.12 以降と Icarus Verilog 13.0 を用意し、`iverilog` と `vvp` にパスを通します。リポジトリのルートで次のコマンドを実行します。
 
 ```sh
 python3 tools/run_icarus.py tests/ch10/test_declaration_initialization_is_not_driver.sv

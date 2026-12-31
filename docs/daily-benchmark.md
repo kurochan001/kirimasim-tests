@@ -132,7 +132,7 @@ A series fingerprint includes the definition/configuration, driver, aggregation 
 
 In Actions select **Daily and weekly benchmarks → Run workflow**, choose `profile=daily`, `weekly` or `holdout`, and `mode=formal`. Daily starts at **20:17 UTC / 05:17 JST the next day**. Weekly starts on **Sunday 23:47 UTC / Monday 08:47 JST**. Functional Nightly remains 19:23 UTC / 04:23 JST. All three speed profiles share the same workflow concurrency group and local measurement lock; schedules alone do not prevent overlap. GitHub may delay starts; actual start/end times are retained. The measurement job has a 180-minute limit including preparation. `mode=smoke` runs one validated full-N repetition on daily `wide_arith`, `fourstate_mix`, `fifo_stream`, `resolved_bus`, weekly `large_memory`, or holdout `real_filter`, `file_output` and `bus_fabric_vcd`. Smoke data never enters performance history.
 
-The same CLI works on macOS and Linux. Git, Python 3.10+, a C++23 compiler supported by kirimasim, CMake 3.28+, Ninja, compression headers, and the OSS tools' build prerequisites are required. Ubuntu prerequisites are listed in the workflow; Homebrew builds need sufficiently recent bison/flex on PATH. Choose a quiet machine and new output directory:
+The same CLI works on macOS and Linux. Git, Python 3.12+, a C++23 compiler supported by kirimasim, CMake 3.28+, Ninja, compression headers, and the OSS tools' build prerequisites are required. Ubuntu prerequisites are listed in the workflow; Homebrew builds need sufficiently recent bison/flex on PATH. Choose a quiet machine and new output directory:
 
 ```sh
 WORK=/path/to/private/benchmark-work

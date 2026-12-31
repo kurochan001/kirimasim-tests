@@ -300,7 +300,7 @@ Verilator の合否は結果 JSON のケース別 `status` で確認します。
 
 ## スイートの実行
 
-シミュレーションランナーにはPython 3.10以降が必要です。共通のオプションは次のとおりです。
+シミュレーションランナーにはPython 3.12以降が必要です。共通のオプションは次のとおりです。
 
 | オプション | 意味 |
 | --- | --- |
@@ -486,7 +486,7 @@ Xezimを根拠に記録した期待出力はなく、formal以外の全テスト
 python3 tools/run_sby.py --sby "$SBY_BIN" --json /tmp/sby.json
 ```
 
-Python 3.10以上と、動作するSymbiYosys・Yosys・ソルバーの環境が必要です。
+Python 3.12以上と、動作するSymbiYosys・Yosys・ソルバーの環境が必要です。
 ケースは逐次実行します。`--no-prove`はPDR証明を省略する指定で、BMCに加え、
 登録されたcoverと意図的な誤りの検出も実行します。`--timeout N`は各フォーマルジョブへ渡す制限時間です。
 [ランナーの選択規則](runner-selection-20261028.md)と

@@ -53,7 +53,7 @@ The [latest published Nightly](https://github.com/kurochan001/kirimasim-tests/tr
 
 ## Quick start
 
-Install Python 3.10 or later and put Icarus Verilog 13.0 (`iverilog` and `vvp`) on `PATH`. Run this command from the repository root.
+Install Python 3.12 or later and put Icarus Verilog 13.0 (`iverilog` and `vvp`) on `PATH`. Run this command from the repository root.
 
 ```sh
 python3 tools/run_icarus.py tests/ch10/test_declaration_initialization_is_not_driver.sv
