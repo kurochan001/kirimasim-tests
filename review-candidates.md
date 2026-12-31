@@ -8,19 +8,19 @@ Tests and clauses whose expected results rest least on anything but the reading 
 
 | Simulator | Version | Time | Suite commit |
 | --- | --- | --- | --- |
-| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` | 2026-12-30T08:18:26Z | `eea292de` |
-| Verilator | `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` | 2026-12-30T08:18:26Z | `eea292de` |
-| kirimasim | `kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0` | 2026-12-30T08:18:26Z | `eea292de` |
-| Lyra | `Lyra (commit 388adebdc273)` | 2026-12-30T08:18:26Z | `eea292de` |
-| Xezim | `xezim version 0.11.8 (commit 51ef873639f4)` | 2026-12-30T08:18:26Z | `eea292de` |
+| Icarus Verilog | `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` | 2026-12-31T04:53:18Z | `eea292de` |
+| Verilator | `Verilator 5.055 devel rev v5.054-727-g9921a88d` | 2026-12-31T04:53:18Z | `eea292de` |
+| kirimasim | `kirimasim 0.7.5 (commit 6a1240968549), built with GNU 13.3.0` | 2026-12-31T04:53:18Z | `eea292de` |
+| Lyra | `Lyra (commit caab7ab65e68)` | 2026-12-31T04:53:18Z | `eea292de` |
+| Xezim | `xezim version 0.11.8 (commit d272f3605ac7)` | 2026-12-31T04:53:18Z | `eea292de` |
 
 ## Counts
 
 | Candidate | Number |
 | --- | ---: |
 | Spec only, failing on Xezim, kirimasim and Lyra | 3 |
-| Spec only, passing on kirimasim alone | 1166 |
-| Other spec-only tests passing nowhere | 62 |
+| Spec only, passing on kirimasim alone | 1174 |
+| Other spec-only tests passing nowhere | 55 |
 | Release oracle, failing on both Xezim and Lyra | 90 |
 | Clauses whose citing tests are all spec only | 253 |
 | Tests with contested readings | 292 |
@@ -333,12 +333,15 @@ Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; p pass, f 
 | [`ch36/test_vpi_compatibility_1364v1995_memory_objects`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_1364v1995_memory_objects.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_compatibility_1364v2005_variable_objects`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_1364v2005_variable_objects.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_compatibility_1800v2012_routine_calls`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_1800v2012_routine_calls.sv) | `Ik Vk Kp Lu Xf` |
+| [`ch36/test_vpi_compatibility_1800v2017_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_1800v2017_mode.sv) | `Ik Vk Kp Lu Xf` |
+| [`ch36/test_vpi_compatibility_1800v2023_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_1800v2023_mode.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_compatibility_h_1364v1995`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_h_1364v1995.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_compatibility_h_1364v2001`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_h_1364v2001.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_compatibility_h_1364v2005`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_h_1364v2005.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_compatibility_h_1800v2005`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_h_1800v2005.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_compatibility_h_1800v2009`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_h_1800v2009.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_compatibility_h_1800v2012`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_h_1800v2012.sv) | `Ik Vk Kp Lu Xf` |
+| [`ch36/test_vpi_compatibility_mode_uses_null_handle_for_bound_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_mode_uses_null_handle_for_bound_mode.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_compiletf_sizetf`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compiletf_sizetf.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_deprecated_constants_and_live_frame`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_deprecated_constants_and_live_frame.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_expression_operands`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_expression_operands.sv) | `Ik Vk Kp Lu Xf` |
@@ -347,6 +350,7 @@ Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; p pass, f 
 | [`ch36/test_vpi_legacy_array_property_in_1364v2005_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_legacy_array_property_in_1364v2005_mode.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_legacy_class_interface_views`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_legacy_class_interface_views.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_public_header_shares_one_legacy_mode_with_callbacks`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_public_header_shares_one_legacy_mode_with_callbacks.sv) | `Ik Vk Kp Lu Xf` |
+| [`ch36/test_vpi_public_header_shares_one_recent_mode_with_callbacks`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_public_header_shares_one_recent_mode_with_callbacks.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_routines_chk_error`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_routines_chk_error.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_routines_logic_strength_values`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_routines_logic_strength_values.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_routines_object_properties`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_routines_object_properties.sv) | `Ik Vk Kp Lu Xf` |
@@ -358,6 +362,8 @@ Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; p pass, f 
 | [`ch36/test_vpi_variable_arrays_1364v1995_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_variable_arrays_1364v1995_mode.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_variable_arrays_1364v2001_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_variable_arrays_1364v2001_mode.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_variable_arrays_1364v2005_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_variable_arrays_1364v2005_mode.sv) | `Ik Vk Kp Lu Xf` |
+| [`ch36/test_vpi_variable_arrays_1800v2005_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_variable_arrays_1800v2005_mode.sv) | `Ik Vk Kp Lu Xf` |
+| [`ch36/test_vpi_variable_arrays_1800v2009_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_variable_arrays_1800v2009_mode.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_active_time_format`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_active_time_format.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_active_time_format_null`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_active_time_format_null.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_additional_primitive_and_net_type_names`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_additional_primitive_and_net_type_names.sv) | `Ik Vk Kp Lu Xf` |
@@ -455,6 +461,7 @@ Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; p pass, f 
 | [`ch37/test_vpi_interface_typespecs`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_interface_typespecs.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_io_decl_ref_objs`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_io_decl_ref_objs.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_io_decl_scope_typespec_ports`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_io_decl_scope_typespec_ports.sv) | `Ik Vk Kp Lu Xf` |
+| [`ch37/test_vpi_io_direction_undefined`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_io_direction_undefined.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_iterator_objects`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_iterator_objects.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_iterators_time_queue_events`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_iterators_time_queue_events.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_legacy_array_property_on_module_instances`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_legacy_array_property_on_module_instances.sv) | `Ik Vk Kp Lu Xf` |
@@ -631,6 +638,7 @@ Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; p pass, f 
 | [`ch38/test_vpi_mcd_name_buffer`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch38/test_vpi_mcd_name_buffer.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch38/test_vpi_mcd_open_reuse`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch38/test_vpi_mcd_open_reuse.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch38/test_vpi_pli_error_callback_counts_failed_calls`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch38/test_vpi_pli_error_callback_counts_failed_calls.sv) | `Ik Vk Kp Lu Xf` |
+| [`ch38/test_vpi_printf_reports_formatted_length_and_encoding_error`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch38/test_vpi_printf_reports_formatted_length_and_encoding_error.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch38/test_vpi_protected_access_controls`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch38/test_vpi_protected_access_controls.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch38/test_vpi_protected_statement_callbacks`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch38/test_vpi_protected_statement_callbacks.sv) | `Ik Vk Kp Lu Xf` |
 | [`ch38/test_vpi_put_delays_layout_flags`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch38/test_vpi_put_delays_layout_flags.sv) | `Ik Vk Kp Lu Xf` |
@@ -1241,12 +1249,6 @@ Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; p pass, f 
 | [`ch33/test_library_map_star_stays_within_a_path_component`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch33/test_library_map_star_stays_within_a_path_component.sv) | `Ik Vk Ku Lf Xf` |
 | [`ch33/test_library_maps_prefer_explicit_then_wildcard_then_directory`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch33/test_library_maps_prefer_explicit_then_wildcard_then_directory.sv) | `Ik Vk Ku Lf Xf` |
 | [`ch33/test_nested_library_map_includes_restore_the_containing_directory`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch33/test_nested_library_map_includes_restore_the_containing_directory.sv) | `Ik Vk Ku Lf Xf` |
-| [`ch36/test_vpi_compatibility_1800v2017_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_1800v2017_mode.sv) | `Ik Vk Kf Lu Xf` |
-| [`ch36/test_vpi_compatibility_1800v2023_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_1800v2023_mode.sv) | `Ik Vk Kf Lu Xf` |
-| [`ch36/test_vpi_compatibility_mode_uses_null_handle_for_bound_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_mode_uses_null_handle_for_bound_mode.sv) | `Ik Vk Kf Lu Xf` |
-| [`ch36/test_vpi_public_header_shares_one_recent_mode_with_callbacks`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_public_header_shares_one_recent_mode_with_callbacks.sv) | `Ik Vk Kf Lu Xf` |
-| [`ch36/test_vpi_variable_arrays_1800v2005_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_variable_arrays_1800v2005_mode.sv) | `Ik Vk Kf Lu Xf` |
-| [`ch36/test_vpi_variable_arrays_1800v2009_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_variable_arrays_1800v2009_mode.sv) | `Ik Vk Kf Lu Xf` |
 | [`ch37/test_vpi_attribute_value_types`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_attribute_value_types.sv) | `Ik Vk Kf Lu Xf` |
 | [`ch37/test_vpi_clocking_edges_prefix`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_clocking_edges_prefix.sv) | `Ik Vk Ku Lu Xf` |
 | [`ch37/test_vpi_clocking_io_edges_use_all_three_header_constants`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_clocking_io_edges_use_all_three_header_constants.sv) | `Ik Vk Ku Lu Xf` |
@@ -1254,7 +1256,6 @@ Results: I Icarus Verilog, V Verilator, K kirimasim, L Lyra, X Xezim; p pass, f 
 | [`ch37/test_vpi_instance_enclosure_names`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_instance_enclosure_names.sv) | `Ik Vk Kf Lu Xf` |
 | [`ch37/test_vpi_interconnect_delay_device_one_fanout_branch`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_interconnect_delay_device_one_fanout_branch.sv) | `Ik Vk Kf Lu Xf` |
 | [`ch37/test_vpi_interconnect_delay_device_single_load`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_interconnect_delay_device_single_load.sv) | `Ik Vk Kf Lu Xf` |
-| [`ch37/test_vpi_io_direction_undefined`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_io_direction_undefined.sv) | `Ik Vk Kf Lu Xf` |
 | [`ch37/test_vpi_module_relations`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_module_relations.sv) | `Ik Vk Kf Lu Xf` |
 | [`ch37/test_vpi_program_array_interface_port_relation`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_program_array_interface_port_relation.sv) | `Ik Vk Kf Lu Xf` |
 | [`ch37/test_vpi_program_scalar_interface_port_relation`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_program_scalar_interface_port_relation.sv) | `Ik Vk Kf Lu Xf` |
@@ -1671,8 +1672,8 @@ The tests of the [ledger of contested readings](https://github.com/kurochan001/k
 | [`ch35/test_dpi_open_array_2d`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch35/test_dpi_open_array_2d.sv) | `contested` | `unresolved` | `Ik Vp Kp Lf Xf` |
 | [`ch35/test_svdpi_h_open_array_queries_and_whole_pointer`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch35/test_svdpi_h_open_array_queries_and_whole_pointer.sv) | `contested` | `unresolved` | `Ik Vp Kp Lf Xf` |
 | [`ch36/test_vpi_chk_error_callbacks`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_chk_error_callbacks.sv) | `contested` | `unresolved` | `Ik Vk Kp Lu Xf` |
-| [`ch36/test_vpi_compatibility_1800v2017_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_1800v2017_mode.sv) | `contested` | `unresolved` | `Ik Vk Kf Lu Xf` |
-| [`ch36/test_vpi_compatibility_1800v2023_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_1800v2023_mode.sv) | `contested` | `unresolved` | `Ik Vk Kf Lu Xf` |
+| [`ch36/test_vpi_compatibility_1800v2017_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_1800v2017_mode.sv) | `contested` | `unresolved` | `Ik Vk Kp Lu Xf` |
+| [`ch36/test_vpi_compatibility_1800v2023_mode`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compatibility_1800v2023_mode.sv) | `contested` | `unresolved` | `Ik Vk Kp Lu Xf` |
 | [`ch36/test_vpi_compiletf_sizetf`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch36/test_vpi_compiletf_sizetf.sv) | `contested` | `unresolved` | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_atomic_task_call_label`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_atomic_task_call_label.sv) | `contested` | `unresolved` | `Ik Vk Kp Lu Xf` |
 | [`ch37/test_vpi_attribute_value_types`](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/tests/ch37/test_vpi_attribute_value_types.sv) | `contested` | `unresolved` | `Ik Vk Kf Lu Xf` |

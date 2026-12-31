@@ -2378,7 +2378,7 @@ Each snapshot is evaluated independently. Partial successes of different version
 ### results/icarus.json
 
 - Environment: Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7).
-- Execution timestamp: 2026-12-30T07:31:52.584408+00:00.
+- Execution timestamp: 2026-12-31T01:10:13.763921+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -2947,8 +2947,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/kirimasim.json
 
-- Environment: kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0.
-- Execution timestamp: 2026-12-30T08:17:24.342482+00:00.
+- Environment: kirimasim 0.7.5 (commit 6a1240968549), built with GNU 13.3.0.
+- Execution timestamp: 2026-12-31T03:06:25.414648+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -3517,8 +3517,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/lyra.json
 
-- Environment: Lyra (commit 388adebdc273).
-- Execution timestamp: 2026-12-30T07:46:54.142003+00:00.
+- Environment: Lyra (commit caab7ab65e68).
+- Execution timestamp: 2026-12-31T04:46:31.919548+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 111/126.
@@ -4087,8 +4087,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/verilator.json
 
-- Environment: Verilator 5.055 devel rev v5.054-720-gcc0cb5ce.
-- Execution timestamp: 2026-12-30T08:04:50.958820+00:00.
+- Environment: Verilator 5.055 devel rev v5.054-727-g9921a88d.
+- Execution timestamp: 2026-12-31T03:04:52.357183+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -4657,8 +4657,8 @@ Each snapshot is evaluated independently. Partial successes of different version
 
 ### results/xezim.json
 
-- Environment: xezim version 0.11.8 (commit 51ef873639f4).
-- Execution timestamp: 2026-12-30T07:49:53.049119+00:00.
+- Environment: xezim version 0.11.8 (commit d272f3605ac7).
+- Execution timestamp: 2026-12-31T03:21:22.853056+00:00.
 
 - scheduling_visibility:
   - 2-factor combinations confirmed by a pass: 126/126.
@@ -4875,10 +4875,10 @@ Each snapshot is evaluated independently. Partial successes of different version
   - Mandatory cases: 7/7.
   - Case statuses: pass=63, fail=0, known=0, unsupported=0, stale=0, not_run=0.
 - port_import_scope:
-  - 2-factor combinations confirmed by a pass: 0/158.
-  - 3-factor combinations confirmed by a pass: 0/141.
-  - Mandatory cases: 0/6.
-  - Case statuses: pass=0, fail=39, known=0, unsupported=0, stale=0, not_run=0.
+  - 2-factor combinations confirmed by a pass: 149/158.
+  - 3-factor combinations confirmed by a pass: 118/141.
+  - Mandatory cases: 4/6.
+  - Case statuses: pass=32, fail=7, known=0, unsupported=0, stale=0, not_run=0.
 - typed_memory_file:
   - 2-factor combinations confirmed by a pass: 248/248.
   - 3-factor combinations confirmed by a pass: 82/82.

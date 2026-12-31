@@ -1,9 +1,9 @@
 {
  "name": "kirimasim",
- "version": "kirimasim 0.7.5 (commit b6266ce0efea), built with GNU 13.3.0",
- "time": "2026-12-30T03:33:18Z",
- "suite_commit": "677d252b7543fcae87f3fc3c1c66d8e4e5317e22",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/52649079950",
+ "version": "kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0",
+ "time": "2026-12-30T08:18:26Z",
+ "suite_commit": "eea292de2aa6fb107127ade39b060a96949d2185",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/52703142780",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -5194,7 +5194,7 @@
   "ch37/test_vpi_ref_obj_actual": "pass",
   "ch37/test_vpi_ref_obj_actual_port_insts": "fail",
   "ch37/test_vpi_ref_obj_declared_cases": "unsupported",
-  "ch37/test_vpi_ref_obj_kinds_relations": "fail",
+  "ch37/test_vpi_ref_obj_kinds_relations": "pass",
   "ch37/test_vpi_ref_port_simple_expression_use": "pass",
   "ch37/test_vpi_reg_array_scope_index": "pass",
   "ch37/test_vpi_relationships_and_tags": "pass",
@@ -22959,13 +22959,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 22851,
-   "fail": 32,
+   "pass": 22852,
+   "fail": 31,
    "known": 0,
    "unsupported": 67,
    "not_run": 0
   },
-  "numerator": 22851,
+  "numerator": 22852,
   "denominator": 22950,
   "complete": true,
   "interpretation": {

@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/requirement-extraction.en.md) / [Procedures](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/coverage/README.en.md) / [Number of citations per paragraph](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 44.51%, and execution coverage across all environments is 79.92%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 44.51%, and execution coverage across all environments is 80.11%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 9856/12332 ( 79.92% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 9879/12332 ( 80.11% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -32,11 +32,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 
 `check_groups` distributes a single request across multiple tests, and is successful only if all tests in the group are successful in the same runtime and run. The unspecified response is an independent alternative proof.
 
-- `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T07:31:52.584408+00:00` / 2830/12332 execution checked; 0 entries refer to older inputs.
-- `kirimasim.json`: `kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0` / `2026-12-30T08:17:24.342482+00:00` / 9772/12332 execution checked; 0 entries refer to older inputs.
-- `lyra.json`: `Lyra (commit 388adebdc273)` / `2026-12-30T07:46:54.142003+00:00` / 4827/12332 execution checked; 0 entries refer to older inputs.
-- `verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T08:04:50.958820+00:00` / 3935/12332 execution checked; 0 entries refer to older inputs.
-- `xezim.json`: `xezim version 0.11.8 (commit 51ef873639f4)` / `2026-12-30T07:49:53.049119+00:00` / 5084/12332 execution checked; 0 entries refer to older inputs.
+- `icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-31T01:10:13.763921+00:00` / 2830/12332 execution checked; 0 entries refer to older inputs.
+- `kirimasim.json`: `kirimasim 0.7.5 (commit 6a1240968549), built with GNU 13.3.0` / `2026-12-31T03:06:25.414648+00:00` / 9795/12332 execution checked; 0 entries refer to older inputs.
+- `lyra.json`: `Lyra (commit caab7ab65e68)` / `2026-12-31T04:46:31.919548+00:00` / 4827/12332 execution checked; 0 entries refer to older inputs.
+- `verilator.json`: `Verilator 5.055 devel rev v5.054-727-g9921a88d` / `2026-12-31T03:04:52.357183+00:00` / 3935/12332 execution checked; 0 entries refer to older inputs.
+- `xezim.json`: `xezim version 0.11.8 (commit d272f3605ac7)` / `2026-12-31T03:21:22.853056+00:00` / 5125/12332 execution checked; 0 entries refer to older inputs.
 
 <a id="章附属書別の調査状態"></a>
 
@@ -88979,7 +88979,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-10-1800-2005
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2005 compatibility, vpiVariables includes vpiReg/vpiRegArray is present, per Table 36-10.
 
@@ -88991,7 +88991,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-10-1800-2009
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2009 compatibility, vpiVariables includes vpiReg/vpiRegArray is present, per Table 36-10.
 
@@ -89051,7 +89051,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-11-1800-2005
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2005 compatibility, vpiReg iteration on vpiRegArray includes other variable objects is present, per Table 36-10.
 
@@ -89063,7 +89063,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-11-1800-2009
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2009 compatibility, vpiReg iteration on vpiRegArray includes other variable objects is present, per Table 36-10.
 
@@ -89124,7 +89124,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-12-1800-2005
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2005 compatibility, vpiRegArray iteration includes other variable arrays is present, per Table 36-10.
 
@@ -89136,7 +89136,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-12-1800-2009
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2009 compatibility, vpiRegArray iteration includes other variable arrays is present, per Table 36-10.
 
@@ -89196,7 +89196,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1800-2005
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2005 compatibility, vpiInterfaceDecl iteration on vpiClassDefn is present, per Table 36-10.
 
@@ -89208,7 +89208,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-13-1800-2009
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2009 compatibility, vpiInterfaceDecl iteration on vpiClassDefn is present, per Table 36-10.
 
@@ -89268,7 +89268,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1800-2005
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2005 compatibility, vpiInterfaceDecl iteration returns vpiRefObj is present, per Table 36-10.
 
@@ -89280,7 +89280,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-14-1800-2009
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2009 compatibility, vpiInterfaceDecl iteration returns vpiRefObj is present, per Table 36-10.
 
@@ -89341,7 +89341,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-6-1800-2005
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2005 compatibility, vpiMemory object is not applicable or absent, per Table 36-10.
 
@@ -89353,7 +89353,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-6-1800-2009
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2009 compatibility, vpiMemory object is not applicable or absent, per Table 36-10.
 
@@ -89414,7 +89414,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-7-1800-2005
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2005 compatibility, vpiMemoryWord object is not applicable or absent, per Table 36-10.
 
@@ -89426,7 +89426,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-7-1800-2009
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2009 compatibility, vpiMemoryWord object is not applicable or absent, per Table 36-10.
 
@@ -89486,7 +89486,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-8-1800-2005
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2005 compatibility, vpiIntegerVar/vpiTimeVar array objects is not applicable or absent, per Table 36-10.
 
@@ -89498,7 +89498,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-8-1800-2009
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2009 compatibility, vpiIntegerVar/vpiTimeVar array objects is not applicable or absent, per Table 36-10.
 
@@ -89559,7 +89559,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-9-1800-2005
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2005 compatibility, vpiRealVar array object is not applicable or absent, per Table 36-10.
 
@@ -89571,7 +89571,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.1-EXTRACT-COMPAT-9-1800-2009
 
-`36.12.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.1` / `normal` / Execution confirmed
 
 Under 1800-2009 compatibility, vpiRealVar array object is not applicable or absent, per Table 36-10.
 
@@ -89777,7 +89777,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.2.1-EXTRACT-MODE-1800V2017
 
-`36.12.2.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.2.1` / `normal` / Execution confirmed
 
 VPI_COMPATIBILITY_VERSION_1800v2017 selects the corresponding compile-bound compatibility version.
 
@@ -89789,7 +89789,7 @@ Normative role: `definition`.
 
 ### SV2023-36.12.2.1-EXTRACT-MODE-1800V2023
 
-`36.12.2.1` / `normal` / Test mapped; execution unconfirmed
+`36.12.2.1` / `normal` / Execution confirmed
 
 VPI_COMPATIBILITY_VERSION_1800v2023 selects the corresponding compile-bound compatibility version.
 
@@ -94177,7 +94177,7 @@ Normative role: `definition`.
 
 ### SV2023-37.13-EXTRACT-IO-DIRECTION-UNDEFINED
 
-`37.13` / `normal` / Test mapped; execution unconfirmed
+`37.13` / `normal` / Execution confirmed
 
 IO direction is undefined for a reference whose actual is an interface/modport declaration, or whose expression is a virtual-interface variable.
 
@@ -146779,7 +146779,7 @@ Normative role: `mandatory`.
 
 ### SV2023-L.2-EXTRACT-RECENT-VERSIONS
 
-`L.2` / `normal` / Test mapped; execution unconfirmed
+`L.2` / `normal` / Execution confirmed
 
 2023 and 2017 compatibility selections define the 2012 compatibility selection for function remapping.
 
@@ -146864,7 +146864,7 @@ Normative role: `definition`.
 
 ### SV2023-M.2-EXTRACT-COMPAT-QUERY
 
-`M.2` / `normal` / Test mapped; execution unconfirmed
+`M.2` / `normal` / Execution confirmed
 
 Compatibility-mode property queries use NULL object.
 

@@ -2,27 +2,27 @@
  "inputs": {
   "icarus": {
    "version": "Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)",
-   "time": "2026-12-30T08:18:26Z",
+   "time": "2026-12-31T04:53:18Z",
    "suite_commit": "eea292de2aa6fb107127ade39b060a96949d2185"
   },
   "verilator": {
-   "version": "Verilator 5.055 devel rev v5.054-720-gcc0cb5ce",
-   "time": "2026-12-30T08:18:26Z",
+   "version": "Verilator 5.055 devel rev v5.054-727-g9921a88d",
+   "time": "2026-12-31T04:53:18Z",
    "suite_commit": "eea292de2aa6fb107127ade39b060a96949d2185"
   },
   "kirimasim": {
-   "version": "kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0",
-   "time": "2026-12-30T08:18:26Z",
+   "version": "kirimasim 0.7.5 (commit 6a1240968549), built with GNU 13.3.0",
+   "time": "2026-12-31T04:53:18Z",
    "suite_commit": "eea292de2aa6fb107127ade39b060a96949d2185"
   },
   "lyra": {
-   "version": "Lyra (commit 388adebdc273)",
-   "time": "2026-12-30T08:18:26Z",
+   "version": "Lyra (commit caab7ab65e68)",
+   "time": "2026-12-31T04:53:18Z",
    "suite_commit": "eea292de2aa6fb107127ade39b060a96949d2185"
   },
   "xezim": {
-   "version": "xezim version 0.11.8 (commit 51ef873639f4)",
-   "time": "2026-12-30T08:18:26Z",
+   "version": "xezim version 0.11.8 (commit d272f3605ac7)",
+   "time": "2026-12-31T04:53:18Z",
    "suite_commit": "eea292de2aa6fb107127ade39b060a96949d2185"
   }
  },
@@ -327,12 +327,15 @@
    "ch36/test_vpi_compatibility_1364v1995_memory_objects",
    "ch36/test_vpi_compatibility_1364v2005_variable_objects",
    "ch36/test_vpi_compatibility_1800v2012_routine_calls",
+   "ch36/test_vpi_compatibility_1800v2017_mode",
+   "ch36/test_vpi_compatibility_1800v2023_mode",
    "ch36/test_vpi_compatibility_h_1364v1995",
    "ch36/test_vpi_compatibility_h_1364v2001",
    "ch36/test_vpi_compatibility_h_1364v2005",
    "ch36/test_vpi_compatibility_h_1800v2005",
    "ch36/test_vpi_compatibility_h_1800v2009",
    "ch36/test_vpi_compatibility_h_1800v2012",
+   "ch36/test_vpi_compatibility_mode_uses_null_handle_for_bound_mode",
    "ch36/test_vpi_compiletf_sizetf",
    "ch36/test_vpi_deprecated_constants_and_live_frame",
    "ch36/test_vpi_expression_operands",
@@ -341,6 +344,7 @@
    "ch36/test_vpi_legacy_array_property_in_1364v2005_mode",
    "ch36/test_vpi_legacy_class_interface_views",
    "ch36/test_vpi_public_header_shares_one_legacy_mode_with_callbacks",
+   "ch36/test_vpi_public_header_shares_one_recent_mode_with_callbacks",
    "ch36/test_vpi_routines_chk_error",
    "ch36/test_vpi_routines_logic_strength_values",
    "ch36/test_vpi_routines_object_properties",
@@ -352,6 +356,8 @@
    "ch36/test_vpi_variable_arrays_1364v1995_mode",
    "ch36/test_vpi_variable_arrays_1364v2001_mode",
    "ch36/test_vpi_variable_arrays_1364v2005_mode",
+   "ch36/test_vpi_variable_arrays_1800v2005_mode",
+   "ch36/test_vpi_variable_arrays_1800v2009_mode",
    "ch37/test_vpi_active_time_format",
    "ch37/test_vpi_active_time_format_null",
    "ch37/test_vpi_additional_primitive_and_net_type_names",
@@ -449,6 +455,7 @@
    "ch37/test_vpi_interface_typespecs",
    "ch37/test_vpi_io_decl_ref_objs",
    "ch37/test_vpi_io_decl_scope_typespec_ports",
+   "ch37/test_vpi_io_direction_undefined",
    "ch37/test_vpi_iterator_objects",
    "ch37/test_vpi_iterators_time_queue_events",
    "ch37/test_vpi_legacy_array_property_on_module_instances",
@@ -625,6 +632,7 @@
    "ch38/test_vpi_mcd_name_buffer",
    "ch38/test_vpi_mcd_open_reuse",
    "ch38/test_vpi_pli_error_callback_counts_failed_calls",
+   "ch38/test_vpi_printf_reports_formatted_length_and_encoding_error",
    "ch38/test_vpi_protected_access_controls",
    "ch38/test_vpi_protected_statement_callbacks",
    "ch38/test_vpi_put_delays_layout_flags",
@@ -1232,12 +1240,6 @@
    "ch33/test_library_map_star_stays_within_a_path_component",
    "ch33/test_library_maps_prefer_explicit_then_wildcard_then_directory",
    "ch33/test_nested_library_map_includes_restore_the_containing_directory",
-   "ch36/test_vpi_compatibility_1800v2017_mode",
-   "ch36/test_vpi_compatibility_1800v2023_mode",
-   "ch36/test_vpi_compatibility_mode_uses_null_handle_for_bound_mode",
-   "ch36/test_vpi_public_header_shares_one_recent_mode_with_callbacks",
-   "ch36/test_vpi_variable_arrays_1800v2005_mode",
-   "ch36/test_vpi_variable_arrays_1800v2009_mode",
    "ch37/test_vpi_attribute_value_types",
    "ch37/test_vpi_clocking_edges_prefix",
    "ch37/test_vpi_clocking_io_edges_use_all_three_header_constants",
@@ -1245,7 +1247,6 @@
    "ch37/test_vpi_instance_enclosure_names",
    "ch37/test_vpi_interconnect_delay_device_one_fanout_branch",
    "ch37/test_vpi_interconnect_delay_device_single_load",
-   "ch37/test_vpi_io_direction_undefined",
    "ch37/test_vpi_module_relations",
    "ch37/test_vpi_program_array_interface_port_relation",
    "ch37/test_vpi_program_scalar_interface_port_relation",
@@ -2847,7 +2848,7 @@
    "results": {
     "icarus": "known",
     "verilator": "known",
-    "kirimasim": "fail",
+    "kirimasim": "pass",
     "lyra": "unsupported",
     "xezim": "fail"
    }
@@ -2859,7 +2860,7 @@
    "results": {
     "icarus": "known",
     "verilator": "known",
-    "kirimasim": "fail",
+    "kirimasim": "pass",
     "lyra": "unsupported",
     "xezim": "fail"
    }

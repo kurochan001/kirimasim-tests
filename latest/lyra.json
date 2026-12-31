@@ -1,9 +1,9 @@
 {
  "name": "Lyra",
- "version": "Lyra (commit 388adebdc273)",
- "time": "2026-12-30T08:18:26Z",
+ "version": "Lyra (commit caab7ab65e68)",
+ "time": "2026-12-31T04:53:18Z",
  "suite_commit": "eea292de2aa6fb107127ade39b060a96949d2185",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/52703142780",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/52870893562",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -217,7 +217,7 @@
   "ch10/test_net_driven_by_assign_gate_and_module_output": "pass",
   "ch10/test_nonblocking_assign": "pass",
   "ch10/test_nonblocking_assignment": "pass",
-  "ch10/test_nonblocking_assignment_copies_class_handle": "fail",
+  "ch10/test_nonblocking_assignment_copies_class_handle": "pass",
   "ch10/test_nonblocking_assignment_to_assignment_pattern": "pass",
   "ch10/test_proc_assign": "pass",
   "ch10/test_proc_assign_second_assign_replaces_first": "pass",
@@ -7107,7 +7107,7 @@
   "ch8/test_class_singleton": "pass",
   "ch8/test_class_static": "pass",
   "ch8/test_class_static_2": "pass",
-  "ch8/test_class_static_corner": "fail",
+  "ch8/test_class_static_corner": "pass",
   "ch8/test_class_static_members": "pass",
   "ch8/test_class_static_method": "pass",
   "ch8/test_class_super": "pass",
@@ -22959,13 +22959,13 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 20160,
-   "fail": 1099,
+   "pass": 20162,
+   "fail": 1097,
    "known": 0,
    "unsupported": 1691,
    "not_run": 0
   },
-  "numerator": 20160,
+  "numerator": 20162,
   "denominator": 22950,
   "complete": true,
   "interpretation": {
