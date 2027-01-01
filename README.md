@@ -2,6 +2,15 @@
 
 We use AI to assist development. People decide specifications and acceptance. [AI policy](AI_POLICY.md)
 
+[日本語](README.ja.md)
+
+[Run one test](#quick-start) · [Catalog](docs/tests/README.md) · [Nightly](#nightly-results) · [Runner reference](docs/suite-reference.md) · [Documentation](docs/README.md) · [History](docs/history.md)
+
+[![Check](https://github.com/kurochan001/kirimasim-tests/actions/workflows/check.yml/badge.svg)](https://github.com/kurochan001/kirimasim-tests/actions/workflows/check.yml)
+[![Nightly](https://github.com/kurochan001/kirimasim-tests/actions/workflows/nightly.yml/badge.svg)](https://github.com/kurochan001/kirimasim-tests/actions/workflows/nightly.yml)
+[![Speed benchmarks](https://github.com/kurochan001/kirimasim-tests/actions/workflows/benchmark.yml/badge.svg)](https://github.com/kurochan001/kirimasim-tests/actions/workflows/benchmark.yml)
+[![License: Apache-2.0 WITH LLVM-exception](https://img.shields.io/badge/license-Apache--2.0%20WITH%20LLVM--exception-blue)](LICENSE)
+
 ### Use of commercial simulators and other commercial EDA tools
 
 Commercial software licenses may restrict reverse engineering, use of a product to develop competing products, and publication of comparisons and evaluation results.
@@ -18,16 +27,9 @@ This prohibition also covers third-party results, anonymized excerpts and summar
 
 Base implementation and verification on published standards and specifications, minimal examples you create to reproduce the behavior, analytical solutions, independent reference models and open-source tools approved by the project.
 
-[日本語](README.ja.md)
-
-[![Check](https://github.com/kurochan001/kirimasim-tests/actions/workflows/check.yml/badge.svg)](https://github.com/kurochan001/kirimasim-tests/actions/workflows/check.yml)
-[![Nightly](https://github.com/kurochan001/kirimasim-tests/actions/workflows/nightly.yml/badge.svg)](https://github.com/kurochan001/kirimasim-tests/actions/workflows/nightly.yml)
-[![Speed benchmarks](https://github.com/kurochan001/kirimasim-tests/actions/workflows/benchmark.yml/badge.svg)](https://github.com/kurochan001/kirimasim-tests/actions/workflows/benchmark.yml)
-[![License: Apache-2.0 WITH LLVM-exception](https://img.shields.io/badge/license-Apache--2.0%20WITH%20LLVM--exception-blue)](LICENSE)
+## Project overview
 
 This suite checks the simulation semantics of **IEEE 1800-2023 SystemVerilog**. Each test cites the relevant clauses and states what a simulator should print, diagnose or reject. The same tests run on [kirimasim](https://github.com/kurochan001/kirimasim) and four other simulators.
-
-[Run one test](#quick-start) · [Catalog](docs/tests/README.md) · [Nightly](#nightly-results) · [Runner reference](docs/suite-reference.md) · [Documentation](docs/README.md) · [History](docs/history.md)
 
 <a id="テストの進捗"></a>
 
