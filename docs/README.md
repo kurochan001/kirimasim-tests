@@ -28,6 +28,7 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | --- | --- | --- |
 | kirimasim-tests | [English](../README.md) | [日本語](../README.ja.md) |
 | AI-assisted development in kirimasim-tests | [English](../AI_POLICY.md) | [日本語](../AI_POLICY.ja.md) |
+| Approved open-source tools and uses for kirimasim-tests | [English](OPEN_SOURCE_TOOLS.md) | [日本語](OPEN_SOURCE_TOOLS.ja.md) |
 | Proposing changes (kirimasim-tests) | [English](../CONTRIBUTING.md) | [日本語](../CONTRIBUTING.ja.md) |
 | Guidance for coding agents (kirimasim-tests) | [English](../AGENTS.md) | [日本語](../AGENTS.ja.md) |
 | OpenCode handoff | [English](../HANDOFF.md) | [日本語](../HANDOFF.ja.md) |

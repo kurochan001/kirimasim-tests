@@ -9,8 +9,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "4648272ade58485f1691ad594541089a399fcf6296e532f1bc3b703c7a7a408a",
-        "ja": "5c4a5c14065a299bb028e46e834f823f99ee1dbbb71cf3a95bc44c154d728b6f"
+        "en": "0de19f31cf772fe0db9dddcc3763fc7ebc2285e8d05b2990323fe343ef665e8c",
+        "ja": "6bc00627c4adb06e260cd651ed89112f4c2ada641fd6857ff89775a9f382ad79"
       }
     },
     {
@@ -20,8 +20,19 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "aa05f36ecb0e2ecd9fdf9033529d92c0df2f8156b54b38075008211c74e36f87",
-        "ja": "5c1b614931de2580482ffd48b4b1395dacb9fd4596d0962d07a7ed77394a7acb"
+        "en": "a441ca886ee3ad6a63a205eaf3f42860cef1dd29d4754d49492b5e9d7dcb3703",
+        "ja": "953a62c0214b36de5ad036aabb478bb067aad66cbdca275383d3d7bbabefa683"
+      }
+    },
+    {
+      "en": "docs/OPEN_SOURCE_TOOLS.md",
+      "ja": "docs/OPEN_SOURCE_TOOLS.ja.md",
+      "source": "docs/OPEN_SOURCE_TOOLS.md",
+      "source_language": "en",
+      "generated": false,
+      "sha256": {
+        "en": "2595860844a0f264dfa6b54fada152c801c6fb1e37825abeedcb32bfb537bc0e",
+        "ja": "ff58e8eaec7d6c864db48c203f8d35e56390d4db7ae8b04aab765de1e56e8f3f"
       }
     },
     {
@@ -31,8 +42,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "96cc9aadf1d5c32a6f2a7aeb8131be662c530b2e5fbe69f4328ac1323c4b21fe",
-        "ja": "ac12363ea539daa5dfa56bf843c8b04653f5e46148d7d44a981009308a43a261"
+        "en": "c4ecb610bcf90442fa285e1e441534f7461067351bacfdc854a6f63e8ee742c0",
+        "ja": "7333cbe37ac8361aa1721fa42283bbabe1a131cef2efd7a77d60657395e92b74"
       }
     },
     {
@@ -42,8 +53,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "801defbc80155f2e2a812b15c1603d1386674d5c78b7f3ef504e7f94d683da12",
-        "ja": "e22a8a398bfb038da7fc639fc11ef84e81b8259def40d66a17c4cb008f50168e"
+        "en": "54ccee8fc0757db89e41c58781fae657382b93633cf474ba3acb9de774af2a9e",
+        "ja": "12556ebbe954ffb9ce93b94f55edb929c3ead09cef51b4ac25d2bc5c1c41a52f"
       }
     },
     {
@@ -407,8 +418,8 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "2264dec55a11f43160e99ead17ead68ed158542b7b42b175e5ec207bce29ee5b",
-        "ja": "17326b0025df28e0456f8d44dd6a0d506782e851f98b426ebff8c530dd7b4d94"
+        "en": "7cf8f32b727b7c17d43a17cb48736d0d5d6f57662a943ea3611a03e19145762c",
+        "ja": "ccaf7e8ae1487c270ec56f478a108ec2cb6226d1d82f5bf479f9e1959b3fc013"
       }
     },
     {

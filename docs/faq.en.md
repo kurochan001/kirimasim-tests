@@ -4,6 +4,8 @@
 
 [日本語](faq.md) / [README](../README.md)
 
+Before using a result as evidence, check the conditions in [open-source tools and approved uses](OPEN_SOURCE_TOOLS.md).
+
 This FAQ explains tests, expectations, Nightly, coverage, SVA/formal verification and checks after changes. See the [glossary](glossary.en.md) for terminology and the [README](../README.md) for an overview and commands.
 
 Its scope is kirimasim-tests. Simulator design and installation, and general LSI verification methods, have their own documentation. Current changing counts are linked to reports. Numerical examples below are either illustrative or explicitly dated saved-run observations.

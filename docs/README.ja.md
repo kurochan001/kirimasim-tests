@@ -28,6 +28,7 @@
 | --- | --- | --- |
 | kirimasim-tests | [日本語](../README.ja.md) | [English](../README.md) |
 | kirimasim-tests の AI 開発方針 | [日本語](../AI_POLICY.ja.md) | [English](../AI_POLICY.md) |
+| kirimasim-tests が認めているオープンソースツールと用途 | [日本語](OPEN_SOURCE_TOOLS.ja.md) | [English](OPEN_SOURCE_TOOLS.md) |
 | 変更の提案 (kirimasim-tests) | [日本語](../CONTRIBUTING.ja.md) | [English](../CONTRIBUTING.md) |
 | コーディングエージェント向けの手順 (kirimasim-tests) | [日本語](../AGENTS.ja.md) | [English](../AGENTS.md) |
 | OpenCode への引き継ぎ | [日本語](../HANDOFF.ja.md) | [English](../HANDOFF.md) |
