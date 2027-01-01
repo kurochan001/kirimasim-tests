@@ -14,7 +14,7 @@
 
 - 要求カバレッジ（テスト設計）: **99.96%** (12327/12332)。
 - Icarus Verilog・Verilator・SymbiYosysによる実行確認率は **55.22%** (6810/12332)です。いずれかのツールで確認した要求を重複なく数えます。うちシミュレータで確認した要求は6517行、formalだけで確認した要求は293行です。
-- 全環境での実行確認率は **90.32%** (11138/12332)です。うちシミュレータで確認した要求は10845行、formalだけで確認した要求は293行です。
+- 全環境での実行確認率は **90.52%** (11163/12332)です。うちシミュレータで確認した要求は10870行、formalだけで確認した要求は293行です。
 - 分母には解釈保留と未対応も含みます。未実装・未対応を除外していません。
 - 登録単位は要求の出現箇所・条件・初期の観測ケースであり、意味の重複整理前の暫定値です。 全プログラム・全入力の組み合わせを試した割合や、単一シミュレータの規格適合率ではありません。
 
@@ -41,8 +41,8 @@
 
 ## 残件
 
-- 現行入力に対応するパス結果の記録あり: 11138 行。
-- 対応済み・パス結果の記録なし: 1189 行。
+- 現行入力に対応するパス結果の記録あり: 11163 行。
+- 対応済み・パス結果の記録なし: 1164 行。
 - テスト対応未確認（解釈保留以外）: 0 行。
 - 解釈保留: 5 行。
 
@@ -121,6 +121,7 @@
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-24T12:53:13.912632+00:00` / `focused-gaps-include-20261124-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 1、規格違反テストの判定根拠が未承認 0 行。
 - `sby` / `unknown SBY version`: 290/12332 (2.35%)。 計測元: `2026-10-27T13:59:10.011684+00:00` / `formal-20261027-sby.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12037、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `sby` / `SBY v0.68`: 289/12332 (2.34%)。 計測元: `2026-11-24T00:37:56.416046+00:00` / `formal-recheck-20261124-sby.json`。 失敗 1、既知不一致 0、未対応 0、未実行 12037、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
+- `sby` / `SBY v0.68`: 293/12332 (2.38%)。 計測元: `2026-12-30T07:37:13.620653+00:00` / `formal-recheck-20261230-sby.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12034、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `sby` / `SBY v0.68`: 1/12332 (0.01%)。 計測元: `2026-11-24T00:39:48.253709+00:00` / `formal-recheck-f43-20261124-sby.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-19T00:24:25.210824+00:00` / `fourstate-boundaries-20261119d-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-25T04:05:33.735254+00:00` / `fsm-transitions-and-selects-20261125-icarus13.json`。 失敗 0、既知不一致 1、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
@@ -273,6 +274,11 @@
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-25T00:47:54.639595+00:00` / `negative-timing-oracles-20261125-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12322、古い証跡 5、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)`: 2824/12332 (22.90%)。 計測元: `2026-12-30T01:14:32.377326+00:00` / `nightly-52649079950-icarus.json`。 失敗 22、既知不一致 7522、未対応 0、未実行 765、古い証跡 42、規格違反テストの判定根拠が未承認 1152 行。
 - `verilator` / `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce`: 3932/12332 (31.88%)。 計測元: `2026-12-30T01:47:02.063064+00:00` / `nightly-52649079950-verilator.json`。 失敗 14、既知不一致 6547、未対応 0、未実行 765、古い証跡 41、規格違反テストの判定根拠が未承認 1028 行。
+- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)`: 2830/12332 (22.95%)。 計測元: `2026-12-30T07:31:52.584408+00:00` / `nightly-52703142780-icarus.json`。 失敗 22、既知不一致 7544、未対応 0、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1166 行。
+- `kirimasim` / `kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0`: 9772/12332 (79.24%)。 計測元: `2026-12-30T08:17:24.342482+00:00` / `nightly-52703142780-kirimasim.json`。 失敗 117、既知不一致 1、未対応 116、未実行 767、古い証跡 0、規格違反テストの判定根拠が未承認 1554 行。
+- `lyra` / `Lyra (commit 388adebdc273)`: 4827/12332 (39.14%)。 計測元: `2026-12-30T07:46:54.142003+00:00` / `nightly-52703142780-lyra.json`。 失敗 494、既知不一致 0、未対応 4830、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1411 行。
+- `verilator` / `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce`: 3935/12332 (31.91%)。 計測元: `2026-12-30T08:04:50.958820+00:00` / `nightly-52703142780-verilator.json`。 失敗 14、既知不一致 6560、未対応 0、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 1053 行。
+- `xezim` / `xezim version 0.11.8 (commit 51ef873639f4)`: 5084/12332 (41.23%)。 計測元: `2026-12-30T07:49:53.049119+00:00` / `nightly-52703142780-xezim.json`。 失敗 5687、既知不一致 0、未対応 34、未実行 765、古い証跡 0、規格違反テストの判定根拠が未承認 757 行。
 - `verilator` / `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101`: 0/12332 (0.00%)。 計測元: `2026-12-30T02:26:28.202942+00:00` / `null-instance-access-20261230-verilator5.054.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12326、古い証跡 0、規格違反テストの判定根拠が未承認 1 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-25T03:42:53.252911+00:00` / `optional-lexical-20261125-icarus13.json`。 失敗 0、既知不一致 0、未対応 0、未実行 12327、古い証跡 0、規格違反テストの判定根拠が未承認 0 行。
 - `icarus` / `Icarus Verilog version 13.0 (stable) (v13_0)`: 0/12332 (0.00%)。 計測元: `2026-11-11T22:25:00.780016+00:00` / `oracle-tokens-2-20261112-icarus13.json`。 失敗 0、既知不一致 3、未対応 0、未実行 12318、古い証跡 1、規格違反テストの判定根拠が未承認 5 行。
@@ -437,7 +443,7 @@
 - 7 Aggregate data types: テスト対応 347/347 (100.00%)、実行確認 307/347 (88.47%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 229/347 (65.99%)、解釈保留 0 行。
 - 8 Classes: テスト対応 255/255 (100.00%)、実行確認 195/255 (76.47%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 159/255 (62.35%)、解釈保留 0 行。
 - 9 Processes: テスト対応 192/192 (100.00%)、実行確認 180/192 (93.75%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 131/192 (68.23%)、解釈保留 0 行。
-- 10 Assignment statements: テスト対応 156/156 (100.00%)、実行確認 132/156 (84.62%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 93/156 (59.62%)、解釈保留 0 行。
+- 10 Assignment statements: テスト対応 156/156 (100.00%)、実行確認 133/156 (85.26%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 93/156 (59.62%)、解釈保留 0 行。
 - 11 Operators and expressions: テスト対応 459/459 (100.00%)、実行確認 440/459 (95.86%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 380/459 (82.79%)、解釈保留 0 行。
 - 12 Procedural programming statements: テスト対応 115/115 (100.00%)、実行確認 103/115 (89.57%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 66/115 (57.39%)、解釈保留 0 行。
 - 13 Tasks and functions (subroutines): テスト対応 124/124 (100.00%)、実行確認 101/124 (81.45%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 87/124 (70.16%)、解釈保留 0 行。
@@ -445,8 +451,8 @@
 - 15 Interprocess synchronization and communication: テスト対応 88/88 (100.00%)、実行確認 78/88 (88.64%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 49/88 (55.68%)、解釈保留 0 行。
 - 16 Assertions: テスト対応 557/557 (100.00%)、実行確認 455/557 (81.69%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 131/557 (23.52%)、解釈保留 0 行。
 - 17 Checkers: テスト対応 81/81 (100.00%)、実行確認 55/81 (67.90%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 14/81 (17.28%)、解釈保留 0 行。
-- 18 Constrained random value generation: テスト対応 323/323 (100.00%)、実行確認 277/323 (85.76%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 161/323 (49.85%)、解釈保留 0 行。
-- 19 Functional coverage: テスト対応 276/276 (100.00%)、実行確認 231/276 (83.70%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 54/276 (19.57%)、解釈保留 0 行。
+- 18 Constrained random value generation: テスト対応 323/323 (100.00%)、実行確認 279/323 (86.38%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 161/323 (49.85%)、解釈保留 0 行。
+- 19 Functional coverage: テスト対応 276/276 (100.00%)、実行確認 232/276 (84.06%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 54/276 (19.57%)、解釈保留 0 行。
 - 20 Utility system tasks and system functions: テスト対応 320/320 (100.00%)、実行確認 303/320 (94.69%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 140/320 (43.75%)、解釈保留 0 行。
 - 21 Input/output system tasks and system functions: テスト対応 383/383 (100.00%)、実行確認 367/383 (95.82%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 237/383 (61.88%)、解釈保留 0 行。
 - 22 Compiler directives: テスト対応 363/363 (100.00%)、実行確認 353/363 (97.25%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 350/363 (96.42%)、解釈保留 0 行。
@@ -463,9 +469,9 @@
 - 33 Configuring the contents of a design: テスト対応 62/63 (98.41%)、実行確認 37/63 (58.73%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 17/63 (26.98%)、解釈保留 1 行。
 - 34 Protected envelopes: テスト対応 214/214 (100.00%)、実行確認 5/214 (2.34%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 5/214 (2.34%)、解釈保留 0 行。
 - 35 Direct programming interface: テスト対応 143/143 (100.00%)、実行確認 124/143 (86.71%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 95/143 (66.43%)、解釈保留 0 行。
-- 36 Programming language interface (PLI/VPI) overview: テスト対応 163/163 (100.00%)、実行確認 128/163 (78.53%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 46/163 (28.22%)、解釈保留 0 行。
-- 37 VPI object model diagrams: テスト対応 1753/1757 (99.77%)、実行確認 1651/1757 (93.97%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 75/1757 (4.27%)、解釈保留 4 行。
-- 38 VPI routine definitions: テスト対応 348/348 (100.00%)、実行確認 314/348 (90.23%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 155/348 (44.54%)、解釈保留 0 行。
+- 36 Programming language interface (PLI/VPI) overview: テスト対応 163/163 (100.00%)、実行確認 130/163 (79.75%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 46/163 (28.22%)、解釈保留 0 行。
+- 37 VPI object model diagrams: テスト対応 1753/1757 (99.77%)、実行確認 1658/1757 (94.37%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 75/1757 (4.27%)、解釈保留 4 行。
+- 38 VPI routine definitions: テスト対応 348/348 (100.00%)、実行確認 324/348 (93.10%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 155/348 (44.54%)、解釈保留 0 行。
 - 39 Assertion API: テスト対応 95/95 (100.00%)、実行確認 95/95 (100.00%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 2/95 (2.11%)、解釈保留 0 行。
 - 40 Code coverage control and API: テスト対応 128/128 (100.00%)、実行確認 126/128 (98.44%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 34/128 (26.56%)、解釈保留 0 行。
 - 41 Data read API: テスト対応 対象項目なし、実行確認 対象項目なし、Icarus Verilog・Verilator・SymbiYosysによる実行確認 対象項目なし、解釈保留 0 行。
@@ -476,8 +482,8 @@
 - E Optional compiler directives: テスト対応 対象項目なし、実行確認 対象項目なし、Icarus Verilog・Verilator・SymbiYosysによる実行確認 対象項目なし、解釈保留 0 行。
 - F Formal semantics of concurrent assertions: テスト対応 253/253 (100.00%)、実行確認 253/253 (100.00%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 253/253 (100.00%)、解釈保留 0 行。
 - G Std package: テスト対応 32/32 (100.00%)、実行確認 30/32 (93.75%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 20/32 (62.50%)、解釈保留 0 行。
-- H DPI C layer: テスト対応 223/223 (100.00%)、実行確認 211/223 (94.62%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 139/223 (62.33%)、解釈保留 0 行。
-- I svdpi.h: テスト対応 147/147 (100.00%)、実行確認 144/147 (97.96%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 116/147 (78.91%)、解釈保留 0 行。
+- H DPI C layer: テスト対応 223/223 (100.00%)、実行確認 212/223 (95.07%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 139/223 (62.33%)、解釈保留 0 行。
+- I svdpi.h: テスト対応 147/147 (100.00%)、実行確認 145/147 (98.64%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 116/147 (78.91%)、解釈保留 0 行。
 - J Inclusion of foreign language code: テスト対応 16/16 (100.00%)、実行確認 1/16 (6.25%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 1/16 (6.25%)、解釈保留 0 行。
 - K vpi_user.h: テスト対応 544/544 (100.00%)、実行確認 543/544 (99.82%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 542/544 (99.63%)、解釈保留 0 行。
 - L vpi_compatibility.h: テスト対応 88/88 (100.00%)、実行確認 85/88 (96.59%)、Icarus Verilog・Verilator・SymbiYosysによる実行確認 0/88 (0.00%)、解釈保留 0 行。

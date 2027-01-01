@@ -35,19 +35,18 @@
 
 ## テストの進捗
 
-38章に **23,223本** を収録しています。内訳はシミュレーション **22,951本** と形式検証 **272本** です。[収録内容](#contents)ではテスト本数を、次の表では [`main` に保存した実行記録](docs/behavior-coverage-summary.md)と照合した要求の件数を示します。
+38章に **23,223本** を収録しています。内訳は[シミュレーション22,951本と形式検証272本](#contents)です。[要求台帳](coverage/README.md)の12,332件のうち、テストの観測内容をレビューして対応付けた要求は **12,327件（99.96%）** です。
 
-| 指標 | 要求数 | 割合 |
+| 測定範囲 | 実行確認率（全環境） | うち公開3ツールでの確認率 |
 | --- | ---: | ---: |
-| テストの観測内容をレビューして対応付けた要求 | 12,327 / 12,332 | 99.96% |
-| 少なくとも1つの環境で合格を確認した要求 | 11,138 / 12,332 | 90.32% |
-| うち Icarus Verilog・Verilator・SymbiYosys のいずれかで確認した要求 | 6,810 / 12,332 | 55.22% |
+| [2026-12-30の再測定](docs/nightly-results.md#latest-verified-checkpoint) | 10,149件（82.30%） | 5,782件（46.89%） |
+| [有効な保存記録の累積](docs/behavior-coverage-summary.md) | **11,163件（90.52%）** | **6,810件（55.22%）** |
 
-出所を確認できない実行結果は集計から除外しています。ほかに合格記録がない要求は実行未確認として扱います。
+再測定では、スイート `eea292de2` の[Nightly（5シミュレータ）](https://github.com/kurochan001/kirimasim-tests/actions/runs/52703142780)と[SymbiYosys v0.68（272本すべて合格）](coverage/results/formal-recheck-20261230-sby.json)の結果を使いました。公開3ツールは Icarus Verilog、Verilator、SymbiYosys です。どちらの列も合格を確認した要求を重複なく数え、出所を確認できない結果は除外しています。
 
-割合は[要求台帳](coverage/README.md)を分母とした暫定値です。残り5件は、[同名セルの扱い1件](docs/portable-fixtures-20261216.md#bindings)と[program とインターフェースのVPI上の関係4件](docs/vpi-program-interface-port-interpretation.md#program-interface-port-ownership)です。いずれも解釈保留のまま分母に含めています。規格との照合はAIが行っており、[人による独立レビュー](docs/review-sample.md)は未実施です。
+割合は全12,332件を分母とする暫定値です。解釈を保留している[同名セルの扱い1件](docs/portable-fixtures-20261216.md#bindings)と[program とインターフェースのVPI上の関係4件](docs/vpi-program-interface-port-interpretation.md#program-interface-port-ownership)も含めています。規格との照合はAIが行い、[人による独立レビュー](docs/review-sample.md)は未実施です。
 
-下の図は[公開済みの最新Nightly](https://github.com/kurochan001/kirimasim-tests/blob/results/README.ja.md)の実行結果です。その回に使ったスイートのコミットとテスト本数を図で確認してから、`main` の集計と比較してください。
+下の図は[公開済みの最新Nightly](https://github.com/kurochan001/kirimasim-tests/blob/results/README.ja.md)のシミュレーション結果です。形式検証と過去の実行は含みません。
 
 [![Nightlyの要求カバレッジ、5シミュレータの結果と規格適合テスト一致率](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/suite-progress.ja.svg)](https://github.com/kurochan001/kirimasim-tests/blob/results/README.ja.md)
 
@@ -87,7 +86,9 @@ python3 tools/run_icarus.py tests/ch10/test_declaration_initialization_is_not_dr
 
 ## 収録内容
 
-`:oracle:` の列は、期待結果を確認した固定版ごとの本数です。両方で確認済みの場合は Icarus に1回だけ数えます。**「規格のみ」8,936本** は固定版シミュレータの記録がないテストで、形式検証専用の272本も含みます。ほかの環境で確認済みのものもあります。
+`:oracle:` の列は、期待結果を確認した固定版ごとの本数です。両方で確認済みの場合は Icarus に1回だけ数えます。**「規格のみ」8,936本** には、形式検証専用272本と、`:oracle:` に固定版の記載がないシミュレーション8,664本が含まれます。
+
+[12月30日のNightly](docs/nightly-results.md#latest-verified-checkpoint)では、この8,664本のうち **8,599本** が少なくとも1つの開発版で一致しました。開発版での一致は固定版の確認数に含めていません。
 
 <details>
 <summary>章別・固定版別の収録本数を表示</summary>
@@ -158,7 +159,7 @@ python3 tools/run_icarus.py tests/ch10/test_declaration_initialization_is_not_dr
 
 ### 機能間クロス検証
 
-[章間マトリクス](docs/chapter-cross-matrix.md)では、**197通りの章の組み合わせ** を扱います。集計元の [kirimasim `b6266ce0efea` の保存実行](coverage/interaction-results/full-20261230-kirimasim-b6266ce0.json)では、**115モデルの選択テスト4,583本すべてが一致**しました。[選択計画](coverage/interaction-summary/plan.json)は2因子の組み合わせに、重点的に調べる高次の組み合わせと境界条件を加えています。1モデルが複数のセルに載る場合があります。
+[章間マトリクス](docs/chapter-cross-matrix.md)では、**197通りの章の組み合わせ** を扱います。12月30日のNightlyでは、[kirimasim `117423ec16d3`](coverage/results/nightly-52703142780-kirimasim.json) で**115モデルの選択テスト4,583本すべてが一致**しました。[選択計画](coverage/interaction-summary/plan.json)は2因子の組み合わせに、重点的に調べる高次の組み合わせと境界条件を加えています。1モデルが複数のセルに載る場合があります。
 
 [モデルの設計](docs/interaction-verification.md) · [実行結果](docs/interaction-coverage.md) · [モデルのない章対](docs/chapter-cross-triage.md) · [モデルの追加手順](docs/interaction-verification-method.md)
 
@@ -300,10 +301,10 @@ python3 tools/run_xezim.py --xezim /path/to/xezim --include /path/to/xezim/inclu
 ### SymbiYosys
 
 ```sh
-python3 tools/run_sby.py --json out/formal.json
+python3 tools/run_sby.py --timeout 300 --json out/formal.json
 ```
 
-`:type: formal` のテストだけを実行します。シミュレーションのランナーはこの種別を除外します。[設定と実行条件](docs/suite-reference.ja.md#symbiyosys)
+`:type: formal` のテストだけを実行します。全件測定では各ジョブの制限時間を300秒にします。シミュレーションのランナーはこの種別を除外します。[設定と実行条件](docs/suite-reference.ja.md#symbiyosys)
 
 <a id="other-simulators"></a>
 

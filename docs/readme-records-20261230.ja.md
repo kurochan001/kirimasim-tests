@@ -2,15 +2,15 @@
 
 [English](readme-records-20261230.md) · [README](../README.ja.md) · [資料一覧](README.ja.md)
 
-移管前の[README](https://github.com/kurochan001/kirimasim-tests/blob/0adf0549b9af596b8d394f77253c6059410346a5/README.ja.md)と章間表の解説に掲載していた記録です。対応状況と数値は各実行時点のものです。[現在の収録内容](../README.ja.md#contents)・[章間表](chapter-cross-matrix.md)・[変更履歴](history.ja.md)と併せて参照してください。
+以前のREADMEと章間表から移した記録です。各実行当時のテストとツールを対象にしています。[現在の収録内容](../README.ja.md#contents)・[章間表](chapter-cross-matrix.md)・[変更履歴](history.ja.md)と併せて参照してください。
 
 ## 12月17日のNightlyを使った読み方
 
-**進捗図の読み方**　上段には収録本数と要求カバレッジ、中央と下段にはテストの一致率を示します。[2026-12-17 の図](diagrams/suite-progress.ja.svg)で見ると、次のように分母が異なります。
+スイート `08796c26` の[12月17日の記録](https://github.com/kurochan001/kirimasim-tests/blob/eeeebea848e7eb76152bf6e62c70dc16bf516f22/behavior-history/2026-12-17.json)を使い、要求数とテスト本数の数え方を示します。出所を確認できない結果は集計から除外しました。
 
-- **要求カバレッジ**は、台帳の12,332件中、テストを対応付けた要求が12,327件（99.96%）、この回に少なくとも1つの環境で確認できた要求が10,004件（81.12%）です。複数の保存実行を使う[集計](behavior-coverage-summary.md)とは証拠の範囲が異なります。
+- **要求カバレッジ**　台帳の12,332件のうち、テストを対応付けた要求は12,327件（99.96%）です。この回の5シミュレータで確認した要求は7,406件（60.06%）です。[累積値](behavior-coverage-summary.md)にはほかの実行も含みます。
 - **シミュレーション結果**は、収録23,135本からformal専用272本を除いた22,863本が対象です。kirimasim `00e538d1` は19,174本が一致、10本が不一致、1本が既知の差異、3,678本が未対応でした。
-- **規格適合テスト一致率**は、解釈保留の2本と他ツール専用の期待値しかないテストを除き、独立したVPIプローブ2本を加えます。kirimasimは19,174 / 22,862本です。[この回の結果と内訳](https://github.com/kurochan001/kirimasim-tests/blob/d70e16d4bd08727667e824d031750d21d0b2a387/README.ja.md)
+- **規格適合テスト一致率**は、解釈保留の2本と他ツール専用の期待値しかないテストを除き、独立したVPIプローブ2本を加えます。kirimasimは19,174 / 22,862本です。[シミュレータ別の履歴](https://github.com/kurochan001/kirimasim-tests/blob/eeeebea848e7eb76152bf6e62c70dc16bf516f22/history.json)
 
 <a id="interaction-comparison"></a>
 

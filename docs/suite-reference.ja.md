@@ -483,12 +483,13 @@ Xezimを根拠に記録した期待出力はなく、formal以外の全テスト
 [BMC・証明・coverのPASSと予定したFAILの違い](faq.md#q21-do-bmc-and-pdr-pass-mean-the-same-thing)を確認してから、モデル名と検証範囲を選んでください。
 
 ```sh
-python3 tools/run_sby.py --sby "$SBY_BIN" --json /tmp/sby.json
+python3 tools/run_sby.py --sby "$SBY_BIN" --timeout 300 --json /tmp/sby.json
 ```
 
 Python 3.12以上と、動作するSymbiYosys・Yosys・ソルバーの環境が必要です。
 ケースは逐次実行します。`--no-prove`はPDR証明を省略する指定で、BMCに加え、
-登録されたcoverと意図的な誤りの検出も実行します。`--timeout N`は各フォーマルジョブへ渡す制限時間です。
+登録されたcoverと意図的な誤りの検出も実行します。`--timeout N`は各ジョブの制限時間（秒）です。
+既定の30秒では時間切れになるケースがあるため、全件測定では300秒を指定します。
 [ランナーの選択規則](runner-selection-20261028.md)と
 [フォーマル検証のガイド](sva-reference-formal-verification.md)も参照してください。
 

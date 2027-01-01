@@ -57,8 +57,8 @@ TEXT = {
         "pass": "保存済みの結果でpass", "requirements": "要求（対応済み／行数）",
         "illegal_forms": "規格が定める不正な形", "none": "なし。", "test": "テスト", "kind": "種類",
         "oracle": "`:oracle:`", "results": "保存済みの結果",
-        "legend": ("保存済みの結果：I Icarus Verilog 13.0、V Verilator、K kirimasim、L Lyra、X Xezim。"
-                   "テストの今の入力と同じ入力で保存された結果のどれかがpassならp、なければ-。"
+        "legend": ("保存記録の列は I（Icarus Verilog）、V（Verilator）、K（kirimasim）、L（Lyra）、X（Xezim）です。"
+                   "固定版と開発版のうち、現在の入力とランナーで合格した記録があれば p、なければ - を表示します。"
                    "規格違反のテストでは、未対応の構文による拒否もpassに見えることがあります。"),
         "source_dvcon": "DVConの18項目", "source_instruction": "追加の3項目", "listed": "一覧の出典",
         "kind_legal": "正常系", "kind_illegal": "規格違反",
@@ -79,8 +79,9 @@ TEXT = {
         "spec": "Standard only", "pass": "Pass in a saved result",
         "requirements": "Requirements (mapped / rows)", "illegal_forms": "Illegal forms the standard defines",
         "none": "None.", "test": "Test", "kind": "Kind", "oracle": "`:oracle:`", "results": "Saved results",
-        "legend": ("Saved results: I Icarus Verilog 13.0, V Verilator, K kirimasim, L Lyra, X Xezim. p when a "
-                   "result saved for the current input of the test passes, - otherwise. For an illegal design "
+        "legend": ("The saved results cover I (Icarus Verilog), V (Verilator), K (kirimasim), L (Lyra) and X (Xezim). "
+                   "A p marks a pass on a release or development build with matching inputs and runner. "
+                   "A dash means no such pass was recorded. For an illegal design "
                    "a rejection caused by unsupported syntax can also look like a pass."),
         "source_dvcon": "the 18 DVCon items", "source_instruction": "the three added items",
         "listed": "Listed in", "kind_legal": "legal", "kind_illegal": "illegal",

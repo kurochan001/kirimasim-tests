@@ -35,19 +35,18 @@ This suite checks the simulation semantics of **IEEE 1800-2023 SystemVerilog**. 
 
 ## Test progress
 
-**23,223 tests** across 38 chapters include **22,951 simulation tests** and **272 formal tests**. The [inventory](#contents) counts files in this checkout. The following table counts requirements using [evidence saved on `main`](docs/behavior-coverage-summary.en.md).
+The suite has **23,223 tests** across 38 chapters, including [22,951 simulation tests and 272 formal tests](#contents). Reviewed test observations cover **12,327 of 12,332 requirements (99.96%)** in the [ledger](coverage/README.en.md).
 
-| Measure | Requirements | Share |
+| Evidence | Confirmed in any environment | Confirmed with the three public tools |
 | --- | ---: | ---: |
-| Linked to reviewed test observations | 12,327 / 12,332 | 99.96% |
-| Confirmed by a passing run in at least one environment | 11,138 / 12,332 | 90.32% |
-| Confirmed with Icarus Verilog, Verilator or SymbiYosys | 6,810 / 12,332 | 55.22% |
+| [December 30, 2026 rerun](docs/nightly-results.en.md#latest-verified-checkpoint) | 10,149 (82.30%) | 5,782 (46.89%) |
+| [Cumulative qualifying runs](docs/behavior-coverage-summary.en.md) | **11,163 (90.52%)** | **6,810 (55.22%)** |
 
-The totals exclude results whose provenance could not be verified. A requirement without another qualifying pass remains unconfirmed.
+The rerun combines [five simulators in Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/52703142780) with [SymbiYosys v0.68](coverage/results/formal-recheck-20261230-sby.json) on suite `eea292de2`. All 272 formal tests passed. The three public tools are Icarus Verilog, Verilator and SymbiYosys. A requirement counts once per column. Both columns exclude results of uncertain provenance.
 
-The last row is a subset of the preceding row. The provisional percentages use the full [requirement ledger](coverage/README.en.md). Five requirements await interpretation, one on [same-named cells](docs/portable-fixtures-20261216.en.md#bindings) and four on [VPI relations between programs and interfaces](docs/vpi-program-interface-port-interpretation.en.md#program-interface-port-ownership). An AI model checked the tests against the standard. [Independent human review](docs/review-sample.en.md) is still pending.
+These provisional percentages use all 12,332 requirements. Five await interpretation, one on [same-named cells](docs/portable-fixtures-20261216.en.md#bindings) and four on [VPI relations between programs and interfaces](docs/vpi-program-interface-port-interpretation.en.md#program-interface-port-ownership). An AI model checked the tests against the standard. [Independent human review](docs/review-sample.en.md) is still pending.
 
-The [latest published Nightly](https://github.com/kurochan001/kirimasim-tests/tree/results#readme) below uses its own suite commit and only that run’s results. Check the revision and test count on the chart before comparing with `main`.
+The chart shows simulation results from the [latest published Nightly](https://github.com/kurochan001/kirimasim-tests/tree/results#readme). It excludes formal tests and earlier runs.
 
 [![Nightly requirement coverage, five simulator results and normative test match rates](https://raw.githubusercontent.com/kurochan001/kirimasim-tests/results/charts/suite-progress.en.svg)](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)
 
@@ -87,7 +86,9 @@ To change a test or a document, follow [changing the suite](docs/changing-the-su
 
 ## Contents
 
-The `:oracle:` columns show which pinned release confirmed the expected result. When both match, the test counts once under Icarus. **Standard only** means no pinned simulator is recorded. The 8,936 include the 272 formal tests. Other simulator runs may still provide evidence.
+The `:oracle:` columns show which pinned release confirmed the expected result. When both match, the test counts once under Icarus. The **8,936 standard-only tests** include 272 formal tests and 8,664 simulation tests with no pinned release in `:oracle:`.
+
+In the [December 30 Nightly](docs/nightly-results.en.md#latest-verified-checkpoint), **8,599 of those 8,664** simulation tests matched on at least one development build. Matches on development builds do not count towards the pinned release totals.
 
 <details>
 <summary>Inventory by chapter and fixed release</summary>
@@ -158,7 +159,7 @@ The suite has **23223 tests** in 38 chapters. 15289 of them are generated. The [
 
 ### Feature interactions
 
-The [chapter matrices](docs/chapter-cross-matrix.en.md) cover **197 chapter pairs**. In the [saved kirimasim run](coverage/interaction-results/full-20261230-kirimasim-b6266ce0.json) on `b6266ce0efea`, **4,583 of 4,583 selected tests passed across all 115 models**. The [selection](coverage/interaction-summary/plan.json) covers pairs, selected higher-order combinations and boundaries. One model can contribute to several cells.
+The [chapter matrices](docs/chapter-cross-matrix.en.md) cover **197 chapter pairs**. In the December 30 Nightly, [kirimasim `117423ec16d3`](coverage/results/nightly-52703142780-kirimasim.json) matched **all 4,583 selected tests across 115 models**. The [selection](coverage/interaction-summary/plan.json) covers pairs, selected higher-order combinations and boundaries. One model can contribute to several cells.
 
 [Model design](docs/interaction-verification.en.md) · [Execution evidence](docs/interaction-coverage.en.md) · [Pairs without a model](docs/chapter-cross-triage.en.md) · [How to extend the models](docs/interaction-verification-method.en.md)
 
@@ -300,10 +301,10 @@ Use matching headers and executable from the same build. [Options and setup](doc
 ### SymbiYosys
 
 ```sh
-python3 tools/run_sby.py --json out/formal.json
+python3 tools/run_sby.py --timeout 300 --json out/formal.json
 ```
 
-Only `:type: formal` tests run here. The simulation runners exclude them. [Options and setup](docs/suite-reference.md#symbiyosys)
+Only `:type: formal` tests run here. Use a 300-second limit per job for a full run. The simulation runners exclude these tests. [Options and setup](docs/suite-reference.md#symbiyosys)
 
 <a id="他のシミュレータ"></a>
 

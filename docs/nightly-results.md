@@ -21,19 +21,28 @@
 
 ![Nightlyはmainで実行する。シミュレータ別のジョブと、Lyraのビルド・4分割テスト・統合から得られた結果JSONを公開ジョブが集約する。](diagrams/nightly-flow.ja.svg)
 
+[2026-12-30のNightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/52703142780)では、スイート `eea292de2` のシミュレーション22,951本を Icarus Verilog、Verilator、kirimasim、Lyra、Xezim で測定しました。[この回の進捗図](diagrams/suite-progress.ja.svg)で各ビルドと判定の内訳を確認できます。
+
 | この回の指標 | 結果 | 数え方 |
 | --- | ---: | --- |
-| kirimasim `47050bf6049c` の一致数 | 22,817 / 22,949 | ほかに不一致60本、既知の差異1本、未対応71本 |
-| kirimasim の規格適合テスト一致数 | 22,819 / 22,948 | 解釈保留2本を独立プローブ2本と入れ替え、他ツール専用の1本を除外 |
-| [実行で確認できた要求](https://github.com/kurochan001/kirimasim-tests/blob/results/behavior-coverage-summary.md) | 9,849 / 12,332 (79.87%) | 公開対象の実行記録だけを使い、要求ごとに重複を除きます。 |
+| [kirimasim `117423ec16d3` の一致数](https://github.com/kurochan001/kirimasim-tests/blob/222491b62562335dae6ca0c67dba367bca989af1/latest/kirimasim.json) | 22,850 / 22,951 | ほかに不一致33本、既知の差異1本、未対応67本 |
+| kirimasim の規格適合テスト一致数 | 22,852 / 22,950 | 解釈保留2本を独立プローブ2本と入れ替え、他ツール専用の1本を除外 |
+| [Nightlyで確認した要求](https://github.com/kurochan001/kirimasim-tests/blob/222491b62562335dae6ca0c67dba367bca989af1/behavior-coverage-summary.md) | 9,856 / 12,332（79.92%） | 5シミュレータで重複を除いて集計。うち Icarus Verilog または Verilator で5,489件 |
+| [形式検証](../coverage/results/formal-recheck-20261230-sby.json)も含めて確認した要求 | 10,149 / 12,332（82.30%） | 別に実行した SymbiYosys v0.68 の272本がすべて合格し、さらに293件を確認 |
 
-集計対象は Icarus Verilog、Verilator、kirimasim、Lyra、Xezim です。出所を確認できない結果は過去の集計からも除外しました。
+[READMEの「2026-12-30の再測定」](../README.ja.md#test-progress)は、この回と形式検証を合わせた値です。[累積値](behavior-coverage-summary.md)には、入力とランナーが現在も一致する固定版での実行や個別の検査も含みます。出所を確認できない結果は過去の集計からも除外しました。
 
-[現行の収録内容](../README.ja.md#contents)や[mainの保存実行の集計](behavior-coverage-summary.md)とは、対象のテストと実行範囲が違います。比較するときはスイートのコミットを確認してください。
+リポジトリのルートで次のコマンドを実行すると、保存した6ファイルから同じ数値を再現できます。
+
+```sh
+python3 tools/behavior_coverage.py --require-source-reviewed \
+  --results coverage/results/nightly-52703142780-*.json coverage/results/formal-recheck-20261230-sby.json \
+  --output out/requirements.md --summary-output out/summary.md --summary-json out/summary.json
+```
 
 ### 過去の公開実行と実行環境の変更
 
-Xezimは[2026-12-12（UTC）の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846)から公開履歴に含まれています。[2026-12-17の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230)では、スイート `08796c26` の23,135本からformal専用272本を除く22,863本について、5シミュレータの結果を公開しました。[この回の進捗図](diagrams/suite-progress.ja.svg)で各ビルドと集計の違いを確認できます。
+Xezimは[2026-12-12（UTC）の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846)から公開履歴に含まれています。[2026-12-17の実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230)では、スイート `08796c26` の23,135本からformal専用272本を除く22,863本について、5シミュレータの結果を公開しました。[当時のテストと要求の数え方](readme-records-20261230.ja.md)を別冊にまとめました。
 最新の実行の結果は[`results`ブランチのレポート](https://github.com/kurochan001/kirimasim-tests/tree/results#readme)にあります。
 
 最初に検証した4分割の実行はsuite `03b2e107`を使用し、全11ジョブが成功して結果を公開しました。Lyraはシミュレーション16,004本を収録し、テストステップの最長は91.8分でした。統合結果は13,384 pass、1,735 unsupported、885 failの判定を保持しました。担当テスト、入力とランナーの指紋、共通のビルドと設定、各テストの判定と理由を照合しました。[Nightly 44631823505](https://github.com/kurochan001/kirimasim-tests/actions/runs/44631823505) · [検証記録](../coverage/qualification/lyra-nightly-shards-20261120.json)

@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 55.22%、全環境での実行確認 90.32%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 55.22%、全環境での実行確認 90.52%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
 
 
 **要求カバレッジ（テスト設計）: 未確定（資料確認済み。解釈保留と要求の重複整理が残る）。** 規格要求の実行確認率: 未確定。 節の引用やテスト本数を、全動作の網羅率に換算しません。
@@ -17,7 +17,7 @@
 - 解釈保留: 2 論点、2 節、5 登録行。保留を完了・テスト対応済みに数えません。
 - 規定部分の解釈保留なし: 1701/1703 見出し (99.88%)。資料確認率・動作網羅率とは別です。
 - 登録済み動作に対する要求カバレッジ（テスト設計）: 12327/12332 (99.96%)。
-- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11138/12332 (90.32%)。
+- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11163/12332 (90.52%)。
 - 登録済みだがテスト未対応: 5 動作。
 
 登録済み動作だけの割合は規格全体の割合ではありません。親節の導入本文も独立した 調査対象です。図・表・構文・例外・エラー・他節参照を調べ、要求を分解して初めて その見出しを完了にできます。ツール依存・未実装は自動的な除外理由になりません。
@@ -99,6 +99,7 @@
 - `focused-gaps-include-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:53:13.912632+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `formal-20261027-sby.json`: `unknown SBY version` / `2026-10-27T13:59:10.011684+00:00` / 290/12332 動作確認、古い入力との対応 0 件。
 - `formal-recheck-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:37:56.416046+00:00` / 289/12332 動作確認、古い入力との対応 0 件。
+- `formal-recheck-20261230-sby.json`: `SBY v0.68` / `2026-12-30T07:37:13.620653+00:00` / 293/12332 動作確認、古い入力との対応 0 件。
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -251,6 +252,11 @@
 - `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 動作確認、古い入力との対応 5 件。
 - `nightly-52649079950-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T01:14:32.377326+00:00` / 2824/12332 動作確認、古い入力との対応 46 件。
 - `nightly-52649079950-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T01:47:02.063064+00:00` / 3932/12332 動作確認、古い入力との対応 46 件。
+- `nightly-52703142780-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T07:31:52.584408+00:00` / 2830/12332 動作確認、古い入力との対応 0 件。
+- `nightly-52703142780-kirimasim.json`: `kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0` / `2026-12-30T08:17:24.342482+00:00` / 9772/12332 動作確認、古い入力との対応 0 件。
+- `nightly-52703142780-lyra.json`: `Lyra (commit 388adebdc273)` / `2026-12-30T07:46:54.142003+00:00` / 4827/12332 動作確認、古い入力との対応 0 件。
+- `nightly-52703142780-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T08:04:50.958820+00:00` / 3935/12332 動作確認、古い入力との対応 0 件。
+- `nightly-52703142780-xezim.json`: `xezim version 0.11.8 (commit 51ef873639f4)` / `2026-12-30T07:49:53.049119+00:00` / 5084/12332 動作確認、古い入力との対応 0 件。
 - `null-instance-access-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:28.202942+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `optional-lexical-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:42:53.252911+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-2-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T22:25:00.780016+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
@@ -27461,7 +27467,7 @@ unpacked連結は、その項目が自己決定型を必要とするため、他
 
 ### SV2023-10.11-EXTRACT-ELABORATION-ALIAS
 
-`10.11` / `normal` / テスト対応あり・実行未確認
+`10.11` / `normal` / 実行確認あり
 
 また、エリアシングは、処理時に起こり、無効化できず、他の命令の構文挙動を変えない。
 
@@ -46953,7 +46959,7 @@ unpacked構造は、そのランダム成分を同時に解くことによりラ
 
 ### SV2023-18.4.1-EXTRACT-REAL-UNIFORM
 
-`18.4.1` / `normal` / テスト対応あり・実行未確認
+`18.4.1` / `normal` / 実行確認あり
 
 実数値のランダム性は、許容範囲内で均一に分布する。
 
@@ -47493,7 +47499,7 @@ randc 変数に対しては適用されません。
 
 ### SV2023-18.5.3-EXTRACT-REAL-SINGLE-WEIGHT
 
-`18.5.3` / `normal` / テスト対応あり・実行未確認
+`18.5.3` / `normal` / 実行確認あり
 
 単一の実数値には:=を使用でき、分布には実数／整数型の項目と実数の許容範囲を混在させられる。
 
@@ -50900,7 +50906,7 @@ covergroup_expression の中で呼び出す関数は、output、inout、また�
 
 ### SV2023-19.5-EXTRACT-GROUP-FUNCTION-CONST-REF
 
-`19.5` / `normal` / テスト対応あり・実行未確認
+`19.5` / `normal` / 実行確認あり
 
 ref の仮引数がすべて const ref である関数は、 covergroup_expression の中で呼び出せる。
 
@@ -90304,7 +90310,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.11-EXTRACT-ROUTINE-52
 
-`36.11` / `normal` / テスト対応あり・実行未確認
+`36.11` / `normal` / 実行確認あり
 
 表36-1〜36-9は、vpi_put_dataに、アプリケーションが確保したデータの保存を割り当てる。引数、返し値、制約は Clause 38 に従います。
 
@@ -90316,7 +90322,7 @@ VPI はソース式を暴露します。複数オペランド式のハンドル�
 
 ### SV2023-36.11-EXTRACT-ROUTINE-53
 
-`36.11` / `normal` / テスト対応あり・実行未確認
+`36.11` / `normal` / 実行確認あり
 
 表36-1〜36-9は、vpi_get_dataに、アプリケーションが確保して保存したデータの取得を割り当てる。引数、返し値、制約は Clause 38 に従います。
 
@@ -96056,7 +96062,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-003
 
-`37.15` / `normal` / テスト対応あり・実行未確認
+`37.15` / `normal` / 実行確認あり
 
 37.15は、reference objectからportsへの1対多の関係を、37.3で導かれるタグなしのアクセス型(ports)で定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -96080,7 +96086,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-005
 
-`37.15` / `normal` / テスト対応あり・実行未確認
+`37.15` / `normal` / 実行確認あり
 
 37.15は、reference objectからinstanceへの1対1の関係を、37.3で導かれるタグなしのアクセス型(instance)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -96092,7 +96098,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-006
 
-`37.15` / `normal` / テスト対応あり・実行未確認
+`37.15` / `normal` / 実行確認あり
 
 37.15は、reference objectからtask/functionへの1対1の関係を、37.3で導かれるタグなしのアクセス型(task/function)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -96104,7 +96110,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-007
 
-`37.15` / `normal` / テスト対応あり・実行未確認
+`37.15` / `normal` / 実行確認あり
 
 37.15は、reference objectからtypespecへの1対1の関係を、37.3で導かれるタグなしのアクセス型(typespec)で定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -96152,7 +96158,7 @@ reference objectは、vpiNameを文字列として持つ(参照のローカル�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-011
 
-`37.15` / `normal` / テスト対応あり・実行未確認
+`37.15` / `normal` / 実行確認あり
 
 reference objectは、vpiFullNameを文字列として持つ(参照の完全な名前)。37.3.1 の下の適切なプロパティルーチンでアクセスします。
 
@@ -96188,7 +96194,7 @@ reference objectは、vpiDefNameを文字列として持つ(参照する定義�
 
 ### SV2023-37.15-EXTRACT-REF-ACQUISITION
 
-`37.15` / `normal` / テスト対応あり・実行未確認
+`37.15` / `normal` / 実行確認あり
 
 参照オブジェクトは、ポート接続、それらを用いた式、またはインスタンス／サブルートニンIO宣言を通して得られる。
 
@@ -96236,7 +96242,7 @@ vpiDefNameはインタフェースの定義名またはmodポートの名前を�
 
 ### SV2023-37.15-EXTRACT-REF-GENERIC
 
-`37.15` / `normal` / テスト対応あり・実行未確認
+`37.15` / `normal` / 実行確認あり
 
 vpiGeneric vpiUndefined は一般的なインタフェース参照に対してtrueであり、非一般的なインタフェース参照にはfalseであり、その他のすべての参照種類に対してtrueとなる。
 
@@ -112963,7 +112969,7 @@ vpi_get_cb_info（vpiHandleobj、p_cb_data cb_data_p）はvoidを返し、シミ
 
 ### SV2023-38.9-EXTRACT-GET-DATA-CALLBACK-SCOPE
 
-`38.9` / `normal` / テスト対応あり・実行未確認
+`38.9` / `normal` / 実行確認あり
 
 get_data を呼び出すのは cbStartOfRestart / cbEndOfRestart ルーチンのみです;これらのルーチンは、 vpiSaveRestartLocationからvpi_get_strまでのセーブパスをクエリすることができます。
 
@@ -112977,7 +112983,7 @@ get_data を呼び出すのは cbStartOfRestart / cbEndOfRestart ルーチンの
 
 ### SV2023-38.9-EXTRACT-GET-DATA-FAILURE
 
-`38.9` / `boundary` / テスト対応あり・実行未確認
+`38.9` / `boundary` / 実行確認あり
 
 失敗した場合は 0 を返します。保存データを超えて読み込むと警告が出て、残りのバイトをコピーし、残りのバイットをゼロにして、実際の保存されたbyteカウントのみを返します。読み込みは保存されたバイトより少ないバイトを読み込むことを許可します。
 
@@ -112989,7 +112995,7 @@ get_data を呼び出すのは cbStartOfRestart / cbEndOfRestart ルーチンの
 
 ### SV2023-38.9-EXTRACT-GET-DATA-ID-TRANSPORT
 
-`38.9` / `normal` / テスト対応あり・実行未確認
+`38.9` / `normal` / 実行確認あり
 
 ID user_data を通すことを推奨します。
 
@@ -113001,7 +113007,7 @@ ID user_data を通すことを推奨します。
 
 ### SV2023-38.9-EXTRACT-GET-DATA-SEQUENTIAL
 
-`38.9` / `normal` / テスト対応あり・実行未確認
+`38.9` / `normal` / 実行確認あり
 
 保存されたストリームから numOfBytes を読み込み、それを ID に変換します。読み出しは最初の put_data 書き込みから始まり、 次の読み出しは前の読み出しが終わった場所から再開します。アプリケーション側で、格納先に十分な記憶領域を割り当てなければならない。
 
@@ -113013,7 +113019,7 @@ ID user_data を通すことを推奨します。
 
 ### SV2023-38.9-EXTRACT-GET-DATA-SIGNATURE
 
-`38.9` / `normal` / テスト対応あり・実行未確認
+`38.9` / `normal` / 実行確認あり
 
 vpi_get_data（PLI_INT32 id、PLI_BYTE8*dataLoc , PLI_INT32 numOfBytes）は、アプリケーション割り当てメモリに保存／再起動データを検索し、検索した実際のバイトを返す。id は vpi_get (vpiSaveRestartID, NULL) から来ます。
 
@@ -114475,7 +114481,7 @@ vpi_printf (PLI_BYTE8 * 形式,...) は PLI_INT32 の印刷文字数を返しま
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-COUNT
 
-`38.31` / `normal` / テスト対応あり・実行未確認
+`38.31` / `normal` / 実行確認あり
 
 numOfBytes はゼロより大きくなければなりません。dataLoc からそのバイトを保存し、エラーが検出された場合はゼロを返します。
 
@@ -114488,7 +114494,7 @@ numOfBytes はゼロより大きくなければなりません。dataLoc から�
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-ORDER
 
-`38.31` / `normal` / テスト対応あり・実行未確認
+`38.31` / `normal` / 実行確認あり
 
 ID のセーブ毎の書き込み数を制限せず、異なる ID 間で書き込みの順序を交互にする。
 
@@ -114500,7 +114506,7 @@ ID のセーブ毎の書き込み数を制限せず、異なる ID 間で書き�
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-PHASE
 
-`38.31` / `normal` / テスト対応あり・実行未確認
+`38.31` / `normal` / 実行確認あり
 
 put_data は cbStartOfSave / cbEndOfSave のコールバックのみで実行できます;これらのコールバックは vpiSaveRestartLocation を get_str でクエリするかもしれません。
 
@@ -114514,7 +114520,7 @@ put_data は cbStartOfSave / cbEndOfSave のコールバックのみで実行で
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-SIGNATURE
 
-`38.31` / `normal` / テスト対応あり・実行未確認
+`38.31` / `normal` / 実行確認あり
 
 vpi_put_data ( PLI_INT32 id, PLI_BYTE8 * dataLoc , PLI_INT32 numOfBytes ) は実際に書かれた byte 個を返します。id は vpi_get (vpiSaveRestartID, NULL) から来ます。
 
@@ -114526,7 +114532,7 @@ vpi_put_data ( PLI_INT32 id, PLI_BYTE8 * dataLoc , PLI_INT32 numOfBytes ) は実
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-STREAM
 
-`38.31` / `normal` / テスト対応あり・実行未確認
+`38.31` / `normal` / 実行確認あり
 
 次のように同じID書き込みを連続的に保存します。 get_data は byte のストリームを異なるチャンクサイズで検索できます。
 
@@ -137422,7 +137428,7 @@ VPI_VECVALガード下では、s_vpi_vecvalはuint32_taval、次いでuint32_tbv
 
 ### SV2023-H.10.1.2-EXTRACT-MASK
 
-`H.10.1.2` / `normal` / テスト対応あり・実行未確認
+`H.10.1.2` / `normal` / 実行確認あり
 
 SV_MASK（N）は（-1左シフトN）のビット補数を用い、ヘッダの符号シフトマクロ式を保持する。
 
@@ -140223,7 +140229,7 @@ VPI_VECVAL人の警備員が構造t_vpi_vecvalに uint32_t人のアバル、bval
 
 ### SV2023-I.3-EXTRACT-MASK
 
-`I.3` / `normal` / テスト対応あり・実行未確認
+`I.3` / `normal` / 実行確認あり
 
 SV_MASK（-1 \<\<N）の補数である。未使用の packed ビットは未決定です。
 

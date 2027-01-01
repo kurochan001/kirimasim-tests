@@ -559,13 +559,14 @@ The reports exclude runs whose provenance cannot be verified.
 Check [bounded, proof and cover PASS versus expected FAIL](faq.en.md#q21-do-bmc-and-pdr-pass-mean-the-same-thing) before selecting a model and verification scope.
 
 ```sh
-python3 tools/run_sby.py --sby "$SBY_BIN" --json /tmp/sby.json
+python3 tools/run_sby.py --sby "$SBY_BIN" --timeout 300 --json /tmp/sby.json
 ```
 
 This runner needs Python 3.12 or later and a working SymbiYosys/Yosys/solver
 environment. It runs cases sequentially. `--no-prove` omits PDR proofs;
 BMC, registered cover jobs and deliberate-error checks still run.
-`--timeout N` is passed as the timeout for each formal job. See the
+`--timeout N` sets the time limit in seconds for each formal job. Use 300 seconds
+for a full run because some cases exceed the 30-second default. See the
 [runner selection record](runner-selection-20261028.en.md) and
 [formal verification guide](sva-reference-formal-verification.en.md).
 

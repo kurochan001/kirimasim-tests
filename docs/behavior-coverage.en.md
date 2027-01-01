@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 55.22%, and execution coverage across all environments is 90.32%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 55.22%, and execution coverage across all environments is 90.52%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11138/12332 ( 90.32% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11163/12332 ( 90.52% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -99,6 +99,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `focused-gaps-include-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T12:53:13.912632+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `formal-20261027-sby.json`: `unknown SBY version` / `2026-10-27T13:59:10.011684+00:00` / 290/12332 execution checked; 0 entries refer to older inputs.
 - `formal-recheck-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:37:56.416046+00:00` / 289/12332 execution checked; 0 entries refer to older inputs.
+- `formal-recheck-20261230-sby.json`: `SBY v0.68` / `2026-12-30T07:37:13.620653+00:00` / 293/12332 execution checked; 0 entries refer to older inputs.
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -251,6 +252,11 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
 - `nightly-52649079950-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T01:14:32.377326+00:00` / 2824/12332 execution checked; 46 entries refer to older inputs.
 - `nightly-52649079950-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T01:47:02.063064+00:00` / 3932/12332 execution checked; 46 entries refer to older inputs.
+- `nightly-52703142780-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T07:31:52.584408+00:00` / 2830/12332 execution checked; 0 entries refer to older inputs.
+- `nightly-52703142780-kirimasim.json`: `kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0` / `2026-12-30T08:17:24.342482+00:00` / 9772/12332 execution checked; 0 entries refer to older inputs.
+- `nightly-52703142780-lyra.json`: `Lyra (commit 388adebdc273)` / `2026-12-30T07:46:54.142003+00:00` / 4827/12332 execution checked; 0 entries refer to older inputs.
+- `nightly-52703142780-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T08:04:50.958820+00:00` / 3935/12332 execution checked; 0 entries refer to older inputs.
+- `nightly-52703142780-xezim.json`: `xezim version 0.11.8 (commit 51ef873639f4)` / `2026-12-30T07:49:53.049119+00:00` / 5084/12332 execution checked; 0 entries refer to older inputs.
 - `null-instance-access-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:28.202942+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `optional-lexical-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:42:53.252911+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `oracle-tokens-2-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T22:25:00.780016+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
@@ -27461,7 +27467,7 @@ Normative role: `mandatory`.
 
 ### SV2023-10.11-EXTRACT-ELABORATION-ALIAS
 
-`10.11` / `normal` / Test mapped; execution unconfirmed
+`10.11` / `normal` / Execution confirmed
 
 Aliasing occurs at elaboration, cannot be undone and does not change a net syntactic behavior in other statements.
 
@@ -46953,7 +46959,7 @@ Normative role: `definition`.
 
 ### SV2023-18.4.1-EXTRACT-REAL-UNIFORM
 
-`18.4.1` / `normal` / Test mapped; execution unconfirmed
+`18.4.1` / `normal` / Execution confirmed
 
 Random real values are uniformly distributed over their allowed range.
 
@@ -47493,7 +47499,7 @@ Normative role: `mandatory`.
 
 ### SV2023-18.5.3-EXTRACT-REAL-SINGLE-WEIGHT
 
-`18.5.3` / `normal` / Test mapped; execution unconfirmed
+`18.5.3` / `normal` / Execution confirmed
 
 A single real value may use :=, and distributions may mix real/integral items and real tolerance ranges.
 
@@ -50900,7 +50906,7 @@ Normative role: `mandatory`.
 
 ### SV2023-19.5-EXTRACT-GROUP-FUNCTION-CONST-REF
 
-`19.5` / `normal` / Test mapped; execution unconfirmed
+`19.5` / `normal` / Execution confirmed
 
 A function whose ref formal arguments are all const ref can be called in a covergroup_expression.
 
@@ -90304,7 +90310,7 @@ Normative role: `definition`.
 
 ### SV2023-36.11-EXTRACT-ROUTINE-52
 
-`36.11` / `normal` / Test mapped; execution unconfirmed
+`36.11` / `normal` / Execution confirmed
 
 Tables 36-1 through 36-9 assign vpi_put_data to save application-allocated data; exact arguments, return values and restrictions follow Clause 38.
 
@@ -90316,7 +90322,7 @@ Normative role: `definition`.
 
 ### SV2023-36.11-EXTRACT-ROUTINE-53
 
-`36.11` / `normal` / Test mapped; execution unconfirmed
+`36.11` / `normal` / Execution confirmed
 
 Tables 36-1 through 36-9 assign vpi_get_data to retrieve application-allocated saved data; exact arguments, return values and restrictions follow Clause 38.
 
@@ -96056,7 +96062,7 @@ Normative role: `definition`.
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-003
 
-`37.15` / `normal` / Test mapped; execution unconfirmed
+`37.15` / `normal` / Execution confirmed
 
 37.15 defines a one-to-many relation from reference object to ports, using the untagged ports access type derived under 37.3; traverse with vpi_iterate followed by vpi_scan and the stated special-case constraints.
 
@@ -96080,7 +96086,7 @@ Normative role: `definition`.
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-005
 
-`37.15` / `normal` / Test mapped; execution unconfirmed
+`37.15` / `normal` / Execution confirmed
 
 37.15 defines a one-to-one relation from reference object to instance, using the untagged instance access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -96092,7 +96098,7 @@ Normative role: `definition`.
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-006
 
-`37.15` / `normal` / Test mapped; execution unconfirmed
+`37.15` / `normal` / Execution confirmed
 
 37.15 defines a one-to-one relation from reference object to task/function, using the untagged task/function access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -96104,7 +96110,7 @@ Normative role: `definition`.
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-007
 
-`37.15` / `normal` / Test mapped; execution unconfirmed
+`37.15` / `normal` / Execution confirmed
 
 37.15 defines a one-to-one relation from reference object to typespec, using the untagged typespec access type derived under 37.3; traverse with vpi_handle and the stated special-case constraints.
 
@@ -96152,7 +96158,7 @@ Normative role: `definition`.
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-011
 
-`37.15` / `normal` / Test mapped; execution unconfirmed
+`37.15` / `normal` / Execution confirmed
 
 reference object exposes vpiFullName as string, representing full reference name; access it with the appropriate property routine under 37.3.1.
 
@@ -96188,7 +96194,7 @@ Normative role: `definition`.
 
 ### SV2023-37.15-EXTRACT-REF-ACQUISITION
 
-`37.15` / `normal` / Test mapped; execution unconfirmed
+`37.15` / `normal` / Execution confirmed
 
 Reference objects can be obtained through port connections, expressions using them, or instance/subroutine IO declarations.
 
@@ -96236,7 +96242,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.15-EXTRACT-REF-GENERIC
 
-`37.15` / `normal` / Test mapped; execution unconfirmed
+`37.15` / `normal` / Execution confirmed
 
 vpiGeneric is true for generic-interface references, false for nongeneric-interface references and vpiUndefined for every other reference kind.
 
@@ -112963,7 +112969,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.9-EXTRACT-GET-DATA-CALLBACK-SCOPE
 
-`38.9` / `normal` / Test mapped; execution unconfirmed
+`38.9` / `normal` / Execution confirmed
 
 Call get_data only in cbStartOfRestart/cbEndOfRestart routines; those routines may query vpiSaveRestartLocation through vpi_get_str for the save path.
 
@@ -112977,7 +112983,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.9-EXTRACT-GET-DATA-FAILURE
 
-`38.9` / `boundary` / Test mapped; execution unconfirmed
+`38.9` / `boundary` / Execution confirmed
 
 Return 0 on failure. Reading beyond saved data emits a warning, copies remaining bytes, fills the rest with zero bytes and returns only the actual saved-byte count. Reading fewer bytes than stored is allowed.
 
@@ -112989,7 +112995,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.9-EXTRACT-GET-DATA-ID-TRANSPORT
 
-`38.9` / `normal` / Test mapped; execution unconfirmed
+`38.9` / `normal` / Execution confirmed
 
 Passing the save/restart ID in restart-callback user_data when registering during save callbacks is recommended.
 
@@ -113001,7 +113007,7 @@ Normative role: `recommendation`.
 
 ### SV2023-38.9-EXTRACT-GET-DATA-SEQUENTIAL
 
-`38.9` / `normal` / Test mapped; execution unconfirmed
+`38.9` / `normal` / Execution confirmed
 
 Read numOfBytes from the saved stream for that ID; the first read starts at its first put_data write and subsequent reads resume where the previous read ended. The application must allocate enough destination storage.
 
@@ -113013,7 +113019,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.9-EXTRACT-GET-DATA-SIGNATURE
 
-`38.9` / `normal` / Test mapped; execution unconfirmed
+`38.9` / `normal` / Execution confirmed
 
 vpi_get_data(PLI_INT32 id,PLI_BYTE8* dataLoc,PLI_INT32 numOfBytes) retrieves save/restart data into application-allocated storage and returns actual bytes retrieved; id comes from vpi_get(vpiSaveRestartID,NULL).
 
@@ -114475,7 +114481,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-COUNT
 
-`38.31` / `normal` / Test mapped; execution unconfirmed
+`38.31` / `normal` / Execution confirmed
 
 numOfBytes must be greater than zero; store those bytes from application dataLoc and return zero if an error is detected.
 
@@ -114488,7 +114494,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-ORDER
 
-`38.31` / `normal` / Test mapped; execution unconfirmed
+`38.31` / `normal` / Execution confirmed
 
 Do not restrict the number of writes per save ID or interleaving order of writes across distinct IDs.
 
@@ -114500,7 +114506,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-PHASE
 
-`38.31` / `normal` / Test mapped; execution unconfirmed
+`38.31` / `normal` / Execution confirmed
 
 put_data may run only in cbStartOfSave/cbEndOfSave callbacks; those callbacks may query vpiSaveRestartLocation using get_str.
 
@@ -114514,7 +114520,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-SIGNATURE
 
-`38.31` / `normal` / Test mapped; execution unconfirmed
+`38.31` / `normal` / Execution confirmed
 
 vpi_put_data(PLI_INT32 id,PLI_BYTE8* dataLoc,PLI_INT32 numOfBytes) returns actual written byte count; id comes from vpi_get(vpiSaveRestartID,NULL).
 
@@ -114526,7 +114532,7 @@ Normative role: `mandatory`.
 
 ### SV2023-38.31-EXTRACT-PUT-DATA-STREAM
 
-`38.31` / `normal` / Test mapped; execution unconfirmed
+`38.31` / `normal` / Execution confirmed
 
 Store successive same-ID writes so get_data can retrieve the byte stream in different chunk sizes.
 
@@ -137422,7 +137428,7 @@ Normative role: `definition`.
 
 ### SV2023-H.10.1.2-EXTRACT-MASK
 
-`H.10.1.2` / `normal` / Test mapped; execution unconfirmed
+`H.10.1.2` / `normal` / Execution confirmed
 
 SV_MASK(N) uses bitwise complement of (-1 shifted left N), retaining supplied signed-shift macro expression for header conformance.
 
@@ -140223,7 +140229,7 @@ Normative role: `definition`.
 
 ### SV2023-I.3-EXTRACT-MASK
 
-`I.3` / `normal` / Test mapped; execution unconfirmed
+`I.3` / `normal` / Execution confirmed
 
 SV_MASK(N) is complement of (-1\<\<N), as supplied; unused packed bits are undetermined.
 

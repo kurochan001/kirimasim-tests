@@ -19,19 +19,28 @@
 
 ![Nightly runs on main. The independent simulator jobs and the Lyra build, four test shards and merge supply result JSON to the publication job.](diagrams/nightly-flow.en.svg)
 
+The [December 30, 2026 Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/52703142780) ran the 22,951 simulation tests in suite `eea292de2` on Icarus Verilog, Verilator, kirimasim, Lyra and Xezim. The [chart for this run](diagrams/suite-progress.en.svg) identifies the builds and shows each result category.
+
 | Measure for this run | Result | What it counts |
 | --- | ---: | --- |
-| kirimasim `47050bf6049c` | 22,817 / 22,949 | 60 differences, one known difference and 71 unsupported |
-| kirimasim normative matches | 22,819 / 22,948 | Two independent probes replace two contested tests. One other-tool expectation is excluded. |
-| [Requirements with passing evidence](https://github.com/kurochan001/kirimasim-tests/blob/results/behavior-coverage-summary.en.md) | 9,849 / 12,332 (79.87%) | Count each requirement once across runs eligible for publication. |
+| [kirimasim `117423ec16d3` matches](https://github.com/kurochan001/kirimasim-tests/blob/222491b62562335dae6ca0c67dba367bca989af1/latest/kirimasim.json) | 22,850 / 22,951 | The remaining tests had 33 differences, one known difference and 67 unsupported cases. |
+| kirimasim normative matches | 22,852 / 22,950 | Two independent probes replace two contested tests. One other-tool expectation is excluded. |
+| [Requirements confirmed in Nightly](https://github.com/kurochan001/kirimasim-tests/blob/222491b62562335dae6ca0c67dba367bca989af1/behavior-coverage-summary.en.md) | 9,856 / 12,332 (79.92%) | Each requirement counts once across the five simulators. Icarus Verilog or Verilator confirmed 5,489 of these. |
+| Requirements confirmed including [formal tests](../coverage/results/formal-recheck-20261230-sby.json) | 10,149 / 12,332 (82.30%) | All 272 tests in a separate SymbiYosys v0.68 run passed, confirming 293 additional requirements. |
 
-The reports cover Icarus Verilog, Verilator, kirimasim, Lyra and Xezim. Historical totals also exclude runs of uncertain provenance.
+The [rerun in the README](../README.md#test-progress) combines this Nightly with the formal tests. The [cumulative totals](behavior-coverage-summary.en.md) also include pinned releases and targeted checks with matching runner and input hashes. Historical totals also exclude results of uncertain provenance.
 
-The [current suite](../README.md#contents) and the [saved evidence on main](behavior-coverage-summary.en.md) have different inputs and execution scopes. Use the suite commit to compare like with like.
+Run this command from the repository root to reproduce the rerun row from the six saved files.
+
+```sh
+python3 tools/behavior_coverage.py --require-source-reviewed \
+  --results coverage/results/nightly-52703142780-*.json coverage/results/formal-recheck-20261230-sby.json \
+  --output out/requirements.md --summary-output out/summary.md --summary-json out/summary.json
+```
 
 ### Earlier published runs and infrastructure changes
 
-Xezim appears in the published history from the [2026-12-12 UTC run](https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846). The [2026-12-17 run](https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230) reported results for all five simulators on suite `08796c26`. Of 23,135 entries, 272 were formal-only, leaving 22,863 simulation tests. The [progress chart for this run](diagrams/suite-progress.en.svg) identifies each build and the two match rates.
+Xezim appears in the published history from the [2026-12-12 UTC run](https://github.com/kurochan001/kirimasim-tests/actions/runs/48961672846). The [2026-12-17 run](https://github.com/kurochan001/kirimasim-tests/actions/runs/49946259230) reported results for all five simulators on suite `08796c26`. Of 23,135 entries, 272 were formal-only, leaving 22,863 simulation tests. The [archived example](readme-records-20261230.md) explains the test and requirement counts for that run.
 The results of the latest run are in the [report on the `results` branch](https://github.com/kurochan001/kirimasim-tests/tree/results#readme).
 
 The first verified four-part run used suite `03b2e107` and published results after all 11 jobs finished successfully. Lyra covered all 16,004 simulation tests. Its longest test step took 91.8 minutes. The combined result preserved 13,384 passes, 1,735 unsupported verdicts and 885 failures. The verification checked every assigned test, the input and runner fingerprints, the shared build and settings, and the verdict and reason for each test. [Nightly 44631823505](https://github.com/kurochan001/kirimasim-tests/actions/runs/44631823505) · [Verification record](../coverage/qualification/lyra-nightly-shards-20261120.json)

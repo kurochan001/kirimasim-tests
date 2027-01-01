@@ -2,15 +2,15 @@
 
 [日本語](readme-records-20261230.ja.md) · [README](../README.md) · [Documentation](README.md)
 
-These records come from the [earlier README](https://github.com/kurochan001/kirimasim-tests/blob/0adf0549b9af596b8d394f77253c6059410346a5/README.md) and the corresponding chapter guide. Counts, support and tool behavior describe the runs named below. Use the [current inventory](../README.md#contents), [chapter matrix](chapter-cross-matrix.en.md) and [history](history.md) to compare revisions.
+These records come from the earlier README and chapter guide. Each entry describes the tests and tools used at the time. See the [current inventory](../README.md#contents), [chapter matrix](chapter-cross-matrix.en.md) and [history](history.md) to compare revisions.
 
 ## Nightly example from December 17
 
-**Reading the chart.** The [2026-12-17 snapshot](diagrams/suite-progress.en.svg) illustrates how the three denominators differ.
+The [December 17 record](https://github.com/kurochan001/kirimasim-tests/blob/eeeebea848e7eb76152bf6e62c70dc16bf516f22/behavior-history/2026-12-17.json) for suite `08796c26` illustrates the three denominators. The revised totals exclude results of uncertain provenance.
 
-- **Requirements.** Tests mapped to 12,327 of 12,332 requirements (99.96%). In this run, 10,004 requirements (81.12%) had passing evidence from at least one environment. The [saved evidence report](behavior-coverage-summary.en.md) draws on multiple runs.
+- **Requirements.** Tests mapped to 12,327 of 12,332 requirements (99.96%). The five simulators confirmed 7,406 requirements (60.06%) in this run. The [cumulative report](behavior-coverage-summary.en.md) also includes other runs.
 - **Simulation results.** Removing 272 formal-only tests from the 23,135 entries leaves 22,863. kirimasim `00e538d1` recorded 19,174 matches, 10 differences, one known difference and 3,678 unsupported cases.
-- **Normative test match rate.** Exclude two contested tests and tool-specific cases that do not apply, then add two independent VPI probes. For kirimasim this gives 19,174 / 22,862. [Results and breakdown for this run](https://github.com/kurochan001/kirimasim-tests/blob/d70e16d4bd08727667e824d031750d21d0b2a387/README.md)
+- **Normative test match rate.** Exclude two contested tests and tool-specific cases that do not apply, then add two independent VPI probes. For kirimasim this gives 19,174 / 22,862. [History by simulator](https://github.com/kurochan001/kirimasim-tests/blob/eeeebea848e7eb76152bf6e62c70dc16bf516f22/history.json)
 
 <a id="interaction-comparison"></a>
 

@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception -->
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="930" viewBox="0 0 880 930" role="img" aria-labelledby="title desc" xml:lang="en">
 <title id="title">SystemVerilog conformance progress</title>
-<desc id="desc">published 2026-12-30 12:33 JST · suite 677d252b · Run 52649079950. Suite inventory: 23,223 (38 chapters). Requirements with tests: 99.96% (12,327 / 12,332). Confirmed in this run: 79.87% (9,849 / 12,332). Icarus Verilog (14.0 (devel) · commit 3d9bdcc7 · results updated 2026-12-30 10:14 JST): 13,103 Match / 14 Differ / 9,834 Known / 0 Unsupported / 0 Contested / 0 N/A. Verilator (5.055 devel · commit cc0cb5ce · results updated 2026-12-30 10:47 JST): 11,898 Match / 30 Differ / 11,023 Known / 0 Unsupported / 0 Contested / 0 N/A. kirimasim (0.7.5 · commit b6266ce0efea · results updated 2026-12-30 11:09 JST): 22,849 Match / 34 Differ / 1 Known / 67 Unsupported / 0 Contested / 0 N/A. Lyra (commit 388adebdc273 · results updated 2026-12-30 12:32 JST): 20,160 Match / 1,100 Differ / 0 Known / 1,691 Unsupported / 0 Contested / 0 N/A. Xezim (0.11.8 · commit 2e105fd85fd1 · results updated 2026-12-30 11:10 JST): 18,212 Match / 4,708 Differ / 0 Known / 31 Unsupported / 0 Contested / 0 N/A. Xezim: normative 18212/22950, D/O/error/unsupported/missing=(0, 0, 2, 0, 0), N/A=1. Verilator: normative 11898/22950, D/O/error/unsupported/missing=(0, 0, 2, 0, 0), N/A=1. kirimasim: normative 22851/22950, D/O/error/unsupported/missing=(0, 2, 0, 0, 0), N/A=1. Lyra: normative 20160/22950, D/O/error/unsupported/missing=(0, 0, 0, 2, 0), N/A=1. Icarus Verilog: normative 13103/22951, D/O/error/unsupported/missing=(0, 0, 0, 2, 0), N/A=0</desc>
+<desc id="desc">published 2026-12-30 17:18 JST · suite eea292de · Run 52703142780. Suite inventory: 23,223 (38 chapters). Requirements with tests: 99.96% (12,327 / 12,332). Confirmed in this run: 79.92% (9,856 / 12,332). Icarus Verilog (14.0 (devel) · commit 3d9bdcc7 · results updated 2026-12-30 16:31 JST): 13,103 Match / 14 Differ / 9,834 Known / 0 Unsupported / 0 Contested / 0 N/A. Verilator (5.055 devel · commit cc0cb5ce · results updated 2026-12-30 17:04 JST): 11,898 Match / 30 Differ / 11,023 Known / 0 Unsupported / 0 Contested / 0 N/A. kirimasim (0.7.5 · commit 117423ec16d3 · results updated 2026-12-30 17:17 JST): 22,850 Match / 33 Differ / 1 Known / 67 Unsupported / 0 Contested / 0 N/A. Lyra (commit 388adebdc273 · results updated 2026-12-30 16:46 JST): 20,160 Match / 1,100 Differ / 0 Known / 1,691 Unsupported / 0 Contested / 0 N/A. Xezim (0.11.8 · commit 51ef873639f4 · results updated 2026-12-30 16:49 JST): 18,483 Match / 4,437 Differ / 0 Known / 31 Unsupported / 0 Contested / 0 N/A. kirimasim: normative 22852/22950, D/O/error/unsupported/missing=(0, 2, 0, 0, 0), N/A=1. Lyra: normative 20160/22950, D/O/error/unsupported/missing=(0, 0, 0, 2, 0), N/A=1. Verilator: normative 11898/22950, D/O/error/unsupported/missing=(0, 0, 2, 0, 0), N/A=1. Xezim: normative 18483/22950, D/O/error/unsupported/missing=(0, 0, 2, 0, 0), N/A=1. Icarus Verilog: normative 13103/22951, D/O/error/unsupported/missing=(0, 0, 0, 2, 0), N/A=0</desc>
 <style>
 text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; fill: #162d46; }
 .title { font-size: 27px; font-weight: 700; }
@@ -32,14 +32,14 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
 <text x="324" y="175" class="sub" text-anchor="start">12,327 / 12,332</text>
 <rect x="588" y="87" width="264" height="104" rx="11" class="card"/>
 <text x="604" y="113" class="label" text-anchor="start">Confirmed in this run</text>
-<text x="604" y="151" class="value" text-anchor="start">79.87%</text>
-<text x="604" y="175" class="sub" text-anchor="start">9,849 / 12,332</text>
+<text x="604" y="151" class="value" text-anchor="start">79.92%</text>
+<text x="604" y="175" class="sub" text-anchor="start">9,856 / 12,332</text>
 <rect x="28" y="209" width="824" height="437" rx="11" class="card"/>
 <text x="47" y="240" class="section" text-anchor="start">Nightly simulation results</text>
-<text x="47" y="263" class="sub" text-anchor="start">published 2026-12-30 12:33 JST · suite 677d252b · Run 52649079950</text>
+<text x="47" y="263" class="sub" text-anchor="start">published 2026-12-30 17:18 JST · suite eea292de · Run 52703142780</text>
 <text x="47" y="287" class="row" text-anchor="start">Icarus Verilog</text>
 <rect x="47" y="293" width="786" height="9" rx="4" class="track"/>
-<text x="47" y="318" class="meta" text-anchor="start">14.0 (devel) · commit 3d9bdcc7 · results updated 2026-12-30 10:14 JST</text>
+<text x="47" y="318" class="meta" text-anchor="start">14.0 (devel) · commit 3d9bdcc7 · results updated 2026-12-30 16:31 JST</text>
 <text x="833" y="287" class="summary" text-anchor="end">13,103/22,951 Match (57.09%) · 14 Differ · 9,834 Known · 0 Unsupported</text>
 <rect x="47.0000" y="293" width="448.7368" height="9" rx="0" class="pass"/>
 <rect x="495.7368" y="293" width="0.4795" height="9" rx="0" class="fail"/>
@@ -47,7 +47,7 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
 <line x1="47" y1="328" x2="833" y2="328" class="rule"/>
 <text x="47" y="345" class="row" text-anchor="start">Verilator</text>
 <rect x="47" y="351" width="786" height="9" rx="4" class="track"/>
-<text x="47" y="376" class="meta" text-anchor="start">5.055 devel · commit cc0cb5ce · results updated 2026-12-30 10:47 JST</text>
+<text x="47" y="376" class="meta" text-anchor="start">5.055 devel · commit cc0cb5ce · results updated 2026-12-30 17:04 JST</text>
 <text x="833" y="345" class="summary" text-anchor="end">11,898/22,951 Match (51.84%) · 30 Differ · 11,023 Known · 0 Unsupported</text>
 <rect x="47.0000" y="351" width="407.4693" height="9" rx="0" class="pass"/>
 <rect x="454.4693" y="351" width="1.0274" height="9" rx="0" class="fail"/>
@@ -55,16 +55,16 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
 <line x1="47" y1="386" x2="833" y2="386" class="rule"/>
 <text x="47" y="403" class="row" text-anchor="start">kirimasim</text>
 <rect x="47" y="409" width="786" height="9" rx="4" class="track"/>
-<text x="47" y="434" class="meta" text-anchor="start">0.7.5 · commit b6266ce0efea · results updated 2026-12-30 11:09 JST</text>
-<text x="833" y="403" class="summary" text-anchor="end">22,849/22,951 Match (99.56%) · 34 Differ · 1 Known · 67 Unsupported</text>
-<rect x="47.0000" y="409" width="782.5068" height="9" rx="0" class="pass"/>
-<rect x="829.5068" y="409" width="1.1644" height="9" rx="0" class="fail"/>
+<text x="47" y="434" class="meta" text-anchor="start">0.7.5 · commit 117423ec16d3 · results updated 2026-12-30 17:17 JST</text>
+<text x="833" y="403" class="summary" text-anchor="end">22,850/22,951 Match (99.56%) · 33 Differ · 1 Known · 67 Unsupported</text>
+<rect x="47.0000" y="409" width="782.5411" height="9" rx="0" class="pass"/>
+<rect x="829.5411" y="409" width="1.1301" height="9" rx="0" class="fail"/>
 <rect x="830.6712" y="409" width="0.0342" height="9" rx="0" class="known"/>
 <rect x="830.7055" y="409" width="2.2945" height="9" rx="0" class="unsupported"/>
 <line x1="47" y1="444" x2="833" y2="444" class="rule"/>
 <text x="47" y="461" class="row" text-anchor="start">Lyra</text>
 <rect x="47" y="467" width="786" height="9" rx="4" class="track"/>
-<text x="47" y="492" class="meta" text-anchor="start">commit 388adebdc273 · results updated 2026-12-30 12:32 JST</text>
+<text x="47" y="492" class="meta" text-anchor="start">commit 388adebdc273 · results updated 2026-12-30 16:46 JST</text>
 <text x="833" y="461" class="summary" text-anchor="end">20,160/22,951 Match (87.84%) · 1,100 Differ · 0 Known · 1,691 Unsupported</text>
 <rect x="47.0000" y="467" width="690.4170" height="9" rx="0" class="pass"/>
 <rect x="737.4170" y="467" width="37.6716" height="9" rx="0" class="fail"/>
@@ -72,10 +72,10 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
 <line x1="47" y1="502" x2="833" y2="502" class="rule"/>
 <text x="47" y="519" class="row" text-anchor="start">Xezim</text>
 <rect x="47" y="525" width="786" height="9" rx="4" class="track"/>
-<text x="47" y="550" class="meta" text-anchor="start">0.11.8 · commit 2e105fd85fd1 · results updated 2026-12-30 11:10 JST</text>
-<text x="833" y="519" class="summary" text-anchor="end">18,212/22,951 Match (79.35%) · 4,708 Differ · 0 Known · 31 Unsupported</text>
-<rect x="47.0000" y="525" width="623.7041" height="9" rx="0" class="pass"/>
-<rect x="670.7041" y="525" width="161.2343" height="9" rx="0" class="fail"/>
+<text x="47" y="550" class="meta" text-anchor="start">0.11.8 · commit 51ef873639f4 · results updated 2026-12-30 16:49 JST</text>
+<text x="833" y="519" class="summary" text-anchor="end">18,483/22,951 Match (80.53%) · 4,437 Differ · 0 Known · 31 Unsupported</text>
+<rect x="47.0000" y="525" width="632.9850" height="9" rx="0" class="pass"/>
+<rect x="679.9850" y="525" width="151.9534" height="9" rx="0" class="fail"/>
 <rect x="831.9383" y="525" width="1.0617" height="9" rx="0" class="unsupported"/>
 <rect x="47" y="578" width="12" height="12" rx="3" class="pass"/>
 <text x="66" y="589" class="sub" text-anchor="start">Match</text>
@@ -102,13 +102,13 @@ text { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu G
 <text x="425" y="780" class="summary" text-anchor="end">11,898/22,950 (51.84%)</text>
 <text x="833" y="780" class="summary" text-anchor="end">0 / 0 / 2 / 0 / 0 · 1</text>
 <text x="47" y="805" class="row" text-anchor="start">kirimasim</text>
-<text x="425" y="805" class="summary" text-anchor="end">22,851/22,950 (99.57%)</text>
+<text x="425" y="805" class="summary" text-anchor="end">22,852/22,950 (99.57%)</text>
 <text x="833" y="805" class="summary" text-anchor="end">0 / 2 / 0 / 0 / 0 · 1</text>
 <text x="47" y="830" class="row" text-anchor="start">Lyra</text>
 <text x="425" y="830" class="summary" text-anchor="end">20,160/22,950 (87.84%)</text>
 <text x="833" y="830" class="summary" text-anchor="end">0 / 0 / 0 / 2 / 0 · 1</text>
 <text x="47" y="855" class="row" text-anchor="start">Xezim</text>
-<text x="425" y="855" class="summary" text-anchor="end">18,212/22,950 (79.36%)</text>
+<text x="425" y="855" class="summary" text-anchor="end">18,483/22,950 (80.54%)</text>
 <text x="833" y="855" class="summary" text-anchor="end">0 / 0 / 2 / 0 / 0 · 1</text>
 <text x="47" y="894" class="sub" text-anchor="start">D/O are interpretation observations, not passes. — = incomplete scope.</text>
 </svg>
