@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T04:53:38.479328+00:00",
+  "generated_at": "2027-01-01T04:16:12.417897+00:00",
   "inventory_sha256": "f41079f44897ff99999f549f58d09e9206ef52491d6d6df9964b91daab5fb91f",
   "registry_sha256": "be94f6218a7350335386de4643b12ef21274d6c29589c355e6907e0aff6a060e",
-  "source_url": "https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185",
+  "source_url": "https://github.com/kurochan001/kirimasim-tests/blob/ecfba786c4a87dff14d461fb000d92884d2edd96",
   "source_audit": {
     "audited": 1740,
     "classified_blocks": 15846,
@@ -770,7 +770,7 @@
         "file": "icarus.json",
         "simulator": "icarus",
         "version": "Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)",
-        "generated_at": "2026-12-31T01:10:13.763921+00:00",
+        "generated_at": "2027-01-01T02:08:34.665822+00:00",
         "executed": [
           "SV2023-10.2-EXTRACT-ASSIGNMENT-KINDS",
           "SV2023-10.2-EXTRACT-ASSIGNMENT-OPERATORS",
@@ -15953,8 +15953,8 @@
       {
         "file": "kirimasim.json",
         "simulator": "kirimasim",
-        "version": "kirimasim 0.7.5 (commit 6a1240968549), built with GNU 13.3.0",
-        "generated_at": "2026-12-31T03:06:25.414648+00:00",
+        "version": "kirimasim 0.7.5 (commit cca53658c9c0), built with GNU 13.3.0",
+        "generated_at": "2027-01-01T01:55:15.829380+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-ARRAY-ITEM-FLATTEN",
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
@@ -38102,8 +38102,8 @@
       {
         "file": "lyra.json",
         "simulator": "lyra",
-        "version": "Lyra (commit caab7ab65e68)",
-        "generated_at": "2026-12-31T04:46:31.919548+00:00",
+        "version": "Lyra (commit 8352817072eb)",
+        "generated_at": "2027-01-01T03:52:52.309111+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-ARRAY-ITEM-FLATTEN",
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
@@ -55283,8 +55283,8 @@
       {
         "file": "verilator.json",
         "simulator": "verilator",
-        "version": "Verilator 5.055 devel rev v5.054-727-g9921a88d",
-        "generated_at": "2026-12-31T03:04:52.357183+00:00",
+        "version": "Verilator 5.055 devel rev v5.054-732-gfbe7eba7",
+        "generated_at": "2027-01-01T03:29:23.053743+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
           "SV2023-10.10-EXTRACT-CONCAT-LEFT-TO-RIGHT",
@@ -71572,8 +71572,8 @@
       {
         "file": "xezim.json",
         "simulator": "xezim",
-        "version": "xezim version 0.11.8 (commit d272f3605ac7)",
-        "generated_at": "2026-12-31T03:21:22.853056+00:00",
+        "version": "xezim version 0.12.0 (commit aeb82d387db1)",
+        "generated_at": "2027-01-01T03:14:03.820892+00:00",
         "executed": [
           "SV2023-10.10-EXTRACT-BOUNDED-CONCAT-OVERFLOW",
           "SV2023-10.10-EXTRACT-CONCAT-LEFT-TO-RIGHT",
@@ -74531,6 +74531,7 @@
           "SV2023-38.27-EXTRACT-MCD-OPEN-SIGNATURE",
           "SV2023-38.28-EXTRACT-MCD-PRINTF-SIGNATURE",
           "SV2023-38.3-EXTRACT-COMPARE-SIGNATURE",
+          "SV2023-38.30-EXTRACT-PRINTF-OUTPUT",
           "SV2023-38.30-EXTRACT-PRINTF-SIGNATURE",
           "SV2023-38.31-EXTRACT-PUT-DATA-COUNT",
           "SV2023-38.31-EXTRACT-PUT-DATA-ORDER",
@@ -85781,7 +85782,7 @@
           "SV2023-38.28-EXTRACT-MCD-PRINTF-SIGNATURE": "pass",
           "SV2023-38.29-EXTRACT-MCD-VPRINTF-BEHAVIOR": "fail",
           "SV2023-38.29-EXTRACT-MCD-VPRINTF-SIGNATURE": "fail",
-          "SV2023-38.30-EXTRACT-PRINTF-OUTPUT": "fail",
+          "SV2023-38.30-EXTRACT-PRINTF-OUTPUT": "pass",
           "SV2023-38.30-EXTRACT-PRINTF-SIGNATURE": "pass",
           "SV2023-38.31-EXTRACT-PUT-DATA-COUNT": "pass",
           "SV2023-38.31-EXTRACT-PUT-DATA-ORDER": "pass",
@@ -89037,8 +89038,8 @@
           "SV2023-N.2-EXTRACT-ZERO-SEED": "pass"
         },
         "status_counts": {
-          "pass": 5125,
-          "fail": 5646,
+          "pass": 5126,
+          "fail": 5645,
           "known": 0,
           "unsupported": 34,
           "unreviewed_oracle": 757,

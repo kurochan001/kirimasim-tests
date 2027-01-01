@@ -4,9 +4,9 @@
 
 [English](behavior-coverage-summary.en.md) / [日本語](behavior-coverage-summary.md)
 
-[Details of all items](behavior-coverage.en.md) / [Procedures](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/coverage/README.en.md) / [Records of interpretations and reviews](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/requirement-extraction-notes.en.md)
+[Details of all items](behavior-coverage.en.md) / [Procedures](https://github.com/kurochan001/kirimasim-tests/blob/ecfba786c4a87dff14d461fb000d92884d2edd96/coverage/README.en.md) / [Records of interpretations and reviews](https://github.com/kurochan001/kirimasim-tests/blob/ecfba786c4a87dff14d461fb000d92884d2edd96/docs/requirement-extraction-notes.en.md)
 
-The denominator counts requirement-ledger rows, not test files. See [Design, execution and PASS distinctions](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) for concrete examples.
+The denominator counts requirement-ledger rows, not test files. See [Design, execution and PASS distinctions](https://github.com/kurochan001/kirimasim-tests/blob/ecfba786c4a87dff14d461fb000d92884d2edd96/docs/faq.en.md#q16-how-do-design-and-execution-coverage-differ) for concrete examples.
 
 <a id="全規格の要求台帳に対する暫定値"></a>
 
@@ -52,13 +52,13 @@ An unmapped requirement does not mean that no test exists for it.
 
 ## Verified-execution rate by simulator
 
-Each row is a separate saved run. A narrow run can leave many tests unexecuted; check [how to read dates, versions and scope](https://github.com/kurochan001/kirimasim-tests/blob/eea292de2aa6fb107127ade39b060a96949d2185/docs/faq.en.md#q14-why-do-main-results-or-simulator-totals-differ) and the measurement source.
+Each row is a separate saved run. A narrow run can leave many tests unexecuted; check [how to read dates, versions and scope](https://github.com/kurochan001/kirimasim-tests/blob/ecfba786c4a87dff14d461fb000d92884d2edd96/docs/faq.en.md#q14-why-do-main-results-or-simulator-totals-differ) and the measurement source.
 
-- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` : 2830/12332 ( 22.95% ). Measurement source: `2026-12-31T01:10:13.763921+00:00` / `icarus.json`. Fail 22, known mismatch 7544, unsupported 0, not run 765, stale evidence 0, standard-violation tests whose basis is not approved 1166 rows.
-- `kirimasim` / `kirimasim 0.7.5 (commit 6a1240968549), built with GNU 13.3.0` : 9795/12332 ( 79.43% ). Measurement source: `2026-12-31T03:06:25.414648+00:00` / `kirimasim.json`. Fail 94, known mismatch 1, unsupported 116, not run 767, stale evidence 0, standard-violation tests whose basis is not approved 1554 rows.
-- `lyra` / `Lyra (commit caab7ab65e68)` : 4827/12332 ( 39.14% ). Measurement source: `2026-12-31T04:46:31.919548+00:00` / `lyra.json`. Fail 494, known mismatch 0, unsupported 4830, not run 765, stale evidence 0, standard-violation tests whose basis is not approved 1411 rows.
-- `verilator` / `Verilator 5.055 devel rev v5.054-727-g9921a88d` : 3935/12332 ( 31.91% ). Measurement source: `2026-12-31T03:04:52.357183+00:00` / `verilator.json`. Fail 14, known mismatch 6560, unsupported 0, not run 765, stale evidence 0, standard-violation tests whose basis is not approved 1053 rows.
-- `xezim` / `xezim version 0.11.8 (commit d272f3605ac7)` : 5125/12332 ( 41.56% ). Measurement source: `2026-12-31T03:21:22.853056+00:00` / `xezim.json`. Fail 5646, known mismatch 0, unsupported 34, not run 765, stale evidence 0, standard-violation tests whose basis is not approved 757 rows.
+- `icarus` / `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` : 2830/12332 ( 22.95% ). Measurement source: `2027-01-01T02:08:34.665822+00:00` / `icarus.json`. Fail 22, known mismatch 7544, unsupported 0, not run 765, stale evidence 0, standard-violation tests whose basis is not approved 1166 rows.
+- `kirimasim` / `kirimasim 0.7.5 (commit cca53658c9c0), built with GNU 13.3.0` : 9795/12332 ( 79.43% ). Measurement source: `2027-01-01T01:55:15.829380+00:00` / `kirimasim.json`. Fail 94, known mismatch 1, unsupported 116, not run 767, stale evidence 0, standard-violation tests whose basis is not approved 1554 rows.
+- `lyra` / `Lyra (commit 8352817072eb)` : 4827/12332 ( 39.14% ). Measurement source: `2027-01-01T03:52:52.309111+00:00` / `lyra.json`. Fail 494, known mismatch 0, unsupported 4830, not run 765, stale evidence 0, standard-violation tests whose basis is not approved 1411 rows.
+- `verilator` / `Verilator 5.055 devel rev v5.054-732-gfbe7eba7` : 3935/12332 ( 31.91% ). Measurement source: `2027-01-01T03:29:23.053743+00:00` / `verilator.json`. Fail 14, known mismatch 6560, unsupported 0, not run 765, stale evidence 0, standard-violation tests whose basis is not approved 1053 rows.
+- `xezim` / `xezim version 0.12.0 (commit aeb82d387db1)` : 5126/12332 ( 41.57% ). Measurement source: `2027-01-01T03:14:03.820892+00:00` / `xezim.json`. Fail 5645, known mismatch 0, unsupported 34, not run 765, stale evidence 0, standard-violation tests whose basis is not approved 757 rows.
 - Result files not used: 0.
 
 <a id="章附属書別登録項目に対する割合"></a>
