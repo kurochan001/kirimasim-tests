@@ -1,9 +1,9 @@
 {
  "name": "Lyra",
- "version": "Lyra (commit 8352817072eb)",
- "time": "2027-01-01T04:15:53Z",
- "suite_commit": "ecfba786c4a87dff14d461fb000d92884d2edd96",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/53064608542",
+ "version": "Lyra (commit 8454cd1958ca)",
+ "time": "2027-01-02T03:37:59Z",
+ "suite_commit": "abb2a68fee4f34d56aa28942909766991d36ed12",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/53225244057",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -5114,6 +5114,7 @@
   "ch37/test_vpi_memory_word_relation_returns_logic_variables_for_negative_bounds": "unsupported",
   "ch37/test_vpi_mod_path_relations_delays": "unsupported",
   "ch37/test_vpi_modport_specify_paths_belong_to_enclosing_module": "unsupported",
+  "ch37/test_vpi_module_default_decay_time": "unsupported",
   "ch37/test_vpi_module_defparam_alias_clocking_relations": "unsupported",
   "ch37/test_vpi_module_hierarchy": "unsupported",
   "ch37/test_vpi_module_instance_relations": "unsupported",
@@ -22962,11 +22963,11 @@
    "pass": 20162,
    "fail": 1097,
    "known": 0,
-   "unsupported": 1691,
+   "unsupported": 1692,
    "not_run": 0
   },
   "numerator": 20162,
-  "denominator": 22950,
+  "denominator": 22951,
   "complete": true,
   "interpretation": {
    "ch37/test_vpi_program_scalar_interface_port_relation": {
@@ -22998,7 +22999,7 @@
    "ch5/test_tool_system_function_raw_simulation_time"
   ],
   "raw_not_applicable_present": 1,
-  "recorded_core": 22951,
-  "expected_core": 22951
+  "recorded_core": 22952,
+  "expected_core": 22952
  }
 }

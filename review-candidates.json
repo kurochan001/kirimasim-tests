@@ -2,28 +2,28 @@
  "inputs": {
   "icarus": {
    "version": "Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)",
-   "time": "2027-01-01T04:15:53Z",
-   "suite_commit": "ecfba786c4a87dff14d461fb000d92884d2edd96"
+   "time": "2027-01-02T03:37:59Z",
+   "suite_commit": "abb2a68fee4f34d56aa28942909766991d36ed12"
   },
   "verilator": {
-   "version": "Verilator 5.055 devel rev v5.054-732-gfbe7eba7",
-   "time": "2027-01-01T04:15:53Z",
-   "suite_commit": "ecfba786c4a87dff14d461fb000d92884d2edd96"
+   "version": "Verilator 5.055 devel rev v5.054-744-g12f787ba",
+   "time": "2027-01-02T03:37:59Z",
+   "suite_commit": "abb2a68fee4f34d56aa28942909766991d36ed12"
   },
   "kirimasim": {
-   "version": "kirimasim 0.7.5 (commit cca53658c9c0), built with GNU 13.3.0",
-   "time": "2027-01-01T04:15:53Z",
-   "suite_commit": "ecfba786c4a87dff14d461fb000d92884d2edd96"
+   "version": "kirimasim 0.7.6 (commit cd0e5b533eec), built with GNU 13.3.0",
+   "time": "2027-01-02T03:37:59Z",
+   "suite_commit": "abb2a68fee4f34d56aa28942909766991d36ed12"
   },
   "lyra": {
-   "version": "Lyra (commit 8352817072eb)",
-   "time": "2027-01-01T04:15:53Z",
-   "suite_commit": "ecfba786c4a87dff14d461fb000d92884d2edd96"
+   "version": "Lyra (commit 8454cd1958ca)",
+   "time": "2027-01-02T03:37:59Z",
+   "suite_commit": "abb2a68fee4f34d56aa28942909766991d36ed12"
   },
   "xezim": {
-   "version": "xezim version 0.12.0 (commit aeb82d387db1)",
-   "time": "2027-01-01T04:15:53Z",
-   "suite_commit": "ecfba786c4a87dff14d461fb000d92884d2edd96"
+   "version": "xezim version 0.12.0 (commit 0dd53c229fe4)",
+   "time": "2027-01-02T03:37:59Z",
+   "suite_commit": "abb2a68fee4f34d56aa28942909766991d36ed12"
   }
  },
  "candidates": {
@@ -65,10 +65,8 @@
    "ch16/test_inferred_disable_property_operand",
    "ch16/test_matched_local_threads",
    "ch16/test_multiclock_clock_flow_operands",
-   "ch16/test_multiclock_sequences",
    "ch16/test_named_property_scopes_formals_instances",
    "ch16/test_named_sequence_scopes_and_instances",
-   "ch16/test_property_int_formal_one_element_queue",
    "ch16/test_sequence_and_or_intersect",
    "ch16/test_sequence_attached_call_kinds_order_region",
    "ch16/test_sequence_default_actuals_and_name_scopes",
@@ -76,7 +74,6 @@
    "ch16/test_sequence_formal_arguments",
    "ch16/test_sequence_formal_arguments_substitution",
    "ch16/test_sequence_formal_reference_forms_and_types",
-   "ch16/test_sequence_int_formal_one_element_queue",
    "ch16/test_sequence_local_formal_copies_and_casts",
    "ch16/test_sequence_match_item_and_triggered_method",
    "ch16/test_sequence_method_inferred_clock_default",
@@ -88,7 +85,6 @@
    "ch17/test_checker_always_comb_output",
    "ch17/test_checker_always_ff_assertions_sampled",
    "ch17/test_checker_assertion_placement",
-   "ch17/test_checker_assume_set_excludes_captured_formal_and_inactive_child",
    "ch17/test_checker_assume_set_survives_procedural_capture",
    "ch17/test_checker_body_items",
    "ch17/test_checker_context_inference",
@@ -121,13 +117,10 @@
    "ch18/test_mode_method_signatures",
    "ch18/test_random_array_resize_modes",
    "ch18/test_randsequence_production_heads_rules_and_weights",
-   "ch18/test_randsequence_result_syntactic_order",
-   "ch19/test_cg_cross_set_function_matches",
    "ch19/test_cg_declaration_contexts",
    "ch19/test_cg_derived_option_override",
    "ch19/test_cg_four_state_literal_wildcard_enum",
    "ch19/test_cg_inheritance_args_and_cross",
-   "ch19/test_covergroup_cross_and_select_forms",
    "ch19/test_coverpoint_distinguishes_literal_unknowns_from_evaluated_unknowns",
    "ch19/test_cross_value_type_width",
    "ch19/test_default_sequence_catches_first_unmatched_transition",
@@ -475,6 +468,7 @@
    "ch37/test_vpi_module_paths",
    "ch37/test_vpi_module_port_io_decl_relations",
    "ch37/test_vpi_module_process_assign_primitive_relations",
+   "ch37/test_vpi_module_relations",
    "ch37/test_vpi_module_specify_relations",
    "ch37/test_vpi_name_lookup_excludes_imports_and_compilation_unit_values",
    "ch37/test_vpi_named_event_array_prefix",
@@ -537,6 +531,7 @@
    "ch37/test_vpi_put_value_rejects_side_effect_in_bit_select_index",
    "ch37/test_vpi_put_value_side_effect",
    "ch37/test_vpi_ref_obj_actual",
+   "ch37/test_vpi_ref_obj_actual_port_insts",
    "ch37/test_vpi_ref_obj_kinds_relations",
    "ch37/test_vpi_ref_port_simple_expression_use",
    "ch37/test_vpi_reg_array_scope_index",
@@ -632,6 +627,7 @@
    "ch38/test_vpi_mcd_name_buffer",
    "ch38/test_vpi_mcd_open_reuse",
    "ch38/test_vpi_pli_error_callback_counts_failed_calls",
+   "ch38/test_vpi_printf_reports_formatted_length_and_encoding_error",
    "ch38/test_vpi_protected_access_controls",
    "ch38/test_vpi_protected_statement_callbacks",
    "ch38/test_vpi_put_delays_layout_flags",
@@ -743,9 +739,9 @@
    "ch5/test_illegal_string_octal_escape_z_digit",
    "ch5/test_system_function_names_cell_reset_and_attributes",
    "ch5/test_vpi_attribute_default_bit_and_last_value",
+   "ch6/test_bitstream_cast_source_domain",
    "ch6/test_illegal_chandle_event_control",
    "ch6/test_illegal_initial_block_variable_initializer_no_keyword",
-   "ch6/test_illegal_static_task_variable_initializer_no_keyword",
    "ch6/test_illegal_type_parameter_scope_prefix_in_variable",
    "ch6/test_interconnect_net_alias",
    "ch6/test_parameter_keyword_local_contexts_vpi",
@@ -762,8 +758,6 @@
    "ch7/test_illegal_unique_without_with_struct_elements",
    "ch8/test_class_body_parameters_local_vpi",
    "ch8/test_final_method_not_virtual_vpi",
-   "ch8/test_illegal_interface_method_default_not_constant",
-   "ch8/test_illegal_interface_typedef_scope_prefix_in_variable_declaration",
    "ch8/test_illegal_type_parameter_scope_prefix_in_variable_declaration",
    "ch9/test_always_comb_class_object_args_only",
    "ch9/test_always_without_timing_control_never_advances_time",
@@ -1246,10 +1240,9 @@
    "ch37/test_vpi_instance_enclosure_names",
    "ch37/test_vpi_interconnect_delay_device_one_fanout_branch",
    "ch37/test_vpi_interconnect_delay_device_single_load",
-   "ch37/test_vpi_module_relations",
+   "ch37/test_vpi_module_default_decay_time",
    "ch37/test_vpi_program_array_interface_port_relation",
    "ch37/test_vpi_program_scalar_interface_port_relation",
-   "ch37/test_vpi_ref_obj_actual_port_insts",
    "ch37/test_vpi_ref_obj_declared_cases",
    "ch37/test_vpi_restart_releases_previous_handles",
    "ch37/test_vpi_sdf_delay_device_and_terminal_type_names",
@@ -1268,8 +1261,6 @@
    "ch11/test_illegal_unsized_constant_in_concatenation",
    "ch13/test_constant_function_call_constant_argument_forms",
    "ch13/test_function_return_type_handle_categories",
-   "ch16/test_property_formal_cast_sum_width",
-   "ch16/test_sequence_formal_cast_sum_width",
    "ch17/test_illegal_checker_writes_input",
    "ch18/test_illegal_scope_randomize_record_member",
    "ch19/test_illegal_cg_cross_bin_ref_formal",
@@ -2956,6 +2947,18 @@
     "icarus": "known",
     "verilator": "known",
     "kirimasim": "pass",
+    "lyra": "unsupported",
+    "xezim": "fail"
+   }
+  },
+  {
+   "test": "ch37/test_vpi_module_default_decay_time",
+   "kind": "standard_gap",
+   "status": "unresolved",
+   "results": {
+    "icarus": "known",
+    "verilator": "known",
+    "kirimasim": "fail",
     "lyra": "unsupported",
     "xezim": "fail"
    }

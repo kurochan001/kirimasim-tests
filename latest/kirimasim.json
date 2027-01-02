@@ -1,9 +1,9 @@
 {
  "name": "kirimasim",
- "version": "kirimasim 0.7.5 (commit cca53658c9c0), built with GNU 13.3.0",
- "time": "2027-01-01T04:15:53Z",
- "suite_commit": "ecfba786c4a87dff14d461fb000d92884d2edd96",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/53064608542",
+ "version": "kirimasim 0.7.6 (commit cd0e5b533eec), built with GNU 13.3.0",
+ "time": "2027-01-02T03:37:59Z",
+ "suite_commit": "abb2a68fee4f34d56aa28942909766991d36ed12",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/53225244057",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "pass",
   "ch10/test_adder_edge_cases": "pass",
@@ -5114,6 +5114,7 @@
   "ch37/test_vpi_memory_word_relation_returns_logic_variables_for_negative_bounds": "pass",
   "ch37/test_vpi_mod_path_relations_delays": "pass",
   "ch37/test_vpi_modport_specify_paths_belong_to_enclosing_module": "pass",
+  "ch37/test_vpi_module_default_decay_time": "fail",
   "ch37/test_vpi_module_defparam_alias_clocking_relations": "pass",
   "ch37/test_vpi_module_hierarchy": "pass",
   "ch37/test_vpi_module_instance_relations": "pass",
@@ -5122,7 +5123,7 @@
   "ch37/test_vpi_module_paths": "pass",
   "ch37/test_vpi_module_port_io_decl_relations": "pass",
   "ch37/test_vpi_module_process_assign_primitive_relations": "pass",
-  "ch37/test_vpi_module_relations": "fail",
+  "ch37/test_vpi_module_relations": "pass",
   "ch37/test_vpi_module_specify_relations": "pass",
   "ch37/test_vpi_name_lookup_excludes_imports_and_compilation_unit_values": "pass",
   "ch37/test_vpi_named_event_array_prefix": "pass",
@@ -5192,7 +5193,7 @@
   "ch37/test_vpi_put_value_side_effect": "pass",
   "ch37/test_vpi_reads_keep_staged_indices_and_arguments_stable": "pass",
   "ch37/test_vpi_ref_obj_actual": "pass",
-  "ch37/test_vpi_ref_obj_actual_port_insts": "fail",
+  "ch37/test_vpi_ref_obj_actual_port_insts": "pass",
   "ch37/test_vpi_ref_obj_declared_cases": "unsupported",
   "ch37/test_vpi_ref_obj_kinds_relations": "pass",
   "ch37/test_vpi_ref_port_simple_expression_use": "pass",
@@ -22959,14 +22960,14 @@
  },
  "normative_scope": {
   "counts": {
-   "pass": 22859,
-   "fail": 24,
+   "pass": 22861,
+   "fail": 23,
    "known": 0,
    "unsupported": 67,
    "not_run": 0
   },
-  "numerator": 22859,
-  "denominator": 22950,
+  "numerator": 22861,
+  "denominator": 22951,
   "complete": true,
   "interpretation": {
    "ch37/test_vpi_program_scalar_interface_port_relation": {
@@ -22996,7 +22997,7 @@
    "ch5/test_tool_system_function_raw_simulation_time"
   ],
   "raw_not_applicable_present": 1,
-  "recorded_core": 22951,
-  "expected_core": 22951
+  "recorded_core": 22952,
+  "expected_core": 22952
  }
 }

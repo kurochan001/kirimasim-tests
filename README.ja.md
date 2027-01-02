@@ -4,21 +4,21 @@
 
 [kirimasim-tests](https://github.com/kurochan001/kirimasim-tests) の[夜間ワークフロー](https://github.com/kurochan001/kirimasim-tests/actions/workflows/nightly.yml)がこのブランチを更新します。毎晩、main ブランチのシミュレーションテストを各シミュレータで実行し、結果を `history.json` に追加して、以下の図を生成します。スイート総数には形式検証専用テストも含みます。各シミュレータの行はシミュレーションテストの集計です。ローカル実行の結果も取り込むことができ、`local` と表示します。出力と指定された検査が期待結果に一致する場合、または不正な設計が必要な診断付きで拒否される場合に、テストを「一致」と数えます。各ステータスの意味はスイートの README を参照してください。
 
-最新の実行: 2027-01-01 04:15 UTC、スイートのコミット [`ecfba78`](https://github.com/kurochan001/kirimasim-tests/commit/ecfba786c4a87dff14d461fb000d92884d2edd96)、テスト23223件、[ワークフロー実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/53064608542)。
+最新の実行: 2027-01-02 03:37 UTC、スイートのコミット [`abb2a68`](https://github.com/kurochan001/kirimasim-tests/commit/abb2a68fee4f34d56aa28942909766991d36ed12)、テスト23224件、[ワークフロー実行](https://github.com/kurochan001/kirimasim-tests/actions/runs/53225244057)。
 
 ## シミュレータごとの最新結果
 
 各行と章別表の各列には、そのシミュレータの最新の実行記録を使います。実行日時、スイートのコミット、テスト数は異なる場合があります。古い結果の日時はそのまま保持し、最新の実行に含まれる結果としては扱いません。
 
-緑のworkflowは全テストの合格を意味しません。[Nightlyが緑でもDifferが残る理由](https://github.com/kurochan001/kirimasim-tests/blob/ecfba786c4a87dff14d461fb000d92884d2edd96/docs/faq.md#q11-why-can-nightly-be-green-with-differ-results)と、[区分・個別テストの確認先](https://github.com/kurochan001/kirimasim-tests/blob/ecfba786c4a87dff14d461fb000d92884d2edd96/docs/faq.md#q9-what-do-match-differ-known-difference-and-unsupported-mean)を読んでから件数を比較してください。
+緑のworkflowは全テストの合格を意味しません。[Nightlyが緑でもDifferが残る理由](https://github.com/kurochan001/kirimasim-tests/blob/abb2a68fee4f34d56aa28942909766991d36ed12/docs/faq.md#q11-why-can-nightly-be-green-with-differ-results)と、[区分・個別テストの確認先](https://github.com/kurochan001/kirimasim-tests/blob/abb2a68fee4f34d56aa28942909766991d36ed12/docs/faq.md#q9-what-do-match-differ-known-difference-and-unsupported-mean)を読んでから件数を比較してください。
 
 | シミュレータ | バージョン | 実行 (UTC) | スイート | 取り込み元 | 一致 (pass) | 不一致 (fail) | 既知の差異 (known) | 未対応 (unsupported) |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7) | 2027-01-01 04:15 | [`ecfba78`](https://github.com/kurochan001/kirimasim-tests/commit/ecfba786c4a87dff14d461fb000d92884d2edd96) | nightly | 13103 (57.1%) | 14 | 9834 | 0 |
-| Verilator | Verilator 5.055 devel rev v5.054-732-gfbe7eba7 | 2027-01-01 04:15 | [`ecfba78`](https://github.com/kurochan001/kirimasim-tests/commit/ecfba786c4a87dff14d461fb000d92884d2edd96) | nightly | 11898 (51.8%) | 30 | 11023 | 0 |
-| kirimasim | kirimasim 0.7.5 (commit cca53658c9c0), built with GNU 13.3.0 | 2027-01-01 04:15 | [`ecfba78`](https://github.com/kurochan001/kirimasim-tests/commit/ecfba786c4a87dff14d461fb000d92884d2edd96) | nightly | 22857 (99.6%) | 26 | 1 | 67 |
-| Lyra | Lyra (commit 8352817072eb) | 2027-01-01 04:15 | [`ecfba78`](https://github.com/kurochan001/kirimasim-tests/commit/ecfba786c4a87dff14d461fb000d92884d2edd96) | nightly | 20162 (87.8%) | 1098 | 0 | 1691 |
-| Xezim | xezim version 0.12.0 (commit aeb82d387db1) | 2027-01-01 04:15 | [`ecfba78`](https://github.com/kurochan001/kirimasim-tests/commit/ecfba786c4a87dff14d461fb000d92884d2edd96) | nightly | 18551 (80.8%) | 4369 | 0 | 31 |
+| Icarus Verilog | Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7) | 2027-01-02 03:37 | [`abb2a68`](https://github.com/kurochan001/kirimasim-tests/commit/abb2a68fee4f34d56aa28942909766991d36ed12) | nightly | 13103 (57.1%) | 14 | 9835 | 0 |
+| Verilator | Verilator 5.055 devel rev v5.054-744-g12f787ba | 2027-01-02 03:37 | [`abb2a68`](https://github.com/kurochan001/kirimasim-tests/commit/abb2a68fee4f34d56aa28942909766991d36ed12) | nightly | 11977 (52.2%) | 32 | 10943 | 0 |
+| kirimasim | kirimasim 0.7.6 (commit cd0e5b533eec), built with GNU 13.3.0 | 2027-01-02 03:37 | [`abb2a68`](https://github.com/kurochan001/kirimasim-tests/commit/abb2a68fee4f34d56aa28942909766991d36ed12) | nightly | 22859 (99.6%) | 25 | 1 | 67 |
+| Lyra | Lyra (commit 8454cd1958ca) | 2027-01-02 03:37 | [`abb2a68`](https://github.com/kurochan001/kirimasim-tests/commit/abb2a68fee4f34d56aa28942909766991d36ed12) | nightly | 20162 (87.8%) | 1098 | 0 | 1692 |
+| Xezim | xezim version 0.12.0 (commit 0dd53c229fe4) | 2027-01-02 03:37 | [`abb2a68`](https://github.com/kurochan001/kirimasim-tests/commit/abb2a68fee4f34d56aa28942909766991d36ed12) | nightly | 18928 (82.5%) | 3993 | 0 | 31 |
 
 ### 規格適合テスト一致率（従来集計とは別）
 
@@ -26,43 +26,67 @@
 
 | シミュレータ | 規格適合一致 | 不一致 / 既知 / 未対応 / 欠測 | D / O / 異常 / 未対応 / 欠測 | N/A |
 | --- | ---: | --- | --- | ---: |
-| Icarus Verilog | 13103/22951 (57.1%) | 14 / 9832 / 2 / 0 | 0 / 0 / 0 / 2 / 0 | 0 |
-| Verilator | 11898/22950 (51.8%) | 32 / 11020 / 0 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
-| kirimasim | 22859/22950 (99.6%) | 24 / 0 / 67 / 0 | 0 / 2 / 0 / 0 / 0 | 1 |
-| Lyra | 20162/22950 (87.9%) | 1097 / 0 / 1691 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
-| Xezim | 18551/22950 (80.8%) | 4369 / 0 / 30 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
+| Icarus Verilog | 13103/22952 (57.1%) | 14 / 9833 / 2 / 0 | 0 / 0 / 0 / 2 / 0 | 0 |
+| Verilator | 11977/22951 (52.2%) | 34 / 10940 / 0 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
+| kirimasim | 22861/22951 (99.6%) | 23 / 0 / 67 / 0 | 0 / 2 / 0 / 0 / 0 | 1 |
+| Lyra | 20162/22951 (87.8%) | 1097 / 0 / 1692 / 0 | 0 / 0 / 0 / 2 / 0 | 1 |
+| Xezim | 18928/22951 (82.5%) | 3993 / 0 / 30 / 0 | 0 / 0 / 2 / 0 / 0 | 1 |
 
 D＝関係図に沿う観測、O＝実体の所有関係に沿う観測。個別の判定と指紋は history.json と latest/*.json にあります。
 
-![期待結果に一致するテスト数](charts/overview.ja.svg?v=20270101T041553)
+![期待結果に一致するテスト数](charts/overview.ja.svg?v=20270102T033759)
 
-![一致したテストの割合](charts/rate.ja.svg?v=20270101T041553)
+![一致したテストの割合](charts/rate.ja.svg?v=20270102T033759)
 
 ## 最新の実行での変化
 
 同じシミュレータの前回実行では一致せず今回は一致したテストと、前回は一致したものの今回は一致しなくなったテストです。スイートに追加されたテストの件数は上の表に示します。
 
+### Verilator
+
+新たに一致（81件）: `ch15/test_delayed_nonblocking_event_repeat_counts_only_enabled_edges`, `ch15/test_nonblocking_event_zero_repeat_enqueues_in_current_nba`, `ch3/test_delay_rounded_to_element_precision`, `ch3/test_delay_scaled_by_unit_rounded_by_precision`, `ch3/test_time_unit_from_directive_or_keywords`, `ch3/test_time_value_rounding`, `ch3/test_timeunits_repeated_as_later_items`, `ch4/test_sched_intra_assignment_target`, `ch9/test_intra_assignment_repeat_nonblocking`, `ch9/test_intraassignment_repeat_counts_active_and_nba_edges_in_one_slot`, `ch9/test_intraassignment_repeat_counts_two_edges_at_one_time`, `ch9/test_runtime_realtime_delay_uses_package_task_time_scope`, `ch9/test_syntax_intra_assignment_timing_forms`, `ch9/test_time_literals_preserve_fraction_until_used_as_delays`, `ch9/test_virtual_timed_task_uses_time_scope_of_selected_method`, `gen/ch9/test_gen_repeat_capture_w129_array_known_edge_negative`, `gen/ch9/test_gen_repeat_capture_w129_array_known_edge_one`, `gen/ch9/test_gen_repeat_capture_w129_array_known_edge_three`, `gen/ch9/test_gen_repeat_capture_w129_array_known_edge_zero`, `gen/ch9/test_gen_repeat_capture_w129_array_known_named_one`, `gen/ch9/test_gen_repeat_capture_w129_array_known_named_three`, `gen/ch9/test_gen_repeat_capture_w129_slice_known_edge_negative`, `gen/ch9/test_gen_repeat_capture_w129_slice_known_edge_one`, `gen/ch9/test_gen_repeat_capture_w129_slice_known_edge_three`, `gen/ch9/test_gen_repeat_capture_w129_slice_known_edge_unknown`, `gen/ch9/test_gen_repeat_capture_w129_slice_known_edge_zero`, `gen/ch9/test_gen_repeat_capture_w129_slice_known_named_one`, `gen/ch9/test_gen_repeat_capture_w129_slice_known_named_three`, `gen/ch9/test_gen_repeat_capture_w31_array_known_edge_negative`, `gen/ch9/test_gen_repeat_capture_w31_array_known_edge_one`, `gen/ch9/test_gen_repeat_capture_w31_array_known_edge_three`, `gen/ch9/test_gen_repeat_capture_w31_array_known_edge_zero`, `gen/ch9/test_gen_repeat_capture_w31_array_known_named_one`, `gen/ch9/test_gen_repeat_capture_w31_array_known_named_three`, `gen/ch9/test_gen_repeat_capture_w31_slice_known_edge_negative`, `gen/ch9/test_gen_repeat_capture_w31_slice_known_edge_one`, `gen/ch9/test_gen_repeat_capture_w31_slice_known_edge_three`, `gen/ch9/test_gen_repeat_capture_w31_slice_known_edge_unknown`, `gen/ch9/test_gen_repeat_capture_w31_slice_known_edge_zero`, `gen/ch9/test_gen_repeat_capture_w31_slice_known_named_one`, `gen/ch9/test_gen_repeat_capture_w31_slice_known_named_three`, `gen/ch9/test_gen_repeat_capture_w33_array_known_edge_negative`, `gen/ch9/test_gen_repeat_capture_w33_array_known_edge_one`, `gen/ch9/test_gen_repeat_capture_w33_array_known_edge_three`, `gen/ch9/test_gen_repeat_capture_w33_array_known_edge_unknown`, `gen/ch9/test_gen_repeat_capture_w33_array_known_edge_zero`, `gen/ch9/test_gen_repeat_capture_w33_array_known_named_one`, `gen/ch9/test_gen_repeat_capture_w33_array_known_named_three`, `gen/ch9/test_gen_repeat_capture_w33_slice_known_edge_negative`, `gen/ch9/test_gen_repeat_capture_w33_slice_known_edge_one`, `gen/ch9/test_gen_repeat_capture_w33_slice_known_edge_three`, `gen/ch9/test_gen_repeat_capture_w33_slice_known_edge_zero`, `gen/ch9/test_gen_repeat_capture_w33_slice_known_named_one`, `gen/ch9/test_gen_repeat_capture_w33_slice_known_named_three`, `gen/ch9/test_gen_repeat_capture_w4_array_known_edge_negative`, `gen/ch9/test_gen_repeat_capture_w4_array_known_edge_one`, `gen/ch9/test_gen_repeat_capture_w4_array_known_edge_three`, `gen/ch9/test_gen_repeat_capture_w4_array_known_edge_unknown`, `gen/ch9/test_gen_repeat_capture_w4_array_known_edge_zero`, `gen/ch9/test_gen_repeat_capture_w4_array_known_named_one`, `gen/ch9/test_gen_repeat_capture_w4_array_known_named_three`, `gen/ch9/test_gen_repeat_capture_w4_slice_known_edge_negative`, `gen/ch9/test_gen_repeat_capture_w4_slice_known_edge_one`, `gen/ch9/test_gen_repeat_capture_w4_slice_known_edge_three`, `gen/ch9/test_gen_repeat_capture_w4_slice_known_edge_unknown`, `gen/ch9/test_gen_repeat_capture_w4_slice_known_edge_zero`, `gen/ch9/test_gen_repeat_capture_w4_slice_known_named_one`, `gen/ch9/test_gen_repeat_capture_w4_slice_known_named_three`, `gen/ch9/test_gen_repeat_capture_w65_array_known_edge_negative`, `gen/ch9/test_gen_repeat_capture_w65_array_known_edge_one`, `gen/ch9/test_gen_repeat_capture_w65_array_known_edge_three`, `gen/ch9/test_gen_repeat_capture_w65_array_known_edge_unknown`, `gen/ch9/test_gen_repeat_capture_w65_array_known_edge_zero`, `gen/ch9/test_gen_repeat_capture_w65_array_known_named_one`, `gen/ch9/test_gen_repeat_capture_w65_array_known_named_three`, `gen/ch9/test_gen_repeat_capture_w65_slice_known_edge_negative`, `gen/ch9/test_gen_repeat_capture_w65_slice_known_edge_one`, `gen/ch9/test_gen_repeat_capture_w65_slice_known_edge_three`, `gen/ch9/test_gen_repeat_capture_w65_slice_known_edge_zero`, `gen/ch9/test_gen_repeat_capture_w65_slice_known_named_one`, `gen/ch9/test_gen_repeat_capture_w65_slice_known_named_three`
+
+一致しなくなったテスト（2件）:
+
+- `ch23/test_port_collapse_wand_external_delay`: 不一致 (fail) — build failed: %Error-UNSUPPORTED: tests/ch23/test_port_collapse_wand_external_delay.sv:69:20: Unsupported tristate construct (not in propagation graph): VARREF 'n_ww_o'
+- `ch23/test_port_collapse_wor_external_delay`: 不一致 (fail) — build failed: %Error-UNSUPPORTED: tests/ch23/test_port_collapse_wor_external_delay.sv:70:20: Unsupported tristate construct (not in propagation graph): VARREF 'n_ww_o'
+
+### kirimasim
+
+新たに一致（2件）: `ch37/test_vpi_module_relations`, `ch37/test_vpi_ref_obj_actual_port_insts`
+
 ### Xezim
 
-新たに一致（1件）: `ch38/test_vpi_printf_reports_formatted_length_and_encoding_error`
+新たに一致（385件）: `ch13/test_a2_7_dynamic_override_specifiers`, `ch13/test_illegal_dynamic_override_specifier_in_interface_class`, `ch13/test_illegal_function_override_specifier_interface_class`, `ch13/test_task_declaration_grammar_and_nesting`, `ch16/test_multiclock_sequences`, `ch16/test_nexttime_always_eventually_alignment`, `ch16/test_procedural_assertion_no_glitch`, `ch16/test_property_formal_cast_sum_width`, `ch16/test_property_int_formal_one_element_queue`, `ch16/test_sampled_function_clock_inference`, `ch16/test_sequence_formal_cast_sum_width`, `ch16/test_sequence_int_formal_one_element_queue`, `ch17/test_checker_assume_set_excludes_captured_formal_and_inactive_child`, `ch18/test_illegal_qualifier_local_protected`, `ch18/test_illegal_qualifier_rand_randc`, `ch18/test_illegal_qualifier_static_static`, `ch18/test_object_stability_seeding`, `ch18/test_randc_solved_first_distribution`, `ch18/test_randsequence_result_syntactic_order`, `ch18/test_randsequence_statement_and_production_list_elements`, `ch18/test_randsequence_weights`, `ch19/test_cg_bin_syntax_all_forms`, `ch19/test_cg_coverage_event_kinds`, `ch19/test_cg_cross_matches_binds_before_or`, `ch19/test_cg_cross_matches_minimum_count`, `ch19/test_cg_cross_set_function_matches`, `ch19/test_cg_cross_with_policy`, `ch19/test_covergroup_cross_and_select_forms`, `ch21/test_file_fgetc_ungetc`, `ch21/test_file_read_functions_all_forms`, `ch21/test_file_read_functions_on_r_and_r_plus_descriptors`, `ch21/test_ungetc_pushback_and_failed_descriptor`, `ch26/test_std_package_access`, `ch27/test_class_in_generate_block`, `ch28/test_buf_not_constant_z_and_undriven_input`, `ch4/test_blocking_zero_delay_resumes_in_inactive`, `ch6/test_cast_casting_type_forms_and_const`, `ch6/test_data_type_scoped_and_reference_forms`, `ch6/test_dollar_cross_bin_matches_all_tuples`, `ch6/test_illegal_bitstream_cast_class_with_local_member`, `ch6/test_illegal_chandle_assigned_from_int`, `ch6/test_illegal_redeclaration`, `ch6/test_illegal_static_task_variable_initializer_no_keyword`, `ch7/test_array_invalid_index_read_chandle`, `ch7/test_unpacked_struct_defaults_and_net_initializer`, `ch8/test_class_declaration_grammar_forms`, `ch8/test_class_scope_nested_class_and_static_access`, `ch8/test_class_shallow_copy_random_state`, `ch8/test_class_typed_constructor_forms_and_specializations`, `ch8/test_class_virtual_dispatch_and_initial`, `ch8/test_class_virtual_override_of_nonvirtual_and_initial`, `ch8/test_extern_method_class_scope_current_specialization`, `ch8/test_illegal_abstract_class_new`, `ch8/test_illegal_cast_class_handle_to_integral`, `ch8/test_illegal_chandle_dereference`, `ch8/test_illegal_chandle_increment`, `ch8/test_illegal_class_extends_interface_class`, `ch8/test_illegal_class_extends_two_base_classes`, `ch8/test_illegal_class_extends_two_classes`, `ch8/test_illegal_class_handle_equality_with_int`, `ch8/test_illegal_class_implements_noninterface_class`, `ch8/test_illegal_class_implements_type_parameter`, `ch8/test_illegal_class_method_static_lifetime`, `ch8/test_illegal_class_method_virtual_twice`, `ch8/test_illegal_class_property_protected_and_local`, `ch8/test_illegal_class_property_rand_and_randc`, `ch8/test_illegal_class_property_static_twice`, `ch8/test_illegal_concrete_class_missing_pure_method`, `ch8/test_illegal_const_static_instance_constant`, `ch8/test_illegal_constraint_mode_via_interface_handle`, `ch8/test_illegal_constructor_default_name_conflict`, `ch8/test_illegal_constructor_default_outside_subclass`, `ch8/test_illegal_data_address_operator_does_not_create_chandle`, `ch8/test_illegal_data_address_operator_does_not_create_object_handle`, `ch8/test_illegal_default_depends_on_local_member`, `ch8/test_illegal_extends_default_without_default_argument`, `ch8/test_illegal_extends_nonvirtual_method`, `ch8/test_illegal_extern_argument_type_mismatch`, `ch8/test_illegal_extern_body_before_class`, `ch8/test_illegal_extern_body_outside_class_scope`, `ch8/test_illegal_extern_default_differs_from_prototype`, `ch8/test_illegal_extern_default_not_in_prototype`, `ch8/test_illegal_extern_header_mismatch`, `ch8/test_illegal_extern_method_two_bodies`, `ch8/test_illegal_extern_return_type_mismatch`, `ch8/test_illegal_extern_return_type_without_class_scope`, `ch8/test_illegal_final_class_extends`, `ch8/test_illegal_final_class_specialization_extended`, `ch8/test_illegal_final_derived_class_in_package_extended`, `ch8/test_illegal_final_method_overridden`, `ch8/test_illegal_handle_cast_to_chandle`, `ch8/test_illegal_handle_parameter_in_packed_dimension`, `ch8/test_illegal_implements_type_parameter`, `ch8/test_illegal_inherited_nonvirtual_method_for_interface`, `ch8/test_illegal_initial_method_overrides_pure_virtual`, `ch8/test_illegal_initial_method_overrides_virtual`, `ch8/test_illegal_interface_class_constraint`, `ch8/test_illegal_interface_class_constraint_block`, `ch8/test_illegal_interface_class_construction`, `ch8/test_illegal_interface_class_covergroup`、ほか285件
+
+一致しなくなったテスト（8件）:
+
+- `ch17/test_illegal_checker_captured_actual`: 不一致 (fail) — the design was accepted, but it is illegal
+- `ch17/test_illegal_checker_const_cast_actual_always_ff`: 不一致 (fail) — the design was accepted, but it is illegal
+- `ch17/test_illegal_checker_const_cast_actual_continuous`: 不一致 (fail) — the design was accepted, but it is illegal
+- `ch17/test_illegal_checker_covergroup_constant_actual`: 不一致 (fail) — the design was accepted, but it is illegal
+- `ch17/test_illegal_checker_covergroup_reference`: 不一致 (fail) — the design was accepted, but it is illegal
+- `ch19/test_illegal_cg_point_type_string`: 不一致 (fail) — the design was accepted, but it is illegal
+- `ch38/test_vpi_printf_reports_formatted_length_and_encoding_error`: 不一致 (fail) — output differs: line 2 is 'printed count=20 log contains=0', expected 'printed count=20 log contains=1'
+- `ch6/test_bitstream_cast_source_domain`: 不一致 (fail) — compile failed: Simulation error: tests/ch6/test_bitstream_cast_source_domain.sv:58:28: cannot cast a class handle to an integral type (IEEE 1800-2023 §8.28, §8.4)
 
 ## 章別の結果
 
-各セルは一致数／結果登録数で、known・unsupportedも分母に含みます。[8/10の具体例](https://github.com/kurochan001/kirimasim-tests/blob/ecfba786c4a87dff14d461fb000d92884d2edd96/docs/faq.md#q12-what-percentage-does-by-chapter-show)と、[要求カバレッジとの違い](https://github.com/kurochan001/kirimasim-tests/blob/ecfba786c4a87dff14d461fb000d92884d2edd96/docs/faq.md#q15-is-the-nightly-match-rate-requirement-coverage)を確認してください。
+各セルは一致数／結果登録数で、known・unsupportedも分母に含みます。[8/10の具体例](https://github.com/kurochan001/kirimasim-tests/blob/abb2a68fee4f34d56aa28942909766991d36ed12/docs/faq.md#q12-what-percentage-does-by-chapter-show)と、[要求カバレッジとの違い](https://github.com/kurochan001/kirimasim-tests/blob/abb2a68fee4f34d56aa28942909766991d36ed12/docs/faq.md#q15-is-the-nightly-match-rate-requirement-coverage)を確認してください。
 
-![章別の一致テスト数](charts/chapters.ja.svg?v=20270101T041553)
+![章別の一致テスト数](charts/chapters.ja.svg?v=20270102T033759)
 
 ## シミュレータごとの推移
 
-![Icarus Verilog：ステータス別の結果](charts/status-icarus.ja.svg?v=20270101T041553)
+![Icarus Verilog：ステータス別の結果](charts/status-icarus.ja.svg?v=20270102T033759)
 
-![Verilator：ステータス別の結果](charts/status-verilator.ja.svg?v=20270101T041553)
+![Verilator：ステータス別の結果](charts/status-verilator.ja.svg?v=20270102T033759)
 
-![kirimasim：ステータス別の結果](charts/status-kirimasim.ja.svg?v=20270101T041553)
+![kirimasim：ステータス別の結果](charts/status-kirimasim.ja.svg?v=20270102T033759)
 
-![Lyra：ステータス別の結果](charts/status-lyra.ja.svg?v=20270101T041553)
+![Lyra：ステータス別の結果](charts/status-lyra.ja.svg?v=20270102T033759)
 
-![Xezim：ステータス別の結果](charts/status-xezim.ja.svg?v=20270101T041553)
+![Xezim：ステータス別の結果](charts/status-xezim.ja.svg?v=20270102T033759)
 
 ## 最近の実行
 
@@ -70,6 +94,7 @@ D＝関係図に沿う観測、O＝実体の所有関係に沿う観測。個別
 
 | 実行 (UTC) | スイート | テスト数 | Icarus Verilog | Verilator | kirimasim | Lyra | Xezim |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [2027-01-02 03:37](https://github.com/kurochan001/kirimasim-tests/actions/runs/53225244057) | [`abb2a68`](https://github.com/kurochan001/kirimasim-tests/commit/abb2a68fee4f34d56aa28942909766991d36ed12) | 23224 | 13103 | 11977 (+81 −2) `5.055 devel 12f787b` | 22859 (+2 −0) `cd0e5b533` | 20162 `8454cd195` | 18928 (+385 −8) `0dd53c229` |
 | [2027-01-01 04:15](https://github.com/kurochan001/kirimasim-tests/actions/runs/53064608542) | [`ecfba78`](https://github.com/kurochan001/kirimasim-tests/commit/ecfba786c4a87dff14d461fb000d92884d2edd96) | 23223 | 13103 | 11898 `5.055 devel fbe7eba` | 22857 `cca53658c` | 20162 `835281707` | 18551 (+1 −0) `aeb82d387` |
 | [2026-12-31 04:53](https://github.com/kurochan001/kirimasim-tests/actions/runs/52870893562) | [`eea292d`](https://github.com/kurochan001/kirimasim-tests/commit/eea292de2aa6fb107127ade39b060a96949d2185) | 23223 | 13103 | 11898 `5.055 devel 9921a88` | 22857 (+7 −0) `6a1240968` | 20162 (+2 −0) `caab7ab65` | 18550 (+68 −1) `d272f3605` |
 | [2026-12-30 08:18](https://github.com/kurochan001/kirimasim-tests/actions/runs/52703142780) | [`eea292d`](https://github.com/kurochan001/kirimasim-tests/commit/eea292de2aa6fb107127ade39b060a96949d2185) | 23223 | 13103 | 11898 | 22850 (+1 −0) `117423ec1` | 20160 | 18483 (+273 −2) `51ef87363` |
@@ -99,7 +124,6 @@ D＝関係図に沿う観測、O＝実体の所有関係に沿う観測。個別
 | [2026-12-10 10:51](https://github.com/kurochan001/kirimasim-tests/actions/runs/48503787624) | [`c1bfecc`](https://github.com/kurochan001/kirimasim-tests/commit/c1bfecce95a5f86a33f96e29dafc633d0670cded) | 23130 | 12445 (+93 −1) `14.0 devel 7a93fe4` | 11807 `5.055 devel a4fe542` | 18905 | 19556 (+46 −0) `2c25f65a3` | — |
 | [2026-12-09 06:27](https://github.com/kurochan001/kirimasim-tests/actions/runs/48226255735) | [`c1bfecc`](https://github.com/kurochan001/kirimasim-tests/commit/c1bfecce95a5f86a33f96e29dafc633d0670cded) | 23130 | 12353 `14.0 devel 560a289` | 11807 `5.055 devel fe8c5b0` | 18905 `2fc029a53` | 19510 (+36 −0) `9e5402cb5` | — |
 | [2026-12-08 09:12](https://github.com/kurochan001/kirimasim-tests/actions/runs/48002501368) | [`c1bfecc`](https://github.com/kurochan001/kirimasim-tests/commit/c1bfecce95a5f86a33f96e29dafc633d0670cded) | 23130 | 12353 (+1 −0) `14.0 devel ec8436c` | 11807 (+14 −9) `5.055 devel 822dc1e` | 18905 `6351c8286` | 19474 (+14 −0) `9f236c66d` | — |
-| [2026-12-07 04:11](https://github.com/kurochan001/kirimasim-tests/actions/runs/47728073130) | [`6cbd8f1`](https://github.com/kurochan001/kirimasim-tests/commit/6cbd8f1df3f42b8a46321c580d03dabb4e863dfc) | 23130 | 12352 (+0 −1) `14.0 devel 226425a` | 11802 (+32 −0) `5.055 devel 9cc4d2c` | 18905 (+68 −0) `8c789ccfa` | 19460 `8970056a0` | — |
 
 ## ファイル
 

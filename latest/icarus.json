@@ -1,9 +1,9 @@
 {
  "name": "Icarus Verilog",
  "version": "Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)",
- "time": "2027-01-01T04:15:53Z",
- "suite_commit": "ecfba786c4a87dff14d461fb000d92884d2edd96",
- "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/53064608542",
+ "time": "2027-01-02T03:37:59Z",
+ "suite_commit": "abb2a68fee4f34d56aa28942909766991d36ed12",
+ "run_url": "https://github.com/kurochan001/kirimasim-tests/actions/runs/53225244057",
  "tests": {
   "ch10/test_a6_7_1_assignment_pattern_keys": "known",
   "ch10/test_adder_edge_cases": "pass",
@@ -5114,6 +5114,7 @@
   "ch37/test_vpi_memory_word_relation_returns_logic_variables_for_negative_bounds": "known",
   "ch37/test_vpi_mod_path_relations_delays": "known",
   "ch37/test_vpi_modport_specify_paths_belong_to_enclosing_module": "known",
+  "ch37/test_vpi_module_default_decay_time": "known",
   "ch37/test_vpi_module_defparam_alias_clocking_relations": "known",
   "ch37/test_vpi_module_hierarchy": "pass",
   "ch37/test_vpi_module_instance_relations": "known",
@@ -22961,12 +22962,12 @@
   "counts": {
    "pass": 13103,
    "fail": 14,
-   "known": 9832,
+   "known": 9833,
    "unsupported": 2,
    "not_run": 0
   },
   "numerator": 13103,
-  "denominator": 22951,
+  "denominator": 22952,
   "complete": true,
   "interpretation": {
    "ch37/test_vpi_program_scalar_interface_port_relation": {
@@ -22996,7 +22997,7 @@
   },
   "not_applicable": [],
   "raw_not_applicable_present": 0,
-  "recorded_core": 22951,
-  "expected_core": 22951
+  "recorded_core": 22952,
+  "expected_core": 22952
  }
 }
