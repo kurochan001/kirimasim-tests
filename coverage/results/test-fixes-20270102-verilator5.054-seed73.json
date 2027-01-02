@@ -1,0 +1,48 @@
+{
+ "simulator": "verilator",
+ "name": "Verilator",
+ "version": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "tests": {
+  "ch25/test_illegal_virtual_interface_component_in_always_event_control": {
+   "status": "known",
+   "reason": "the design was accepted, but it is illegal",
+   "inputs_sha256": "ebe4cb85ea0b05d638e0a26cb24e007a781d4a6b91bc17e283e0294c67c58160"
+  },
+  "ch25/test_illegal_virtual_interface_component_in_always_ff": {
+   "status": "known",
+   "reason": "the design was accepted, but it is illegal",
+   "inputs_sha256": "9db675bed61c593c08a53195e2d06086a88c014fbc6bb8b8e43e2d0ea3b67dd0"
+  },
+  "ch37/test_vpi_assertion_objects": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_assertion_objects.sv:56:14: Unsupported or unknown PLI call: '$vt_assertions'",
+   "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c"
+  },
+  "ch37/test_vpi_instance_assertion_members": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_instance_assertion_members.sv:53:5: Unsupported or unknown PLI call: '$vt_watch'",
+   "inputs_sha256": "e05fcb9ec05230fe58d5a41fd5ab1d52d466f8eaca4c759037e2c0c5c53abb4d"
+  },
+  "ch37/test_vpi_module_default_decay_time": {
+   "status": "known",
+   "reason": "build failed: %Error-UNSUPPORTED: tests/ch37/test_vpi_module_default_decay_time.sv:24:3: Unsupported: trireg",
+   "inputs_sha256": "e43e4fec25dfefe435019517b494da254feba46c41c14ca38813c15e1b1a1adb"
+  },
+  "ch37/test_vpi_module_relations": {
+   "status": "known",
+   "reason": "build failed: %Error: tests/ch37/test_vpi_module_relations.sv:40:14: Unsupported or unknown PLI call: '$vt_module'",
+   "inputs_sha256": "bcbe1d503771374a278975796b857b6ce9cf81498be63ed1c59b4ae54675ad71"
+  },
+  "ch37/test_vpi_ref_obj_actual_port_insts": {
+   "status": "known",
+   "reason": "build failed: %Error: Verilator internal fault, sorry. Suggest trying --debug --gdbbt",
+   "inputs_sha256": "a42800a9cbc67360d360bea61fd7c40e3b6ecc2a9d6cf04051cfc64d4a474c13"
+  }
+ },
+ "generated_at": "2027-01-02T00:29:49.325814+00:00",
+ "runner_sha256": "11bc239d2994285bf8d054e17aac8b031af2d69ef1ed82745aae2c03cc747de5",
+ "runner_changed": false,
+ "configuration": {
+  "seed": 73
+ }
+}

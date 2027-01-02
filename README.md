@@ -35,12 +35,12 @@ This suite checks the simulation semantics of **IEEE 1800-2023 SystemVerilog**. 
 
 ## Test progress
 
-The suite has **23,223 tests** across 38 chapters, including [22,951 simulation tests and 272 formal tests](#contents). Reviewed test observations cover **12,327 of 12,332 requirements (99.96%)** in the [ledger](coverage/README.en.md).
+The suite has **23,224 tests** across 38 chapters, including [22,952 simulation tests and 272 formal tests](#contents). Reviewed test observations cover **12,327 of 12,332 requirements (99.96%)** in the [ledger](coverage/README.en.md).
 
 | Evidence | Confirmed in any environment | Confirmed with the three public tools |
 | --- | ---: | ---: |
 | [December 30, 2026 rerun](docs/nightly-results.en.md#latest-verified-checkpoint) | 10,149 (82.30%) | 5,782 (46.89%) |
-| [Cumulative qualifying runs](docs/behavior-coverage-summary.en.md) | **11,163 (90.52%)** | **6,810 (55.22%)** |
+| [Cumulative qualifying runs](docs/behavior-coverage-summary.en.md) | **11,173 (90.60%)** | **6,810 (55.22%)** |
 
 The rerun combines [five simulators in Nightly](https://github.com/kurochan001/kirimasim-tests/actions/runs/52703142780) with [SymbiYosys v0.68](coverage/results/formal-recheck-20261230-sby.json) on suite `eea292de2`. All 272 formal tests passed. The three public tools are Icarus Verilog, Verilator and SymbiYosys. A requirement counts once per column. Both columns exclude results of uncertain provenance.
 
@@ -94,15 +94,15 @@ In the [December 30 Nightly](docs/nightly-results.en.md#latest-verified-checkpoi
 <summary>Inventory by chapter and fixed release</summary>
 
 <!-- suite-stats:begin -->
-The suite has **23223 tests** in 38 chapters. 15289 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
+The suite has **23224 tests** in 38 chapters. 15289 of them are generated. The [generator catalog](docs/generators.md) lists their current counts and scope.
 
 | Expected result recorded with | Tests |
 | --- | ---: |
 | Icarus Verilog 13.0 (`iverilog@13.0` in `:oracle:`) | 10585 |
 | Verilator 5.052 or 5.054, with no Icarus Verilog 13.0 oracle recorded | 3702 |
-| The standard only, with no fixed-release simulator oracle recorded | 8936 |
+| The standard only, with no fixed-release simulator oracle recorded | 8937 |
 
-6175 tests depend on x or z values (`:fourstate: yes`). 1317 tests include C code. 501 use DPI (`:dpi_c:`) and 821 use VPI (`:vpi_c:`). A test can use both. 3158 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 249 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
+6175 tests depend on x or z values (`:fourstate: yes`). 1318 tests include C code. 501 use DPI (`:dpi_c:`) and 822 use VPI (`:vpi_c:`). A test can use both. 3158 tests are illegal designs, which a simulator has to reject (`:should_fail_because:`). 187 tests check the exit code of the simulation (`:expected_exit:`). 127 tests list additional source or include files (`:files:`), 5 define macros (`:defines:`), 9 name include directories (`:incdirs:`), 249 name the top-level module or configuration (`:top_module:`), and 1318 pass arguments to the simulation (`:args:`). Every test has been checked against the standard by an AI model (`:spec_check: ai`); none has been checked by a person yet.
 
 | Clause | Title | Tests | Icarus | Verilator | Standard only |
 | ---: | --- | ---: | ---: | ---: | ---: |
@@ -140,7 +140,7 @@ The suite has **23223 tests** in 38 chapters. 15289 of them are generated. The [
 | 34 | Protected envelopes | 59 | 31 | 2 | 26 |
 | 35 | Direct programming interface | 492 |  | 145 | 347 |
 | 36 | Programming language interface (PLI/VPI) overview | 105 | 36 | 22 | 47 |
-| 37 | VPI object model diagrams | 306 | 20 | 1 | 285 |
+| 37 | VPI object model diagrams | 307 | 20 | 1 | 286 |
 | 38 | VPI routine definitions | 279 | 70 | 10 | 199 |
 | 39 | Assertion API | 51 |  | 1 | 50 |
 | 40 | Code coverage control and API | 46 | 1 | 3 | 42 |

@@ -75,14 +75,14 @@ static void member(int which, const char *assertion, PLI_INT32 type)
     }
     /* vpi_get_str can reuse its buffer, so each string is copied first. */
     snprintf(file, sizeof file, "%s", vpi_get_str(vpiFile, inst) != NULL
-             ? vpi_get_str(vpiFile, inst) : "(none)");
+             ? base_name(vpi_get_str(vpiFile, inst)) : "(none)");
     snprintf(decl, sizeof decl, "%s",
              name_of(vpi_handle(type == vpiPropertyInst ? vpiPropertyDecl : vpiSequenceDecl,
                                 inst)));
     m = vpi_handle(vpiInstance, inst);
     vpi_printf((PLI_BYTE8 *)"%s in %s: declaration %s, file %s, start line of %s %d, "
                             "instance %s\n", labels[which], assertion, decl,
-               base_name(file), assertion,
+               file, assertion,
                vpi_get(vpiStartLine, inst) == vpi_get(vpiStartLine, as),
                m != NULL && vpi_get_str(vpiFullName, m) != NULL ? vpi_get_str(vpiFullName, m)
                : "NULL");

@@ -112,13 +112,13 @@ static void details(vpiHandle h, vpiHandle top)
         by_name_h = vpi_handle_by_name((PLI_BYTE8 *)TOP ".a_expl", NULL);
         inst = vpi_handle(vpiInstance, h);
         snprintf(full, sizeof full, "%s", vpi_get_str(vpiFullName, h));
-        snprintf(file, sizeof file, "%s", vpi_get_str(vpiFile, h));
+        snprintf(file, sizeof file, "%s", base_name(vpi_get_str(vpiFile, h)));
         vpi_printf((PLI_BYTE8 *)"a_expl: by name the same %d, full name %s, instance is the "
                    "module %d, file %s, lines %d to %d\n",
                    by_name_h != NULL && vpi_compare_objects(by_name_h, h) == 1,
                    full,
                    inst != NULL && top != NULL && vpi_compare_objects(inst, top) == 1,
-                   base_name(file), (int)vpi_get(vpiStartLine, h),
+                   file, (int)vpi_get(vpiStartLine, h),
                    (int)vpi_get(vpiEndLine, h));
     }
 }

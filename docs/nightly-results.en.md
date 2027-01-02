@@ -30,7 +30,7 @@ The [December 30, 2026 Nightly](https://github.com/kurochan001/kirimasim-tests/a
 
 The [rerun in the README](../README.md#test-progress) combines this Nightly with the formal tests. The [cumulative totals](behavior-coverage-summary.en.md) also include pinned releases and targeted checks with matching runner and input hashes. Historical totals also exclude results of uncertain provenance.
 
-Run this command from the repository root to reproduce the rerun row from the six saved files.
+Check out commit `78729ead8` and run this command from the repository root to reproduce the rerun row from the six saved files. The [tests corrected on January 2, 2027](history.md#2027-01-02) have new inputs, so a later commit gives a lower count.
 
 ```sh
 python3 tools/behavior_coverage.py --require-source-reviewed \

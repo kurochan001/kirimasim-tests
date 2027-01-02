@@ -6,7 +6,7 @@
 
 Resume from [the README](README.md), the [runner and contributor reference](docs/suite-reference.md) and the [December 30 history](docs/history.md#2026-12-30). Earlier handoffs describe past runs and follow-up lists. The [owner’s rules](#rules-of-the-owner) still apply.
 
-- The suite has 23,223 tests. With the December 30 reruns and Nightly evidence, the [coverage summary](docs/behavior-coverage-summary.en.md) records passes for 11,163 of 12,332 requirements. Icarus Verilog, Verilator or SymbiYosys confirmed 6,810 of them.
+- The suite has 23,224 tests. With the December 30 reruns and Nightly evidence and the [tests corrected on January 2, 2027](docs/history.md#2027-01-02), the [coverage summary](docs/behavior-coverage-summary.en.md) records passes for 11,173 of 12,332 requirements. Icarus Verilog, Verilator or SymbiYosys confirmed 6,810 of them.
 - The [chapter matrix](docs/chapter-cross-matrix.en.md#execution-policy) uses the full selection from kirimasim `b6266ce0efea`. All 4,583 selected cases passed. Check the suite revision on the [results branch](https://github.com/kurochan001/kirimasim-tests/tree/results) before comparing full runs.
 - Exclude results of uncertain provenance from storage, coverage and publication. Revisit earlier comparisons using the standard and independent controls.
 - [#130](https://github.com/kurochan001/kirimasim-tests/issues/130) tracks WCP and CDSP integration. [#131](https://github.com/kurochan001/kirimasim-tests/issues/131) needs owner review before any Surfer report. Keep [#137](https://github.com/kurochan001/kirimasim-tests/issues/137) open for future clarification. No external inquiry has been authorized.

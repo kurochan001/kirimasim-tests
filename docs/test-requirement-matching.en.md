@@ -6,7 +6,7 @@
 
 [Summary of requirement coverage](behavior-coverage-summary.en.md) / [Matching ledger of all tests](../coverage/test-matching/) / [Problems found by the content review](existing-test-matching-review-20261022.en.md)
 
-For all 23223 tests, candidate requirements were listed from the clauses that each test cites. 7530 tests have a registered mapping that is based on their stimulus and expected result; 15693 tests have none.
+For all 23224 tests, candidate requirements were listed from the clauses that each test cites. 7531 tests have a registered mapping that is based on their stimulus and expected result; 15693 tests have none.
 
 The mapping of all tests on the basis of what they verify is not complete. The candidates are listed automatically. A candidate is not an approved mapping. The number of registered tests counts tests that are mapped to at least one requirement. It is not the number of tests whose whole content has been reviewed. Further observations of the same test, and further tests that verify the same requirement, are recorded step by step.
 
@@ -73,7 +73,7 @@ For 1493 tests, the range that was checked and the decision are recorded in the 
 - ch34: 59 tests in all, 59 with a registered mapping, 0 without one.
 - ch35: 492 tests in all, 191 with a registered mapping, 301 without one.
 - ch36: 105 tests in all, 90 with a registered mapping, 15 without one.
-- ch37: 306 tests in all, 286 with a registered mapping, 20 without one.
+- ch37: 307 tests in all, 287 with a registered mapping, 20 without one.
 - ch38: 279 tests in all, 170 with a registered mapping, 109 without one.
 - ch39: 51 tests in all, 43 with a registered mapping, 8 without one.
 - ch40: 46 tests in all, 36 with a registered mapping, 10 without one.

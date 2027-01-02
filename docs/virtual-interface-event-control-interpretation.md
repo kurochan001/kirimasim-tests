@@ -13,8 +13,10 @@ IEEE 1800-2023 の25.9は、仮想インタフェースを通して届く要素�
 
 ## テスト
 
-[`test_illegal_virtual_interface_component_in_always_event_control`](../tests/ch25/test_illegal_virtual_interface_component_in_always_event_control.sv) と [`test_illegal_virtual_interface_component_in_always_ff`](../tests/ch25/test_illegal_virtual_interface_component_in_always_ff.sv) は読み方aに従い、イベント制御の行でのエラーを求めます。テストは変更せず、どちらも[読み方が割れるテストの台帳](interpretation-splits.md)に載せます。この二つのテストの不一致だけでは、シミュレータの不具合とは判断できません。
+[`test_illegal_virtual_interface_component_in_always_event_control`](../tests/ch25/test_illegal_virtual_interface_component_in_always_event_control.sv) と [`test_illegal_virtual_interface_component_in_always_ff`](../tests/ch25/test_illegal_virtual_interface_component_in_always_ff.sv) は読み方aに従い、イベント制御の行でのエラーを求めます。期待値は変えず、どちらも[読み方が割れるテストの台帳](interpretation-splits.md)に載せます。仮想インタフェース `v` は宣言で初期化します。宣言での初期化はどのプロシージャよりも先に終わるため（6.21）、時刻0の代入の順序は結果に影響しません。この二つのテストの不一致だけでは、シミュレータの不具合とは判断できません。
 
 ## 観測
 
-kirimasim `053feadaa250` は読み方bに従い、[動作の一覧の D10](https://github.com/kurochan001/kirimasim/blob/053feadaa250/docs/spec/UNSPECIFIED_BEHAVIOR.ja.md) と [#208](https://github.com/kurochan001/kirimasim/issues/208) にその判断を記しています。どちらのテストも、`initial` が `v` に代入する前に待ち始めるため、時刻0に `null virtual interface` で止まり、終了コードは1です。Verilator 5.054も、この二つの設計を受け付けます。
+kirimasim 0.7.6（`52ed108f77e2`）は読み方bに従い、[動作の一覧の D10](https://github.com/kurochan001/kirimasim/blob/52ed108f77e2/docs/spec/UNSPECIFIED_BEHAVIOR.ja.md) と [#208](https://github.com/kurochan001/kirimasim/issues/208) にその判断を記しています。どちらの設計も受け付けて最後まで実行し、終了コードは0です。Verilator 5.054も同じです。
+
+2027-01-02より前のテストは、`initial` の中で `v` に代入していました。kirimasim では代入より先に待ち始めて時刻0に `null virtual interface` で止まり、設計を受け付けたのかどうかを結果から読み取れませんでした。

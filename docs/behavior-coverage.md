@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` が `coverage/` の台帳と実行証跡から生成します。 [集計概要](behavior-coverage-summary.md) / [全要求の抽出結果](requirement-extraction.md) / [管理手順](../coverage/README.md) / [節の引用数](coverage-depth.ja.md)
 
-要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 55.22%、全環境での実行確認 90.52%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
+要求行の対応とPASSの証拠を数えています。[設計と実行の違い](faq.md#q16-how-do-design-and-execution-coverage-differ)を読み、テスト本数や一つのツールの一致率と区別してください。 **全規格の要求台帳ベース（暫定）: 設計 99.96%、Icarus Verilog・Verilator・SymbiYosysによる実行確認 55.22%、全環境での実行確認 90.60%。** 解釈保留・未対応を分母に含めます。意味の重複整理前の値で、以下の確定値とは区別します。
 
 
 **要求カバレッジ（テスト設計）: 未確定（資料確認済み。解釈保留と要求の重複整理が残る）。** 規格要求の実行確認率: 未確定。 節の引用やテスト本数を、全動作の網羅率に換算しません。
@@ -17,7 +17,7 @@
 - 解釈保留: 2 論点、2 節、5 登録行。保留を完了・テスト対応済みに数えません。
 - 規定部分の解釈保留なし: 1701/1703 見出し (99.88%)。資料確認率・動作網羅率とは別です。
 - 登録済み動作に対する要求カバレッジ（テスト設計）: 12327/12332 (99.96%)。
-- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11163/12332 (90.52%)。
+- 登録済み動作のうち、現行入力に対応するパス結果の記録があるもの: 11173/12332 (90.60%)。
 - 登録済みだがテスト未対応: 5 動作。
 
 登録済み動作だけの割合は規格全体の割合ではありません。親節の導入本文も独立した 調査対象です。図・表・構文・例外・エラー・他節参照を調べ、要求を分解して初めて その見出しを完了にできます。ツール依存・未実装は自動的な除外理由になりません。
@@ -103,8 +103,8 @@
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3075/12332 動作確認、古い入力との対応 591 件。
-- `full-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:10:42.426878+00:00` / 9745/12332 動作確認、古い入力との対応 50 件。
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3075/12332 動作確認、古い入力との対応 623 件。
+- `full-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:10:42.426878+00:00` / 9723/12332 動作確認、古い入力との対応 84 件。
 - `handle-equality-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:21:56.180203+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `header-scope-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T17:37:40.387947+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `identifier-1024-isolated-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:05:27.695853+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
@@ -140,7 +140,7 @@
 - `language-gaps-al-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:12:47.599636+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `language-gaps-am-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:25:35.776303+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-an-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:21:14.819131+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `language-gaps-ao-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:36:06.436467+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `language-gaps-ao-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:36:06.436467+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `language-gaps-aq-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:44:20.723530+00:00` / 1/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-as-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:51:03.989081+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `language-gaps-as-20261124-sby.json`: `SBY v0.68` / `2026-11-24T01:01:30.480072+00:00` / 2/12332 動作確認、古い入力との対応 0 件。
@@ -250,13 +250,13 @@
 - `nba-boundaries-20261119h-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:44:38.151064+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `negative-power-controls-20261119l-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:05:52.617864+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 動作確認、古い入力との対応 5 件。
-- `nightly-52649079950-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T01:14:32.377326+00:00` / 2824/12332 動作確認、古い入力との対応 46 件。
-- `nightly-52649079950-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T01:47:02.063064+00:00` / 3932/12332 動作確認、古い入力との対応 46 件。
-- `nightly-52703142780-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T07:31:52.584408+00:00` / 2830/12332 動作確認、古い入力との対応 0 件。
-- `nightly-52703142780-kirimasim.json`: `kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0` / `2026-12-30T08:17:24.342482+00:00` / 9772/12332 動作確認、古い入力との対応 0 件。
-- `nightly-52703142780-lyra.json`: `Lyra (commit 388adebdc273)` / `2026-12-30T07:46:54.142003+00:00` / 4827/12332 動作確認、古い入力との対応 0 件。
-- `nightly-52703142780-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T08:04:50.958820+00:00` / 3935/12332 動作確認、古い入力との対応 0 件。
-- `nightly-52703142780-xezim.json`: `xezim version 0.11.8 (commit 51ef873639f4)` / `2026-12-30T07:49:53.049119+00:00` / 5084/12332 動作確認、古い入力との対応 0 件。
+- `nightly-52649079950-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T01:14:32.377326+00:00` / 2824/12332 動作確認、古い入力との対応 80 件。
+- `nightly-52649079950-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T01:47:02.063064+00:00` / 3932/12332 動作確認、古い入力との対応 80 件。
+- `nightly-52703142780-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T07:31:52.584408+00:00` / 2830/12332 動作確認、古い入力との対応 34 件。
+- `nightly-52703142780-kirimasim.json`: `kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0` / `2026-12-30T08:17:24.342482+00:00` / 9750/12332 動作確認、古い入力との対応 34 件。
+- `nightly-52703142780-lyra.json`: `Lyra (commit 388adebdc273)` / `2026-12-30T07:46:54.142003+00:00` / 4827/12332 動作確認、古い入力との対応 34 件。
+- `nightly-52703142780-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T08:04:50.958820+00:00` / 3935/12332 動作確認、古い入力との対応 34 件。
+- `nightly-52703142780-xezim.json`: `xezim version 0.11.8 (commit 51ef873639f4)` / `2026-12-30T07:49:53.049119+00:00` / 5084/12332 動作確認、古い入力との対応 34 件。
 - `null-instance-access-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:28.202942+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `optional-lexical-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:42:53.252911+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `oracle-tokens-2-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T22:25:00.780016+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
@@ -352,6 +352,10 @@
 - `test-fixes-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-29T22:05:47.933603+00:00` / 21/12332 動作確認、古い入力との対応 0 件。
 - `test-fixes-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:06:57.329802+00:00` / 11/12332 動作確認、古い入力との対応 0 件。
 - `test-fixes-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:06:57.329805+00:00` / 11/12332 動作確認、古い入力との対応 0 件。
+- `test-fixes-20270102-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2027-01-02T00:29:36.172753+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `test-fixes-20270102-kirimasim-52ed108f.json`: `kirimasim 0.7.6 (commit 52ed108f77e2), built with AppleClang 21.0.0.21000101` / `2027-01-02T00:29:37.206464+00:00` / 32/12332 動作確認、古い入力との対応 0 件。
+- `test-fixes-20270102-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2027-01-02T00:29:49.307628+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `test-fixes-20270102-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2027-01-02T00:29:49.325814+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `test-issues-113-120-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:13:01.083136+00:00` / 3/12332 動作確認、古い入力との対応 4 件。
 - `test-issues-113-120-dependent-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:17:09.430691+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
 - `test-side-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T22:19:56.029070+00:00` / 0/12332 動作確認、古い入力との対応 1 件。
@@ -367,8 +371,8 @@
 - `uvm-sv-repro-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:47:17.750647+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vector-bits-empty-config-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-04T21:27:28.302334+00:00` / 2/12332 動作確認、古い入力との対応 4 件。
 - `vector-net-access-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:29:09.154423+00:00` / 0/12332 動作確認、古い入力との対応 3 件。
-- `vifsense-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:58:01.691798+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
-- `virtual-sensitivity-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:26:04.629875+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
+- `vifsense-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:58:01.691798+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
+- `virtual-sensitivity-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:26:04.629875+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `vpi-checkpoint-phases-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:40:14.129882+00:00` / 0/12332 動作確認、古い入力との対応 2 件。
 - `vpi-covered-count-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:17:06.279863+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
 - `vpi-delay-ownership-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:31:31.397763+00:00` / 0/12332 動作確認、古い入力との対応 0 件。
@@ -92262,7 +92266,7 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-002
 
-`37.5` / `normal` / テスト対応あり・実行未確認
+`37.5` / `normal` / 実行確認あり
 
 37.5は、moduleからexpressionへの1対1の関係を、タグvpiIndexで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -92270,11 +92274,11 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 規定の性質: `definition`。
 
-- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組とdecaytime50を照合し、array index実値とnonarrayの直接NULL比較を確認する。
+- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組を照合し、array index実値とnonarrayの直接NULL比較を確認する。
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-003
 
-`37.5` / `normal` / テスト対応あり・実行未確認
+`37.5` / `normal` / 実行確認あり
 
 37.5は、moduleからclocking blockへの1対1の関係を、タグvpiGlobalClockingで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -92282,11 +92286,11 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 規定の性質: `definition`。
 
-- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組とdecaytime50を照合し、array index実値とnonarrayの直接NULL比較を確認する。
+- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組を照合し、array index実値とnonarrayの直接NULL比較を確認する。
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-004
 
-`37.5` / `normal` / テスト対応あり・実行未確認
+`37.5` / `normal` / 実行確認あり
 
 37.5は、moduleからclocking blockへの1対1の関係を、タグvpiDefaultClockingで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -92294,11 +92298,11 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 規定の性質: `definition`。
 
-- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組とdecaytime50を照合し、array index実値とnonarrayの直接NULL比較を確認する。
+- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組を照合し、array index実値とnonarrayの直接NULL比較を確認する。
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-005
 
-`37.5` / `normal` / テスト対応あり・実行未確認
+`37.5` / `normal` / 実行確認あり
 
 37.5は、moduleからexpression/distributionへの1対1の関係を、タグvpiDefaultDisableIffで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -92306,7 +92310,7 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 規定の性質: `definition`。
 
-- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組とdecaytime50を照合し、array index実値とnonarrayの直接NULL比較を確認する。
+- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組を照合し、array index実値とnonarrayの直接NULL比較を確認する。
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-006
 
@@ -92682,7 +92686,7 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-037
 
-`37.5` / `normal` / テスト対応あり・実行未確認
+`37.5` / `normal` / 実行確認あり
 
 37.5は、moduleからalias statementへの1対多の関係を、37.3で導かれるタグなしのアクセス型(alias statement)で定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -92690,7 +92694,7 @@ vpi_iterate にタグを付けた1対多関係の場合は、そのタグを使�
 
 規定の性質: `definition`。
 
-- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組とdecaytime50を照合し、array index実値とnonarrayの直接NULL比較を確認する。
+- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組を照合し、array index実値とnonarrayの直接NULL比較を確認する。
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-038
 
@@ -92750,11 +92754,11 @@ moduleは、vpiDefDecayTimeをintegerとして持つ(既定の減衰時間)。37
 
 規定の性質: `definition`。
 
-- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組とdecaytime50を照合し、array index実値とnonarrayの直接NULL比較を確認する。
+- [test_vpi_module_default_decay_time.sv](../tests/ch37/test_vpi_module_default_decay_time.sv): \`default_decay_timeの値が異なる2つのmoduleでvpiDefDecayTimeを読み、leafの120とtopの50を区別する。この指令は参考の附属書E.2にあるため、不一致だけでは不適合と判断しない。
 
 ### SV2023-37.5-EXTRACT-MODULE-INDEX
 
-`37.5` / `normal` / テスト対応あり・実行未確認
+`37.5` / `normal` / 実行確認あり
 
 vpiIndex NULL は、モジュールが配列要素である場合、モジュール配列のインデックスを返します。
 
@@ -96074,7 +96078,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-004
 
-`37.15` / `normal` / テスト対応あり・実行未確認
+`37.15` / `normal` / 実行確認あり
 
 37.15は、reference objectからportsへの1対多の関係を、タグvpiPortInstで定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -96082,7 +96086,7 @@ vpiScalar / vpiVectorは、ポートが1ビットかそれ以上のビットを�
 
 規定の性質: `definition`。
 
-- [test_vpi_ref_obj_actual_port_insts.sv](../tests/ch37/test_vpi_ref_obj_actual_port_insts.sv) : インタフェースポート b の ref obj は、c1 と c2 のポート i を表す2つの vpiPortInst ハンドルを反復し、それぞれ親は所属するインスタンスである。区別: ポートが欠けるか別のポートを返すと、'ports inst of b: 2' または 'c1 i' と 'c2 i' の行が変わる。
+- [test_vpi_ref_obj_actual_port_insts.sv](../tests/ch37/test_vpi_ref_obj_actual_port_insts.sv) : インタフェースポート b の ref obj は、c1 と c2 のポート i を表す2つの vpiPortInst ハンドルを反復し、それぞれの所属するインスタンスを vpiInstance で得る。区別: ポートが欠けるか別のポートを返すと、'ports inst of b: 2' または 'c1 i' と 'c2 i' の行が変わる。
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-005
 
@@ -110748,7 +110752,7 @@ vpiLoopVarsは、スキップしたインデックスのためのvpiOperation / 
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-001
 
-`37.76` / `normal` / テスト対応あり・実行未確認
+`37.76` / `normal` / 実行確認あり
 
 37.76は、instanceからalias statementへの1対多の関係を、37.3で導かれるタグなしのアクセス型(alias statement)で定義する。特殊な場合の制約を 指定して vpi_iterate に vpi_scan を追加してトラベースします。
 
@@ -110772,7 +110776,7 @@ vpiLoopVarsは、スキップしたインデックスのためのvpiOperation / 
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-003
 
-`37.76` / `normal` / テスト対応あり・実行未確認
+`37.76` / `normal` / 実行確認あり
 
 37.76は、alias statementからexpressionへの1対1の関係を、タグvpiLhsで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 
@@ -110784,7 +110788,7 @@ vpiLoopVarsは、スキップしたインデックスのためのvpiOperation / 
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-004
 
-`37.76` / `normal` / テスト対応あり・実行未確認
+`37.76` / `normal` / 実行確認あり
 
 37.76は、alias statementからexpressionへの1対1の関係を、タグvpiRhsで定義する。vpi_handle と特殊な制約条件を持つトラベリングを実行します。
 

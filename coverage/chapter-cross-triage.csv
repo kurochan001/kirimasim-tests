@@ -647,9 +647,9 @@ tests/ch7/test_array_init.sv",既存モデルの計画・実行証跡を維持�
 10,代入文,21,入出力用システムタスク・関数,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,710,"tests/ch10/test_alias_bidirectional_shared_drivers.sv
 tests/ch10/test_continuous_strength_on_individual_net_bits.sv
 tests/ch10/test_scalar_drive_strength_from_supply_sources.sv",既存モデルの計画・実行証跡を維持する,,
-10,代入文,22,コンパイラ指令,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,89,"tests/ch37/test_vpi_module_relations.sv
-tests/gen/ch22/test_gen_cross_macro_actual_bare_simple_assign_same.sv
-tests/gen/ch22/test_gen_cross_macro_empty_bare_brace_assign_unit.sv",既存モデルの計画・実行証跡を維持する,,
+10,代入文,22,コンパイラ指令,M,モデル登録済み,登録済み,1,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,88,"tests/gen/ch22/test_gen_cross_macro_actual_bare_simple_assign_same.sv
+tests/gen/ch22/test_gen_cross_macro_empty_bare_brace_assign_unit.sv
+tests/gen/ch22/test_gen_cross_macro_function_twice_simple_assign_other.sv",既存モデルの計画・実行証跡を維持する,,
 10,代入文,23,モジュールと階層,M,モデル登録済み,登録済み,2,有限モデルの章対として登録済み。,登録モデルの刺激・観測を参照,,既存のクロス明細を参照,0,,100,"tests/ch10/test_clear_module_string_between_two_class_task_calls.sv
 tests/ch10/test_continuous_assignment_of_class_handle.sv
 tests/ch10/test_force_package_variable_and_rooted_names.sv",既存モデルの計画・実行証跡を維持する,,
@@ -881,7 +881,7 @@ tests/ch17/test_checker_context_inference.sv",引用探索の候補とソース�
 14,クロッキングブロック,19,機能カバレッジ,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,1,tests/ch19/test_cg_clocking_block_coverpoint.sv,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 14,クロッキングブロック,20,ユーティリティ用システムタスク・関数,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,1,tests/ch20/test_global_clock_sampled_functions_evaluate_computed_operands.sv,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 14,クロッキングブロック,21,入出力用システムタスク・関数,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,1,tests/ch14/test_clocking_net_outputs_strong_drivers_resolved.sv,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
-14,クロッキングブロック,22,コンパイラ指令,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,1,tests/ch37/test_vpi_module_relations.sv,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
+14,クロッキングブロック,22,コンパイラ指令,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 14,クロッキングブロック,23,モジュールと階層,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,2,"tests/ch14/test_default_clocking_nested_module_scope.sv
 tests/ch23/test_module_items_nonport_kinds.sv",引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 14,クロッキングブロック,24,プログラム,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,7,"tests/ch14/test_clocking_block_event_after_nba_before_reactive.sv
@@ -960,7 +960,7 @@ tests/ch16/test_concurrent_assertion_names_and_control.sv",既存モデルの計
 16,アサーション,21,入出力用システムタスク・関数,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,15,"tests/ch16/test_deferred_and_concurrent_assertion_label_scope.sv
 tests/ch16/test_immediate_assertion_label_scope.sv
 tests/ch21/test_strobe_sampled_value_current_step.sv",引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
-16,アサーション,22,コンパイラ指令,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,1,tests/ch37/test_vpi_module_relations.sv,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
+16,アサーション,22,コンパイラ指令,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 16,アサーション,23,モジュールと階層,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,6,"tests/ch16/test_default_disable_iff_nested_module.sv
 tests/ch17/test_checker_explicit_binding_takes_precedence_over_wildcard.sv
 tests/ch23/test_bind_assertion_basic.sv",引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
@@ -1192,7 +1192,7 @@ tests/ch34/test_pragma_reset_lists_protect_and_diagnostic_state.sv
 tests/ch34/test_pragma_resetall_restores_protect_and_diagnostic_state.sv",対象範囲が変わるときに方針を再確認する,2026-11-05,"Codex (GPT-6), AI review"
 22,コンパイラ指令,35,直接プログラミングインターフェース（DPI）,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,1,tests/ch35/test_dpi_caller_info.sv,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 22,コンパイラ指令,36,プログラミング言語インターフェース（PLI/VPI）の概要,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,0,,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
-22,コンパイラ指令,37,VPIオブジェクトモデル図,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,6,"tests/ch22/test_vpi_celldefine.sv
+22,コンパイラ指令,37,VPIオブジェクトモデル図,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,5,"tests/ch22/test_vpi_celldefine.sv
 tests/ch37/test_vpi_def_line_directive.sv
 tests/ch37/test_vpi_file_line.sv",引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,
 22,コンパイラ指令,38,VPIルーチンの定義,R,後回し・要精査,未評価,0,章対だけでは検証目標を特定していない。個別の相互作用の精査を後回しにする。,未精査,,未精査,0,,1,tests/ch5/test_system_function_names_cell_reset_and_attributes.sv,引用探索の候補とソースを確認して、E/C/Nへの分類を検討する,,

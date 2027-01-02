@@ -55,8 +55,7 @@ static PLI_INT32 module_calltf(PLI_BYTE8 *user_data)
             snprintf(items[n_items++], sizeof items[0], "%s", name_or_none(h));
     print_items("top modules");
 
-    vpi_printf((PLI_BYTE8 *)"%s: top module %d, default decay time %d\n", TOP,
-               (int)vpi_get(vpiTopModule, top), (int)vpi_get(vpiDefDecayTime, top));
+    vpi_printf((PLI_BYTE8 *)"%s: top module %d\n", TOP, (int)vpi_get(vpiTopModule, top));
     vpi_printf((PLI_BYTE8 *)"single: top module %d, index is NULL %d\n",
                (int)vpi_get(vpiTopModule, single), vpi_handle(vpiIndex, single) == NULL);
     idx = elem ? vpi_handle(vpiIndex, elem) : NULL;

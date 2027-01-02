@@ -1,0 +1,46 @@
+{
+ "simulator": "icarus",
+ "name": "Icarus Verilog",
+ "version": "Icarus Verilog version 13.0 (stable) (v13_0-dirty)",
+ "tests": {
+  "ch25/test_illegal_virtual_interface_component_in_always_event_control": {
+   "status": "known",
+   "reason": "no error matches 'test_illegal_virtual_interface_component_in_always_event_control\\\\.sv:33:'; the first is: tests/ch25/test_illegal_virtual_interface_component_in_always_event_control.sv:30: syntax error",
+   "inputs_sha256": "ebe4cb85ea0b05d638e0a26cb24e007a781d4a6b91bc17e283e0294c67c58160"
+  },
+  "ch25/test_illegal_virtual_interface_component_in_always_ff": {
+   "status": "known",
+   "reason": "no error matches 'test_illegal_virtual_interface_component_in_always_ff\\\\.sv:34:'; the first is: tests/ch25/test_illegal_virtual_interface_component_in_always_ff.sv:31: syntax error",
+   "inputs_sha256": "9db675bed61c593c08a53195e2d06086a88c014fbc6bb8b8e43e2d0ea3b67dd0"
+  },
+  "ch37/test_vpi_assertion_objects": {
+   "status": "known",
+   "reason": "VPI build failed: 20 errors generated.",
+   "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c"
+  },
+  "ch37/test_vpi_instance_assertion_members": {
+   "status": "known",
+   "reason": "VPI build failed: 20 errors generated.",
+   "inputs_sha256": "e05fcb9ec05230fe58d5a41fd5ab1d52d466f8eaca4c759037e2c0c5c53abb4d"
+  },
+  "ch37/test_vpi_module_default_decay_time": {
+   "status": "known",
+   "reason": "VPI build failed: 1 error generated.",
+   "inputs_sha256": "e43e4fec25dfefe435019517b494da254feba46c41c14ca38813c15e1b1a1adb"
+  },
+  "ch37/test_vpi_module_relations": {
+   "status": "known",
+   "reason": "VPI build failed: 6 errors generated.",
+   "inputs_sha256": "bcbe1d503771374a278975796b857b6ce9cf81498be63ed1c59b4ae54675ad71"
+  },
+  "ch37/test_vpi_ref_obj_actual_port_insts": {
+   "status": "known",
+   "reason": "VPI build failed: 7 errors generated.",
+   "inputs_sha256": "a42800a9cbc67360d360bea61fd7c40e3b6ecc2a9d6cf04051cfc64d4a474c13"
+  }
+ },
+ "generated_at": "2027-01-02T00:29:36.172753+00:00",
+ "runner_sha256": "ecc82c3bfdb8709a3cb4af4fc665d87cf371252713aebe1a772969f311dc55f1",
+ "runner_changed": false,
+ "configuration": {}
+}

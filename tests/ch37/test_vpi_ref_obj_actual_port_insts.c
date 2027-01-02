@@ -54,9 +54,13 @@ static vpiHandle io_of(vpiHandle owner, const char *name)
     return NULL;
 }
 
-static void one(const char *label, vpiHandle decl)
+static vpiHandle expr_of(vpiHandle decl)
 {
-    vpiHandle ref = decl != NULL ? vpi_handle(vpiExpr, decl) : NULL;
+    return decl != NULL ? vpi_handle(vpiExpr, decl) : NULL;
+}
+
+static void one(const char *label, vpiHandle ref)
+{
     vpiHandle actual = ref != NULL ? vpi_handle(vpiActual, ref) : NULL;
     PLI_INT32 t = actual != NULL ? vpi_get(vpiType, actual) : 0;
 
@@ -79,7 +83,7 @@ static void one(const char *label, vpiHandle decl)
 
 static PLI_INT32 refs_calltf(PLI_BYTE8 *user_data)
 {
-    vpiHandle u = by_name("u"), bdecl = NULL, ref, it, port;
+    vpiHandle u = by_name("u"), ref, it, port;
     char names[MAX][32];
     int n = 0, i, j;
 
@@ -88,16 +92,15 @@ static PLI_INT32 refs_calltf(PLI_BYTE8 *user_data)
         vpi_printf((PLI_BYTE8 *)"u: not found\n");
         return 0;
     }
-    one("r", io_of(u, "r"));
-    bdecl = io_of(u, "b");
-    one("b", bdecl);
-    one("d", io_of(u, "d"));
+    one("r", expr_of(io_of(u, "r")));
+    ref = expr_of(io_of(u, "b"));
+    one("b", ref);
+    one("d", expr_of(io_of(u, "d")));
 
-    ref = bdecl != NULL ? vpi_handle(vpiExpr, bdecl) : NULL;
     it = ref != NULL ? vpi_iterate(vpiPortInst, ref) : NULL;
     while (it != NULL && (port = vpi_scan(it)) != NULL && n < MAX) {
-        vpiHandle parent = vpi_handle(vpiParent, port);
-        snprintf(names[n++], sizeof names[0], "%s %s", sprop(vpiName, parent),
+        vpiHandle instance = vpi_handle(vpiInstance, port);
+        snprintf(names[n++], sizeof names[0], "%s %s", sprop(vpiName, instance),
                  sprop(vpiName, port));
     }
     for (i = 0; i < n; i++)
@@ -118,12 +121,24 @@ static PLI_INT32 taskref_calltf(PLI_BYTE8 *user_data)
 {
     vpiHandle top = vpi_handle_by_name((PLI_BYTE8 *)TOP, NULL);
     vpiHandle it = top != NULL ? vpi_iterate(vpiTask, top) : NULL, t = NULL, h;
+    vpiHandle decl, ref, call, args;
 
     (void)user_data;
     while (it != NULL && (h = vpi_scan(it)) != NULL)
         if (strcmp(sprop(vpiName, h), "t") == 0)
             t = h;
-    one("task t formal x", io_of(t, "x"));
+    decl = io_of(t, "x");
+    ref = expr_of(decl);
+    vpi_printf((PLI_BYTE8 *)"task t io decl x: ref obj %d, direction ref %d\n",
+               ref != NULL && vpi_get(vpiType, ref) == vpiRefObj,
+               decl != NULL && vpi_get(vpiDirection, decl) == vpiRef);
+
+    call = vpi_handle(vpiSysTfCall, NULL);
+    args = call != NULL ? vpi_iterate(vpiArgument, call) : NULL;
+    ref = args != NULL ? vpi_scan(args) : NULL;
+    one("task t formal x", ref);
+    if (ref != NULL)
+        vpi_release_handle(args);
     return 0;
 }
 

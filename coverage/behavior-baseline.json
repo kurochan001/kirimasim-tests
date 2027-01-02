@@ -28751,7 +28751,7 @@
     "SV2023-25.9-EXTRACT-VIRTUAL-EXTERNAL-REFERENCES": "54a4142b5ec3d298d23d05e8da13d9eb1b8cbba28f40f499e6445a95955d1e7c",
     "SV2023-25.9-EXTRACT-VIRTUAL-PARAMETER-TYPE": "36e80b25a1ef227aba30b0f288691b124b2f07a0d547598d615247cca27e0675",
     "SV2023-25.9-EXTRACT-VIRTUAL-PROCEDURAL-COMPONENTS": "feaab56539fce5ac86e5edc1ee2d7d86d8fdac9be11104eb7dbc27228fa1cde9",
-    "SV2023-25.9-EXTRACT-VIRTUAL-SENSITIVITY-TEXT": "e016c7a0041e0839de87be14490d644e2bbf6936265266d0e2ac1bb1d905a578",
+    "SV2023-25.9-EXTRACT-VIRTUAL-SENSITIVITY-TEXT": "b56c9284b80153d74c44d8e7e1369ebed37579a6a13cb577a4c8d8cdcdb0fa5e",
     "SV2023-25.9.2-EXTRACT-VIRTUAL-CLOCKING-SCOPE-TEXT": "40894b6b4678d24ed97045fffe9ba76f6b4310dfe8d43d7005b4e4c01ca2db26",
     "SV2023-26.2-EXTRACT-PACKAGE-NO-EXTERNAL-HIERARCHY": "5cfea2bc20cee4c3659cf7045d23b2e66713c0d185c757723440bd34247764cb",
     "SV2023-26.2-EXTRACT-PACKAGE-PROCESSES": "b3b973569050b7e3e897db9d9e581faba8fd1526f66e1307059b33397d171e41",
@@ -44813,5 +44813,5 @@
     "P",
     "Q"
   ],
-  "reason": "Rechecked the unchanged pairs for packed dimensions in 6.8 and positive matches counts in 19.6.1.2 after recording the Verilator 5.054 oracle. Both members of each pair passed together with seeds 1 and 73. The group members, diagnostics and requirement contracts are unchanged."
+  "reason": "One group of 25.9 contains two tests corrected on 2027-01-02. They now initialize the virtual interface in its declaration. The group members, the expected diagnostics and the requirement contract are unchanged."
 }

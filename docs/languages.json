@@ -9,8 +9,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "47b2899681390b4eef1af57e3673400e3954d1d8761b6001a176bf15bdb55197",
-        "ja": "3159710d53a8b4bb25fa7aae45ef43f1d3cb5ae078a6893a580bbf5e2167ddde"
+        "en": "2c6088fc7b8665ac629469285ec58d82dc3eaa6e4ef2b21b2858adddce6c8d2b",
+        "ja": "0ae95d798678e7e768106368d35de5c78eeac8e14b7e07a7c4a770e57c3ce6a6"
       }
     },
     {
@@ -86,8 +86,8 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "a292d84a278f765427011045e74959b3f8bc30d237053105a1862aaedbf5e062",
-        "ja": "3f1d349acaf61a30669ed6bc6e77a1a72de469a606744dbac6d54672fc13d315"
+        "en": "d98752d7f20896ccd6e8e889399a671661733892558051e108c972110e5646d6",
+        "ja": "9d5e5217f4b28124dd29e94b3eb77bc4737ed2526134f853500680b685fb7ebe"
       }
     },
     {
@@ -557,8 +557,8 @@
       "source_language": "en",
       "generated": false,
       "sha256": {
-        "en": "4844c1287e21f1575dc9c8d244db1c5c9dc470ab8fc72ec11fa165685867d023",
-        "ja": "144f3bda9260a4dca2638a26c76db7b6038834889ce9058be53701ea1e5c5aec"
+        "en": "84f9a741b5340dedd2ea7200147901773e4779135cd914625725d5b8899b0db8",
+        "ja": "96a78cfd6b1bac986d72432b3067823690cee0a4e2dec5f6551b8d722184ee75"
       }
     },
     {
@@ -641,8 +641,8 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "936983c2be004683db249f67372e7777a34f83654d6926a89ebbdd66d4193b59",
-        "ja": "b406a8b266c6807a3a080a6c13b0d6f373297e933a578ce790eb8f61dec96861"
+        "en": "a8e71e39491bcd36afed1d2951606b95f420c2b208a43943aeb70d6758ba7232",
+        "ja": "949f1b72fe8288ec554ffca50463c033d1b379a248dae0cc20abe04782634cde"
       }
     },
     {
@@ -747,8 +747,8 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "c4a9d64006438dc36dc2d752083cbf90e29fddc7a7a200c2a308dc79ee3309dd",
-        "ja": "a25854f43066c564adf04505a4d1f9c59b4e19f9b95e5e2cd837cf80f455be10"
+        "en": "f4ebe83e43218759e8afa1a1b3a874b243ddeffafafc3ff44b5694849f19c924",
+        "ja": "6514e67f6b5b305c1c1d2c5d7b65dc4ecb3fa3c1644e4096490399642f582de5"
       }
     },
     {
@@ -1586,8 +1586,19 @@
       "source_language": "ja",
       "generated": false,
       "sha256": {
-        "en": "36d77eca91d68abab368d73bd067ad7b21957fa3807345eb5a1f4c5d6fdc2388",
-        "ja": "909efdf703ad8fe71e793360ba357a59b89a29845f116f0cc917814757caf5b9"
+        "en": "b211f9898523f68929e4454c7eadba35508fdacc7c339f1722ee5a1a301641e4",
+        "ja": "7c5846db8c529fe8778fa89796c4e1450b5754cde6ec2f98f8a29c25a1bfb318"
+      }
+    },
+    {
+      "ja": "docs/vpi-default-decay-time-interpretation.md",
+      "en": "docs/vpi-default-decay-time-interpretation.en.md",
+      "source": "docs/vpi-default-decay-time-interpretation.md",
+      "source_language": "ja",
+      "generated": false,
+      "sha256": {
+        "en": "f0d345f6fa02a107755e086d02159fd79ce8b29b08086dbf58760e5ef3619f1e",
+        "ja": "c7fb61381480091f0f7e9ef264f49bc3c37c7edf08e7abcc6ae155c74db49d5d"
       }
     },
     {

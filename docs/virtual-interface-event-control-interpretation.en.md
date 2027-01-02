@@ -13,8 +13,10 @@ IEEE 1800-2023 25.9 says that the components reached through a virtual interface
 
 ## Tests
 
-[`test_illegal_virtual_interface_component_in_always_event_control`](../tests/ch25/test_illegal_virtual_interface_component_in_always_event_control.sv) and [`test_illegal_virtual_interface_component_in_always_ff`](../tests/ch25/test_illegal_virtual_interface_component_in_always_ff.sv) follow reading a and require an error at the line of the event control. They stay as they are, and the [ledger of contested readings](interpretation-splits.en.md) lists both. A result that differs in these two tests is not by itself a defect of the simulator.
+[`test_illegal_virtual_interface_component_in_always_event_control`](../tests/ch25/test_illegal_virtual_interface_component_in_always_event_control.sv) and [`test_illegal_virtual_interface_component_in_always_ff`](../tests/ch25/test_illegal_virtual_interface_component_in_always_ff.sv) follow reading a and require an error at the line of the event control. Their expectation stays as it is, and the [ledger of contested readings](interpretation-splits.en.md) lists both. The declaration of the virtual interface `v` initializes it. That happens before any procedure starts (6.21), so the order of assignments at time 0 does not affect the result. A result that differs in these two tests is not by itself a defect of the simulator.
 
 ## Observation
 
-kirimasim `053feadaa250` follows reading b. [D10 of its behavior list](https://github.com/kurochan001/kirimasim/blob/053feadaa250/docs/spec/UNSPECIFIED_BEHAVIOR.md) and [#208](https://github.com/kurochan001/kirimasim/issues/208) record that decision. Both tests stop at time 0 with `null virtual interface` and exit code 1, because the wait starts before the `initial` procedure assigns `v`. Verilator 5.054 accepts both designs too.
+kirimasim 0.7.6 (`52ed108f77e2`) follows reading b. [D10 of its behavior list](https://github.com/kurochan001/kirimasim/blob/52ed108f77e2/docs/spec/UNSPECIFIED_BEHAVIOR.md) and [#208](https://github.com/kurochan001/kirimasim/issues/208) record that decision. It accepts both designs and runs them to the end with exit code 0. Verilator 5.054 does the same.
+
+Before 2027-01-02 the tests assigned `v` in the `initial` procedure. On kirimasim the wait started before the assignment and the run stopped at time 0 with `null virtual interface`, so the result did not show whether the design had been accepted.

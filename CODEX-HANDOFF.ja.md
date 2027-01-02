@@ -6,7 +6,7 @@
 
 [README](README.ja.md)、[実行・変更のリファレンス](docs/suite-reference.ja.md)、[12月30日の履歴](docs/history.ja.md#2026-12-30)から再開してください。以下の古い引き継ぎの実行状況と作業一覧は各時点の記録です。[所有者の決まりごと](#所有者の決まりごと)は引き続き適用します。
 
-- 収録テストは23,223本です。12月30日の再実行と Nightly の記録を加えた[要求集計](docs/behavior-coverage-summary.md)では、12,332件中11,163件に合格記録があり、うち6,810件を Icarus Verilog・Verilator・SymbiYosys のいずれかで確認しました。
+- 収録テストは23,224本です。12月30日の再実行と Nightly の記録、[2027年1月2日に直したテスト](docs/history.ja.md#2027-01-02)の記録を加えた[要求集計](docs/behavior-coverage-summary.md)では、12,332件中11,173件に合格記録があり、うち6,810件を Icarus Verilog・Verilator・SymbiYosys のいずれかで確認しました。
 - [章間表](docs/chapter-cross-matrix.md#execution-policy)は kirimasim `b6266ce0efea` の選択全件の実行を使い、4,583件すべてが一致しました。全件実行を比べるときは [results ブランチ](https://github.com/kurochan001/kirimasim-tests/tree/results)のスイートの版を確認してください。
 - 出所が未確認の実行結果は保存・集計・再掲載しません。以前の比較結果を根拠とする作業は、規格と独立した対照から再検証します。
 - [#130](https://github.com/kurochan001/kirimasim-tests/issues/130) は WCP と CDSP の連携が対象です。[#131](https://github.com/kurochan001/kirimasim-tests/issues/131) は Surfer への報告前に所有者のレビューが必要です。[#137](https://github.com/kurochan001/kirimasim-tests/issues/137) は将来の規格確認用として残し、外部への問い合わせは行いません。

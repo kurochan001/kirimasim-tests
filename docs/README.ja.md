@@ -69,6 +69,7 @@
 | インターフェース内の specify と VPI | [日本語](vpi-interface-specify-interpretation.md) | [English](vpi-interface-specify-interpretation.en.md) |
 | DPI の import 関数の呼び出し元を停止する disable | [日本語](dpi-function-disable-interpretation.md) | [English](dpi-function-disable-interpretation.en.md) |
 | 仮想インタフェースの要素を挙げる明示的なイベント制御 | [日本語](virtual-interface-event-control-interpretation.md) | [English](virtual-interface-event-control-interpretation.en.md) |
+| 既定の減衰時間を返す VPI のプロパティ | [日本語](vpi-default-decay-time-interpretation.md) | [English](vpi-default-decay-time-interpretation.en.md) |
 | `svDimensions` が数える次元 | [日本語](svdimensions-interpretation.md) | [English](svdimensions-interpretation.en.md) |
 | program のインターフェースポートと VPI | [日本語](vpi-program-interface-port-interpretation.md) | [English](vpi-program-interface-port-interpretation.en.md) |
 | 注釈テストが使う SDF の文法 | [日本語](sdf-annotation-grammar.md) | [English](sdf-annotation-grammar.en.md) |

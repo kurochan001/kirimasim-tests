@@ -69,6 +69,7 @@ Code, identifiers, raw execution evidence and license terms retain their origina
 | Specify blocks in interfaces and VPI | [English](vpi-interface-specify-interpretation.en.md) | [日本語](vpi-interface-specify-interpretation.md) |
 | Disabling the caller of an imported DPI function | [English](dpi-function-disable-interpretation.en.md) | [日本語](dpi-function-disable-interpretation.md) |
 | Explicit event controls that name a component of a virtual interface | [English](virtual-interface-event-control-interpretation.en.md) | [日本語](virtual-interface-event-control-interpretation.md) |
+| The VPI property for the default decay time | [English](vpi-default-decay-time-interpretation.en.md) | [日本語](vpi-default-decay-time-interpretation.md) |
 | The dimensions that `svDimensions` counts | [English](svdimensions-interpretation.en.md) | [日本語](svdimensions-interpretation.md) |
 | Program interface ports and VPI | [English](vpi-program-interface-port-interpretation.en.md) | [日本語](vpi-program-interface-port-interpretation.md) |
 | SDF grammar used by the annotation tests | [English](sdf-annotation-grammar.en.md) | [日本語](sdf-annotation-grammar.md) |

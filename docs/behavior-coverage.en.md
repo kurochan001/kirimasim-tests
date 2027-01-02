@@ -6,7 +6,7 @@
 
 `tools/behavior_coverage.py` is generated from the log and execution trace of `coverage/`. [Summary of the aggregate](behavior-coverage-summary.en.md) / [Extracting all requests](requirement-extraction.en.md) / [Procedures](../coverage/README.en.md) / [Number of citations per paragraph](coverage-depth.md)
 
-This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 55.22%, and execution coverage across all environments is 90.52%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
+This counts requirement mappings and evidence of PASS. Read [design versus execution](faq.en.md#q16-how-do-design-and-execution-coverage-differ) to distinguish these metrics from test counts or one tool’s match rate. Across the full requirement registry (provisional), design coverage is 99.96%, execution coverage for Icarus Verilog, Verilator and SymbiYosys is 55.22%, and execution coverage across all environments is 90.60%. The denominator includes requirements with pending interpretations and unsupported features. These provisional figures precede the review for semantic duplicates.
 
 
 Requirement coverage (test design): pending (source reviewed. Interpretation questions and semantic duplicate review remain open). Execution coverage of standard requirements: pending. The citation of the section and the number of tests are not converted to the coverage of all actions.
@@ -17,7 +17,7 @@ Requirement coverage (test design): pending (source reviewed. Interpretation que
 - Interpretation reservations: 2 argument, 2 section, 5 register line. Do not count reservations as completed and tested.
 - No reservation of interpretation of the specified part: 1701/1703 heading ( 99.88% ). This is different from the data confirmation rate and the operation coverage rate.
 - The requirement coverage (test design) for registered behaviors is 12327/12332 ( 99.96% ).
-- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11163/12332 ( 90.52% ).
+- Among the registered behaviors, the one with a record of path results corresponding to the current input: 11173/12332 ( 90.60% ).
 - Registered but not tested: 5.
 
 The percentage of registered behaviors alone is not the percentage of the entire specification. The introduction of the parentheses text is also an independent investigation object. The heading can only be completed after the request has been parsed by checking for figures, tables, syntax, exceptions, errors, and other section references. Tool dependency and non-implementation are not automatic exclusion reasons.
@@ -103,8 +103,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `formal-recheck-f43-20261124-sby.json`: `SBY v0.68` / `2026-11-24T00:39:48.253709+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `fourstate-boundaries-20261119d-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T00:24:25.210824+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `fsm-transitions-and-selects-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:05:33.735254+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3075/12332 execution checked; 591 entries refer to older inputs.
-- `full-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:10:42.426878+00:00` / 9745/12332 execution checked; 50 entries refer to older inputs.
+- `full-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T16:51:00.391888+00:00` / 3075/12332 execution checked; 623 entries refer to older inputs.
+- `full-20261230-kirimasim-b6266ce0.json`: `kirimasim 0.7.5 (commit b6266ce0efea), built with AppleClang 21.0.0.21000503` / `2026-12-29T22:10:42.426878+00:00` / 9723/12332 execution checked; 84 entries refer to older inputs.
 - `handle-equality-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-23T21:21:56.180203+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `header-scope-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T17:37:40.387947+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `identifier-1024-isolated-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T10:05:27.695853+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
@@ -140,7 +140,7 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `language-gaps-al-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:12:47.599636+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `language-gaps-am-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:25:35.776303+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-an-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:21:14.819131+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `language-gaps-ao-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:36:06.436467+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `language-gaps-ao-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:36:06.436467+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `language-gaps-aq-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:44:20.723530+00:00` / 1/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-as-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T00:51:03.989081+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `language-gaps-as-20261124-sby.json`: `SBY v0.68` / `2026-11-24T01:01:30.480072+00:00` / 2/12332 execution checked; 0 entries refer to older inputs.
@@ -250,13 +250,13 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `nba-boundaries-20261119h-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T01:44:38.151064+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-power-controls-20261119l-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-19T03:05:52.617864+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `negative-timing-oracles-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:47:54.639595+00:00` / 0/12332 execution checked; 5 entries refer to older inputs.
-- `nightly-52649079950-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T01:14:32.377326+00:00` / 2824/12332 execution checked; 46 entries refer to older inputs.
-- `nightly-52649079950-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T01:47:02.063064+00:00` / 3932/12332 execution checked; 46 entries refer to older inputs.
-- `nightly-52703142780-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T07:31:52.584408+00:00` / 2830/12332 execution checked; 0 entries refer to older inputs.
-- `nightly-52703142780-kirimasim.json`: `kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0` / `2026-12-30T08:17:24.342482+00:00` / 9772/12332 execution checked; 0 entries refer to older inputs.
-- `nightly-52703142780-lyra.json`: `Lyra (commit 388adebdc273)` / `2026-12-30T07:46:54.142003+00:00` / 4827/12332 execution checked; 0 entries refer to older inputs.
-- `nightly-52703142780-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T08:04:50.958820+00:00` / 3935/12332 execution checked; 0 entries refer to older inputs.
-- `nightly-52703142780-xezim.json`: `xezim version 0.11.8 (commit 51ef873639f4)` / `2026-12-30T07:49:53.049119+00:00` / 5084/12332 execution checked; 0 entries refer to older inputs.
+- `nightly-52649079950-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T01:14:32.377326+00:00` / 2824/12332 execution checked; 80 entries refer to older inputs.
+- `nightly-52649079950-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T01:47:02.063064+00:00` / 3932/12332 execution checked; 80 entries refer to older inputs.
+- `nightly-52703142780-icarus.json`: `Icarus Verilog version 14.0 (devel) (s20260301-1878-g3d9bdcc7)` / `2026-12-30T07:31:52.584408+00:00` / 2830/12332 execution checked; 34 entries refer to older inputs.
+- `nightly-52703142780-kirimasim.json`: `kirimasim 0.7.5 (commit 117423ec16d3), built with GNU 13.3.0` / `2026-12-30T08:17:24.342482+00:00` / 9750/12332 execution checked; 34 entries refer to older inputs.
+- `nightly-52703142780-lyra.json`: `Lyra (commit 388adebdc273)` / `2026-12-30T07:46:54.142003+00:00` / 4827/12332 execution checked; 34 entries refer to older inputs.
+- `nightly-52703142780-verilator.json`: `Verilator 5.055 devel rev v5.054-720-gcc0cb5ce` / `2026-12-30T08:04:50.958820+00:00` / 3935/12332 execution checked; 34 entries refer to older inputs.
+- `nightly-52703142780-xezim.json`: `xezim version 0.11.8 (commit 51ef873639f4)` / `2026-12-30T07:49:53.049119+00:00` / 5084/12332 execution checked; 34 entries refer to older inputs.
 - `null-instance-access-20261230-verilator5.054.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-30T02:26:28.202942+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `optional-lexical-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T03:42:53.252911+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `oracle-tokens-2-20261112-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-11T22:25:00.780016+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
@@ -352,6 +352,10 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `test-fixes-20261230-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-29T22:05:47.933603+00:00` / 21/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261230-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:06:57.329802+00:00` / 11/12332 execution checked; 0 entries refer to older inputs.
 - `test-fixes-20261230-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2026-12-29T22:06:57.329805+00:00` / 11/12332 execution checked; 0 entries refer to older inputs.
+- `test-fixes-20270102-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2027-01-02T00:29:36.172753+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `test-fixes-20270102-kirimasim-52ed108f.json`: `kirimasim 0.7.6 (commit 52ed108f77e2), built with AppleClang 21.0.0.21000101` / `2027-01-02T00:29:37.206464+00:00` / 32/12332 execution checked; 0 entries refer to older inputs.
+- `test-fixes-20270102-verilator5.054-seed1.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2027-01-02T00:29:49.307628+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `test-fixes-20270102-verilator5.054-seed73.json`: `Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101` / `2027-01-02T00:29:49.325814+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `test-issues-113-120-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:13:01.083136+00:00` / 3/12332 execution checked; 4 entries refer to older inputs.
 - `test-issues-113-120-dependent-20261203-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-02T22:17:09.430691+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
 - `test-side-20261201-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-11-30T22:19:56.029070+00:00` / 0/12332 execution checked; 1 entries refer to older inputs.
@@ -367,8 +371,8 @@ Success means that all expected outputs/diagnosis of the corresponding test are 
 - `uvm-sv-repro-20261124-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T13:47:17.750647+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vector-bits-empty-config-20261205-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0-dirty)` / `2026-12-04T21:27:28.302334+00:00` / 2/12332 execution checked; 4 entries refer to older inputs.
 - `vector-net-access-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T00:29:09.154423+00:00` / 0/12332 execution checked; 3 entries refer to older inputs.
-- `vifsense-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:58:01.691798+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
-- `virtual-sensitivity-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:26:04.629875+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
+- `vifsense-20261114-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-14T02:58:01.691798+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
+- `virtual-sensitivity-20261126-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-26T14:26:04.629875+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `vpi-checkpoint-phases-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T19:40:14.129882+00:00` / 0/12332 execution checked; 2 entries refer to older inputs.
 - `vpi-covered-count-20261125-icarus13.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-25T04:17:06.279863+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
 - `vpi-delay-ownership-20261125-icarus.json`: `Icarus Verilog version 13.0 (stable) (v13_0)` / `2026-11-24T21:31:31.397763+00:00` / 0/12332 execution checked; 0 entries refer to older inputs.
@@ -92262,7 +92266,7 @@ Normative role: `definition`.
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-002
 
-`37.5` / `normal` / Test mapped; execution unconfirmed
+`37.5` / `normal` / Execution confirmed
 
 37.5 defines a one-to-one relation from module to expression, using tag vpiIndex; traverse with vpi_handle and the stated special-case constraints.
 
@@ -92270,11 +92274,11 @@ Acceptance criterion: 37.5 defines a one-to-one relation from module to expressi
 
 Normative role: `definition`.
 
-- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): Compares all LHS / RHS sets of module-related handles gclk/dcb/rst and aliases with decaytime50, and confirms the direct NULL comparison of the array index real value with the non-array.
+- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv) : Checks the names gclk, dcb and rst that the handles of the module give and every LHS / RHS pair of the alias statements, and compares the array index by value and the index of a module outside an array directly with NULL .
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-003
 
-`37.5` / `normal` / Test mapped; execution unconfirmed
+`37.5` / `normal` / Execution confirmed
 
 37.5 defines a one-to-one relation from module to clocking block, using tag vpiGlobalClocking; traverse with vpi_handle and the stated special-case constraints.
 
@@ -92282,11 +92286,11 @@ Acceptance criterion: 37.5 defines a one-to-one relation from module to clocking
 
 Normative role: `definition`.
 
-- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): Compares all LHS / RHS sets of module-related handles gclk/dcb/rst and aliases with decaytime50, and confirms the direct NULL comparison of the array index real value with the non-array.
+- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv) : Checks the names gclk, dcb and rst that the handles of the module give and every LHS / RHS pair of the alias statements, and compares the array index by value and the index of a module outside an array directly with NULL .
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-004
 
-`37.5` / `normal` / Test mapped; execution unconfirmed
+`37.5` / `normal` / Execution confirmed
 
 37.5 defines a one-to-one relation from module to clocking block, using tag vpiDefaultClocking; traverse with vpi_handle and the stated special-case constraints.
 
@@ -92294,11 +92298,11 @@ Acceptance criterion: 37.5 defines a one-to-one relation from module to clocking
 
 Normative role: `definition`.
 
-- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): Compares all LHS / RHS sets of module-related handles gclk/dcb/rst and aliases with decaytime50, and confirms the direct NULL comparison of the array index real value with the non-array.
+- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv) : Checks the names gclk, dcb and rst that the handles of the module give and every LHS / RHS pair of the alias statements, and compares the array index by value and the index of a module outside an array directly with NULL .
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-005
 
-`37.5` / `normal` / Test mapped; execution unconfirmed
+`37.5` / `normal` / Execution confirmed
 
 37.5 defines a one-to-one relation from module to expression/distribution, using tag vpiDefaultDisableIff; traverse with vpi_handle and the stated special-case constraints.
 
@@ -92306,7 +92310,7 @@ Acceptance criterion: 37.5 defines a one-to-one relation from module to expressi
 
 Normative role: `definition`.
 
-- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): Compares all LHS / RHS sets of module-related handles gclk/dcb/rst and aliases with decaytime50, and confirms the direct NULL comparison of the array index real value with the non-array.
+- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv) : Checks the names gclk, dcb and rst that the handles of the module give and every LHS / RHS pair of the alias statements, and compares the array index by value and the index of a module outside an array directly with NULL .
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-006
 
@@ -92682,7 +92686,7 @@ Normative role: `definition`.
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-037
 
-`37.5` / `normal` / Test mapped; execution unconfirmed
+`37.5` / `normal` / Execution confirmed
 
 37.5 defines a one-to-many relation from module to alias statement, using the untagged alias statement access type derived under 37.3; traverse with vpi_iterate followed by vpi_scan and the stated special-case constraints.
 
@@ -92690,7 +92694,7 @@ Acceptance criterion: 37.5 defines a one-to-many relation from module to alias s
 
 Normative role: `definition`.
 
-- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): Compares all LHS / RHS sets of module-related handles gclk/dcb/rst and aliases with decaytime50, and confirms the direct NULL comparison of the array index real value with the non-array.
+- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv) : Checks the names gclk, dcb and rst that the handles of the module give and every LHS / RHS pair of the alias statements, and compares the array index by value and the index of a module outside an array directly with NULL .
 
 ### SV2023-37.5-EXTRACT-DIAGRAM-038
 
@@ -92750,11 +92754,11 @@ Acceptance criterion: module exposes vpiDefDecayTime as integer, representing de
 
 Normative role: `definition`.
 
-- [test_vpi_module_relations.sv](../tests/ch37/test_vpi_module_relations.sv): Compares all LHS / RHS sets of module-related handles gclk/dcb/rst and aliases with decaytime50, and confirms the direct NULL comparison of the array index real value with the non-array.
+- [test_vpi_module_default_decay_time.sv](../tests/ch37/test_vpi_module_default_decay_time.sv) : Reads vpiDefDecayTime in 2 modules with different values of \`default_decay_time and tells 120 of the leaf from 50 of the top. The directive belongs to the informative Annex E.2 , so a difference alone does not show a violation.
 
 ### SV2023-37.5-EXTRACT-MODULE-INDEX
 
-`37.5` / `normal` / Test mapped; execution unconfirmed
+`37.5` / `normal` / Execution confirmed
 
 vpiIndex returns the module array index when the module is an array element, otherwise NULL.
 
@@ -96074,7 +96078,7 @@ Normative role: `definition`.
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-004
 
-`37.15` / `normal` / Test mapped; execution unconfirmed
+`37.15` / `normal` / Execution confirmed
 
 37.15 defines a one-to-many relation from reference object to ports, using tag vpiPortInst; traverse with vpi_iterate followed by vpi_scan and the stated special-case constraints.
 
@@ -96082,7 +96086,7 @@ Acceptance criterion: 37.15 defines a one-to-many relation from reference object
 
 Normative role: `definition`.
 
-- [test_vpi_ref_obj_actual_port_insts.sv](../tests/ch37/test_vpi_ref_obj_actual_port_insts.sv): The ref obj of interface port b iterates two vpiPortInst handles, the port i of c1 and c2, each with its instance as parent. Distinguishing observation: Missing the ports or returning other ports changes 'ports inst of b: 2' or the 'c1 i' and 'c2 i' lines.
+- [test_vpi_ref_obj_actual_port_insts.sv](../tests/ch37/test_vpi_ref_obj_actual_port_insts.sv): The ref obj of interface port b iterates two vpiPortInst handles, the port i of c1 and c2, each with its instance from vpiInstance. Distinguishing observation: Missing the ports or returning other ports changes 'ports inst of b: 2' or the 'c1 i' and 'c2 i' lines.
 
 ### SV2023-37.15-EXTRACT-DIAGRAM-005
 
@@ -110748,7 +110752,7 @@ Normative role: `mandatory`.
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-001
 
-`37.76` / `normal` / Test mapped; execution unconfirmed
+`37.76` / `normal` / Execution confirmed
 
 37.76 defines a one-to-many relation from instance to alias statement, using the untagged alias statement access type derived under 37.3; traverse with vpi_iterate followed by vpi_scan and the stated special-case constraints.
 
@@ -110772,7 +110776,7 @@ Normative role: `definition`.
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-003
 
-`37.76` / `normal` / Test mapped; execution unconfirmed
+`37.76` / `normal` / Execution confirmed
 
 37.76 defines a one-to-one relation from alias statement to expression, using tag vpiLhs; traverse with vpi_handle and the stated special-case constraints.
 
@@ -110784,7 +110788,7 @@ Normative role: `definition`.
 
 ### SV2023-37.76-EXTRACT-DIAGRAM-004
 
-`37.76` / `normal` / Test mapped; execution unconfirmed
+`37.76` / `normal` / Execution confirmed
 
 37.76 defines a one-to-one relation from alias statement to expression, using tag vpiRhs; traverse with vpi_handle and the stated special-case constraints.
 

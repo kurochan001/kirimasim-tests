@@ -560,8 +560,8 @@
         "anchor": "explicit-event-control"
       },
       "proposal": {
-        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
-        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+        "ja": "期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the expectation, and do not take a difference alone as a defect."
       },
       "status": "unresolved",
       "resolution": null
@@ -591,8 +591,8 @@
         "anchor": "explicit-event-control"
       },
       "proposal": {
-        "ja": "テストと期待値は変えず、不一致だけでは不具合と判断しません。",
-        "en": "Keep the test and its expectation, and do not take a difference alone as a defect."
+        "ja": "期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the expectation, and do not take a difference alone as a defect."
       },
       "status": "unresolved",
       "resolution": null
@@ -8237,6 +8237,35 @@
       "proposal": {
         "ja": "代入の同一性を照合し、ビットだけに位置を問い合わせる。複数ビットの対照で位置1と0を検査する。",
         "en": "Check assignment identity and query offsets only on bits. Require offsets 1 and 0 in the vector test."
+      },
+      "status": "unresolved",
+      "resolution": null
+    },
+    {
+      "test": "ch37/test_vpi_module_default_decay_time",
+      "kind": "standard_gap",
+      "clauses": [
+        "37.5",
+        "E.2"
+      ],
+      "readings": {
+        "ja": {
+          "a": "テストは、`` `default_decay_time ``を備えたシミュレータを前提に、`vpiDefDecayTime`が各モジュールに効いている指令の値を返すと期待します。",
+          "b": "この指令を載せる附属書E.2は参考です。指令を備えないシミュレータが別の値を返しても、規格違反とは言えません。"
+        },
+        "en": {
+          "a": "The test assumes a simulator that provides `` `default_decay_time `` and expects `vpiDefDecayTime` to give the value of the directive in effect at each module.",
+          "b": "Annex E.2, which lists the directive, is informative. A simulator that lacks the directive may give another value without violating the standard."
+        }
+      },
+      "expectation_follows": "a",
+      "source": {
+        "document": "docs/vpi-default-decay-time-interpretation.md",
+        "anchor": "optional-directive"
+      },
+      "proposal": {
+        "ja": "期待値は変えず、不一致だけでは不具合と判断しません。",
+        "en": "Keep the expectation, and do not take a difference alone as a defect."
       },
       "status": "unresolved",
       "resolution": null

@@ -4690,7 +4690,7 @@
     "ZXQPH0QXZ : module内部のparameterized macroを実際に呼び、式引数の ZXQPH1QXZ 、入れ子の ZXQPH2QXZ 、生成宣言の値をif/期待出力で検査する。": "ZXQPH0QXZ: Actually calls a parameterized macro inside the module, and checks the values of the expression arguments ZXQPH1QXZ, the nested ZXQPH2QXZ, and the generation declaration in the if/expected output.",
     "ZXQPH0QXZ : module外でinner/forwarding outerの両定義が消える観測。": "ZXQPH0QXZ: Observation that both definitions of inner/forwarding outer disappear outside the module.",
     "ZXQPH0QXZ : module外の条件付きincludeで、fast/slowの内容を区別する。": "ZXQPH0QXZ: Conditional include outside the module to distinguish fast/slow content.",
-    "ZXQPH0QXZ : module関連の各handle取得先名gclk/dcb/rst、alias全 ZXQPH1QXZ / ZXQPH2QXZ 組と ZXQPH3QXZ を照合し、array index実値とnonarrayの直接 ZXQPH4QXZ 比較を確認する。": "ZXQPH0QXZ: Compares all ZXQPH1QXZ / ZXQPH2QXZ sets of module-related handles gclk/dcb/rst and aliases with ZXQPH3QXZ, and confirms the direct ZXQPH4QXZ comparison of the array index real value with the non-array.",
+    "ZXQPH0QXZ : module関連の各handle取得先名gclk/dcb/rst、alias全 ZXQPH1QXZ / ZXQPH2QXZ 組を照合し、array index実値とnonarrayの直接 ZXQPH3QXZ 比較を確認する。": "ZXQPH0QXZ : Checks the names gclk, dcb and rst that the handles of the module give and every ZXQPH1QXZ / ZXQPH2QXZ pair of the alias statements, and compares the array index by value and the index of a module outside an array directly with ZXQPH3QXZ .",
     "ZXQPH0QXZ : multi- ZXQPH1QXZ 条件 ZXQPH2QXZ の ZXQPH3QXZ だけを使う例と、scalar条件 ZXQPH4QXZ /x/zはtrue・ ZXQPH5QXZ はfalseとなる例を ZXQPH6QXZ で全条件分担し、 ZXQPH7QXZ と ZXQPH8QXZ を識別する。": "ZXQPH0QXZ: examples using only ZXQPH3QXZ of multi-ZXQPH1QXZ conditions ZXQPH2QXZ and the scalar condition ZXQPH4QXZ /x/z is true and ZXQPH5QXZ is false, all conditions shared by ZXQPH6QXZ, and ZXQPH7QXZ and ZXQPH8QXZ are identified.",
     "ZXQPH0QXZ : named ZXQPH1QXZ だけ、 ZXQPH2QXZ / ZXQPH3QXZ 、 ZXQPH4QXZ /P/Tの異なるsubsetをoverrideし、各instance内のparameter値を% mラベルで直接表示・比較する。": "ZXQPH0QXZ: named ZXQPH1QXZ only, overrides the different subsets of ZXQPH2QXZ / ZXQPH3QXZ and ZXQPH4QXZ /P/T, and displays and compares parameter values in each instance directly with the %m label.",
     "ZXQPH0QXZ : named begin nbに ZXQPH1QXZ ( ZXQPH2QXZ )を適用し、宣言したnamed event array neaだけが返る（スカラーのneは含まない）ことを照合する。": "ZXQPH0QXZ: apply ZXQPH1QXZ (ZXQPH2QXZ ) to named begin nb, and check that only the declared named event array nea is returned (excluding scalar ne).",
@@ -25658,6 +25658,8 @@
     "返された文字列とタスクが表示するトレースのそれぞれについて現在のフレームを検査する。": "Check the current frame in both the returned string and the trace displayed by the task.",
     "表示の書式は固定しない。": "Trace formatting may vary.",
     "ZXQPH0QXZ : 同じ構成をソース入力とコンパイル済みセルから構築し、再利用するセルの二つのインスタンスで指定した子セルが選ばれるかを東西の出力で照合する。": "ZXQPH0QXZ : Build the same configuration from source and from precompiled cells, then compare the east and west outputs to check which child was selected for each instance of the reused cell.",
-    "コンパイル済みのオブジェクトを用いる経路はソース入力だけでは確認できない。": "The precompiled object path requires a separate check."
+    "コンパイル済みのオブジェクトを用いる経路はソース入力だけでは確認できない。": "The precompiled object path requires a separate check.",
+    "ZXQPH0QXZ : ZXQPH1QXZ の値が異なる ZXQPH2QXZ つのmoduleで ZXQPH3QXZ を読み、leafの ZXQPH4QXZ とtopの ZXQPH5QXZ を区別する。": "ZXQPH0QXZ : Reads ZXQPH3QXZ in ZXQPH2QXZ modules with different values of ZXQPH1QXZ and tells ZXQPH4QXZ of the leaf from ZXQPH5QXZ of the top.",
+    "この指令は参考の附属書 ZXQPH0QXZ にあるため、不一致だけでは不適合と判断しない。": "The directive belongs to the informative Annex ZXQPH0QXZ , so a difference alone does not show a violation."
   }
 }

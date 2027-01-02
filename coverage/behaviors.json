@@ -309629,9 +309629,9 @@
       "checks": [
         {
           "test": "tests/ch25/test_illegal_virtual_interface_component_in_always_event_control.sv",
-          "reviewed_on": "2026-11-26",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "455d54fb34fcfd9f8228c5607bfc29e946499ddc1a145af0a574a0136c3b08c9",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "ebe4cb85ea0b05d638e0a26cb24e007a781d4a6b91bc17e283e0294c67c58160",
           "observation": "仮想インターフェイスの信号を always の明示感度リストに置き、その行での拒否を調べる。",
           "evidence": [
             {
@@ -309646,9 +309646,9 @@
         },
         {
           "test": "tests/ch25/test_illegal_virtual_interface_component_in_always_ff.sv",
-          "reviewed_on": "2026-11-26",
-          "reviewer": "Codex (AI)",
-          "inputs_sha256": "424ef18184d722dad6ecc9d14a05a0f43a16f01d94b84fe6748b3d86ab77d39d",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "9db675bed61c593c08a53195e2d06086a88c014fbc6bb8b8e43e2d0ea3b67dd0",
           "observation": "仮想インターフェイスの信号を always_ff の明示感度リストに置き、その行での拒否を調べる。",
           "evidence": [
             {
@@ -404499,10 +404499,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_module_relations.sv",
-          "observation": "module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組とdecaytime50を照合し、array index実値とnonarrayの直接NULL比較を確認する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "6c2ab0483ffc5171ad426c5de07f01b7fd7e38a05c71185e5b1f09fe9a2515a0",
+          "observation": "module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組を照合し、array index実値とnonarrayの直接NULL比較を確認する。",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "bcbe1d503771374a278975796b857b6ce9cf81498be63ed1c59b4ae54675ad71",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_module_relations.sv",
@@ -404551,10 +404551,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_module_relations.sv",
-          "observation": "module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組とdecaytime50を照合し、array index実値とnonarrayの直接NULL比較を確認する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "6c2ab0483ffc5171ad426c5de07f01b7fd7e38a05c71185e5b1f09fe9a2515a0",
+          "observation": "module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組を照合し、array index実値とnonarrayの直接NULL比較を確認する。",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "bcbe1d503771374a278975796b857b6ce9cf81498be63ed1c59b4ae54675ad71",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_module_relations.sv",
@@ -404603,10 +404603,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_module_relations.sv",
-          "observation": "module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組とdecaytime50を照合し、array index実値とnonarrayの直接NULL比較を確認する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "6c2ab0483ffc5171ad426c5de07f01b7fd7e38a05c71185e5b1f09fe9a2515a0",
+          "observation": "module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組を照合し、array index実値とnonarrayの直接NULL比較を確認する。",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "bcbe1d503771374a278975796b857b6ce9cf81498be63ed1c59b4ae54675ad71",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_module_relations.sv",
@@ -404655,10 +404655,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_module_relations.sv",
-          "observation": "module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組とdecaytime50を照合し、array index実値とnonarrayの直接NULL比較を確認する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "6c2ab0483ffc5171ad426c5de07f01b7fd7e38a05c71185e5b1f09fe9a2515a0",
+          "observation": "module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組を照合し、array index実値とnonarrayの直接NULL比較を確認する。",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "bcbe1d503771374a278975796b857b6ce9cf81498be63ed1c59b4ae54675ad71",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_module_relations.sv",
@@ -406387,10 +406387,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_module_relations.sv",
-          "observation": "module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組とdecaytime50を照合し、array index実値とnonarrayの直接NULL比較を確認する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "6c2ab0483ffc5171ad426c5de07f01b7fd7e38a05c71185e5b1f09fe9a2515a0",
+          "observation": "module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組を照合し、array index実値とnonarrayの直接NULL比較を確認する。",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "bcbe1d503771374a278975796b857b6ce9cf81498be63ed1c59b4ae54675ad71",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_module_relations.sv",
@@ -406658,23 +406658,27 @@
       "modality": "definition",
       "checks": [
         {
-          "test": "tests/ch37/test_vpi_module_relations.sv",
-          "observation": "module関連の各handle取得先名gclk/dcb/rst、alias全LHS/RHS組とdecaytime50を照合し、array index実値とnonarrayの直接NULL比較を確認する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "6c2ab0483ffc5171ad426c5de07f01b7fd7e38a05c71185e5b1f09fe9a2515a0",
+          "test": "tests/ch37/test_vpi_module_default_decay_time.sv",
+          "observation": "`default_decay_timeの値が異なる2つのmoduleでvpiDefDecayTimeを読み、leafの120とtopの50を区別する。この指令は参考の附属書E.2にあるため、不一致だけでは不適合と判断しない。",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "e43e4fec25dfefe435019517b494da254feba46c41c14ca38813c15e1b1a1adb",
           "evidence": [
             {
-              "file": "tests/ch37/test_vpi_module_relations.sv",
-              "contains": "alias n1 = n2 = n3;"
+              "file": "tests/ch37/test_vpi_module_default_decay_time.sv",
+              "contains": "`default_decay_time 120"
             },
             {
-              "file": "tests/ch37/test_vpi_module_relations.expected",
-              "contains": "default decay time 50"
+              "file": "tests/ch37/test_vpi_module_default_decay_time.expected",
+              "contains": "leaf: default decay time 120"
             },
             {
-              "file": "tests/ch37/test_vpi_module_relations.c",
-              "contains": "vpi_get(vpiDefDecayTime, top)"
+              "file": "tests/ch37/test_vpi_module_default_decay_time.expected",
+              "contains": "top: default decay time 50"
+            },
+            {
+              "file": "tests/ch37/test_vpi_module_default_decay_time.c",
+              "contains": "vpi_get(vpiDefDecayTime, module)"
             }
           ]
         }
@@ -406712,9 +406716,9 @@
         {
           "test": "tests/ch37/test_vpi_module_relations.sv",
           "observation": "array moduleのindex1と単独moduleのNULL handleを対に確認する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "6c2ab0483ffc5171ad426c5de07f01b7fd7e38a05c71185e5b1f09fe9a2515a0",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "bcbe1d503771374a278975796b857b6ce9cf81498be63ed1c59b4ae54675ad71",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_module_relations.sv",
@@ -420217,10 +420221,10 @@
       "checks": [
         {
           "test": "tests/ch37/test_vpi_ref_obj_actual_port_insts.sv",
-          "observation": "The ref obj of interface port b iterates two vpiPortInst handles, the port i of c1 and c2, each with its instance as parent. 区別: Missing the ports or returning other ports changes 'ports inst of b: 2' or the 'c1 i' and 'c2 i' lines.",
-          "reviewed_on": "2026-10-31",
-          "reviewer": "DeepSeek V4.1 Flash (AI); not an independent human review",
-          "inputs_sha256": "c440b925e87f9e9dcf8af111b11f42c1bb97031f25dc115fec603426fe001292",
+          "observation": "The ref obj of interface port b iterates two vpiPortInst handles, the port i of c1 and c2, each with its instance from vpiInstance. 区別: Missing the ports or returning other ports changes 'ports inst of b: 2' or the 'c1 i' and 'c2 i' lines.",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "a42800a9cbc67360d360bea61fd7c40e3b6ecc2a9d6cf04051cfc64d4a474c13",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_ref_obj_actual_port_insts.sv",
@@ -462291,9 +462295,9 @@
         {
           "test": "tests/ch37/test_vpi_instance_assertion_members.sv",
           "observation": "cover sequence c_siのvpiProperty(property specならそのvpiPropertyExpr)で得たsequence instance s_abに、アサーション群のプロパティと関係を適用し、vpiFileがテストのファイル名、vpiStartLineがc_siと同じ行、vpiInstanceがトップモジュールであることと、そのインスタンスにvpi_register_assertion_cbで置いたコールバックが時刻5〜35に開始4・成功(マッチ)2・失敗1だけ来ることを比較する。 区別: sequence instanceをアサーション群として扱わない実装では、位置や所属の取得が(none)/NULL/0になり、コールバックが置けない・来ない実装では『sequence instance s_ab callbacks: start 4, success 2, failure 1』が0や別の数に変わる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "49c746fdc464ef3f975888af4a48e5a4a7453422e40f7e3bfe16e4b5c15fb6ee",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "e05fcb9ec05230fe58d5a41fd5ab1d52d466f8eaca4c759037e2c0c5c53abb4d",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_instance_assertion_members.sv",
@@ -462344,9 +462348,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "assertion iteratorのhandleをCでvpiAssert/vpiAssume/vpiCover/vpiRestrictに分類し、名前・actual clocking event・kind固有action/cover-sequence情報を実照会する。property/sequence instanceをassertionそのものと混同して認定しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -462393,9 +462397,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "assertion iteratorのhandleをCでvpiAssert/vpiAssume/vpiCover/vpiRestrictに分類し、名前・actual clocking event・kind固有action/cover-sequence情報を実照会する。property/sequence instanceをassertionそのものと混同して認定しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -462442,9 +462446,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "assertion iteratorのhandleをCでvpiAssert/vpiAssume/vpiCover/vpiRestrictに分類し、名前・actual clocking event・kind固有action/cover-sequence情報を実照会する。property/sequence instanceをassertionそのものと混同して認定しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -462491,9 +462495,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "assertion iteratorのhandleをCでvpiAssert/vpiAssume/vpiCover/vpiRestrictに分類し、名前・actual clocking event・kind固有action/cover-sequence情報を実照会する。property/sequence instanceをassertionそのものと混同して認定しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -462540,9 +462544,9 @@
         {
           "test": "tests/ch37/test_vpi_instance_assertion_members.sv",
           "observation": "assert a_piのproperty specのvpiPropertyExprで得たproperty instance p_aに、アサーション群のvpiFile・vpiStartLine(a_piと同じ行)・vpiInstance(トップモジュール)を適用し、さらにアサーションコールバックを置いて、クロック5・15・25・35でaが1・0・1・1のとき開始4・成功3・失敗1が来ることを比較する。 区別: property instanceをアサーション群として扱わない実装では位置・所属が(none)/NULL/0になり、コールバックが置けない・来ない実装では『property instance p_a callbacks: start 4, success 3, failure 1』が変わる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "49c746fdc464ef3f975888af4a48e5a4a7453422e40f7e3bfe16e4b5c15fb6ee",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "e05fcb9ec05230fe58d5a41fd5ab1d52d466f8eaca4c759037e2c0c5c53abb4d",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_instance_assertion_members.sv",
@@ -462789,9 +462793,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "PDF37.49/50関係図を視認し、getterの実name/edge/operandを検査。explicitnegedge clk・defaultposedge clk・proceduralinferredposedge clk2、coverproperty0/coversequence1、親instance同一性、source45..45、propertySpec型とdisable変数rstを確認する。nonnullのみのpass/else handleには加算しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -463050,9 +463054,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "PDF37.49/50関係図を視認し、getterの実name/edge/operandを検査。explicitnegedge clk・defaultposedge clk・proceduralinferredposedge clk2、coverproperty0/coversequence1、親instance同一性、source45..45、propertySpec型とdisable変数rstを確認する。nonnullのみのpass/else handleには加算しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -463217,9 +463221,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "PDF37.49/50関係図を視認し、getterの実name/edge/operandを検査。explicitnegedge clk・defaultposedge clk・proceduralinferredposedge clk2、coverproperty0/coversequence1、親instance同一性、source45..45、propertySpec型とdisable変数rstを確認する。nonnullのみのpass/else handleには加算しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -463257,9 +463261,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "assertion iteratorのhandleをCでvpiAssert/vpiAssume/vpiCover/vpiRestrictに分類し、名前・actual clocking event・kind固有action/cover-sequence情報を実照会する。property/sequence instanceをassertionそのものと混同して認定しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -463303,9 +463307,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "assertion iteratorのhandleをCでvpiAssert/vpiAssume/vpiCover/vpiRestrictに分類し、名前・actual clocking event・kind固有action/cover-sequence情報を実照会する。property/sequence instanceをassertionそのものと混同して認定しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -463349,9 +463353,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "assertion iteratorのhandleをCでvpiAssert/vpiAssume/vpiCover/vpiRestrictに分類し、名前・actual clocking event・kind固有action/cover-sequence情報を実照会する。property/sequence instanceをassertionそのものと混同して認定しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -463395,9 +463399,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "assertion iteratorのhandleをCでvpiAssert/vpiAssume/vpiCover/vpiRestrictに分類し、名前・actual clocking event・kind固有action/cover-sequence情報を実照会する。property/sequence instanceをassertionそのものと混同して認定しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -463441,9 +463445,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "PDF37.49/50関係図を視認し、getterの実name/edge/operandを検査。explicitnegedge clk・defaultposedge clk・proceduralinferredposedge clk2、coverproperty0/coversequence1、親instance同一性、source45..45、propertySpec型とdisable変数rstを確認する。nonnullのみのpass/else handleには加算しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -463633,9 +463637,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "PDF37.49/50関係図を視認し、getterの実name/edge/operandを検査。explicitnegedge clk・defaultposedge clk・proceduralinferredposedge clk2、coverproperty0/coversequence1、親instance同一性、source45..45、propertySpec型とdisable変数rstを確認する。nonnullのみのpass/else handleには加算しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -463679,9 +463683,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "PDF37.49/50関係図を視認し、getterの実name/edge/operandを検査。explicitnegedge clk・defaultposedge clk・proceduralinferredposedge clk2、coverproperty0/coversequence1、親instance同一性、source45..45、propertySpec型とdisable変数rstを確認する。nonnullのみのpass/else handleには加算しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -463725,9 +463729,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "PDF37.49/50関係図を視認し、getterの実name/edge/operandを検査。explicitnegedge clk・defaultposedge clk・proceduralinferredposedge clk2、coverproperty0/coversequence1、親instance同一性、source45..45、propertySpec型とdisable変数rstを確認する。nonnullのみのpass/else handleには加算しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -463771,9 +463775,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "PDF37.49/50関係図を視認し、getterの実name/edge/operandを検査。explicitnegedge clk・defaultposedge clk・proceduralinferredposedge clk2、coverproperty0/coversequence1、親instance同一性、source45..45、propertySpec型とdisable変数rstを確認する。nonnullのみのpass/else handleには加算しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -463817,9 +463821,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "PDF37.49/50関係図を視認し、getterの実name/edge/operandを検査。explicitnegedge clk・defaultposedge clk・proceduralinferredposedge clk2、coverproperty0/coversequence1、親instance同一性、source45..45、propertySpec型とdisable変数rstを確認する。nonnullのみのpass/else handleには加算しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -463863,9 +463867,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "PDF37.49/50関係図を視認し、getterの実name/edge/operandを検査。explicitnegedge clk・defaultposedge clk・proceduralinferredposedge clk2、coverproperty0/coversequence1、親instance同一性、source45..45、propertySpec型とdisable変数rstを確認する。nonnullのみのpass/else handleには加算しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",
@@ -467202,9 +467206,9 @@
         {
           "test": "tests/ch37/test_vpi_instance_assertion_members.sv",
           "observation": "シーケンスs_use『s_ab ##1 a』のvpiExprである##演算の第1オペランドがvpiTypeがvpiSequenceInstのオブジェクトで、そのvpiSequenceDeclがs_abであることを比較する。 区別: sequence instanceをシーケンス式として(オペランドの位置で)扱わず、本体の式に展開したり別種で返す実装では『first operand of ## is a sequence instance 1, of s_ab』の1や名前が変わる。",
-          "reviewed_on": "2026-10-24",
-          "reviewer": "Claude Opus 5.5 (AI); not an independent human review",
-          "inputs_sha256": "49c746fdc464ef3f975888af4a48e5a4a7453422e40f7e3bfe16e4b5c15fb6ee",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "e05fcb9ec05230fe58d5a41fd5ab1d52d466f8eaca4c759037e2c0c5c53abb4d",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_instance_assertion_members.sv",
@@ -478351,9 +478355,9 @@
         {
           "test": "tests/ch37/test_vpi_module_relations.sv",
           "observation": "連鎖aliasを2objectへ展開し、それぞれの実LHS名n1/n2と共通RHS名n3を照合する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "6c2ab0483ffc5171ad426c5de07f01b7fd7e38a05c71185e5b1f09fe9a2515a0",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "bcbe1d503771374a278975796b857b6ce9cf81498be63ed1c59b4ae54675ad71",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_module_relations.sv",
@@ -478431,9 +478435,9 @@
         {
           "test": "tests/ch37/test_vpi_module_relations.sv",
           "observation": "連鎖aliasを2objectへ展開し、それぞれの実LHS名n1/n2と共通RHS名n3を照合する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "6c2ab0483ffc5171ad426c5de07f01b7fd7e38a05c71185e5b1f09fe9a2515a0",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "bcbe1d503771374a278975796b857b6ce9cf81498be63ed1c59b4ae54675ad71",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_module_relations.sv",
@@ -478471,9 +478475,9 @@
         {
           "test": "tests/ch37/test_vpi_module_relations.sv",
           "observation": "連鎖aliasを2objectへ展開し、それぞれの実LHS名n1/n2と共通RHS名n3を照合する。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "6c2ab0483ffc5171ad426c5de07f01b7fd7e38a05c71185e5b1f09fe9a2515a0",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "bcbe1d503771374a278975796b857b6ce9cf81498be63ed1c59b4ae54675ad71",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_module_relations.sv",
@@ -506578,9 +506582,9 @@
         {
           "test": "tests/ch37/test_vpi_assertion_objects.sv",
           "observation": "PDF37.49/50関係図を視認し、getterの実name/edge/operandを検査。explicitnegedge clk・defaultposedge clk・proceduralinferredposedge clk2、coverproperty0/coversequence1、親instance同一性、source45..45、propertySpec型とdisable変数rstを確認する。nonnullのみのpass/else handleには加算しない。",
-          "reviewed_on": "2026-10-23",
-          "reviewer": "Codex (AI); not an independent human review",
-          "inputs_sha256": "f1a140e070c384a521c0d4c82154cf92e7877e65d6b3365d3e7fc1e6fa19eae8",
+          "reviewed_on": "2027-01-02",
+          "reviewer": "Claude Opus 5.6 (AI); not an independent human review",
+          "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c",
           "evidence": [
             {
               "file": "tests/ch37/test_vpi_assertion_objects.sv",

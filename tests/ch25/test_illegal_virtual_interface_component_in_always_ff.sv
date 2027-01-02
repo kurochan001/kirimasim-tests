@@ -15,9 +15,9 @@
 // available through an initialized virtual interface only in procedural
 // statements; they cannot be used in sensitivity lists. The event control at
 // the head of the always_ff procedure is its sensitivity list (9.2.2.4,
-// 9.4.2), so it cannot name v.clk. The same event control inside the fork of
-// the initial procedure is a procedural statement, which is legal. The
-// variable n is written by the always_ff procedure alone.
+// 9.4.2), so it cannot name v.clk, although v is set before any procedure
+// starts (6.21). The same event control in the initial procedure is a legal
+// statement. The variable n is written by the always_ff procedure alone.
 // Icarus Verilog 13.0 does not support virtual interfaces and reports
 // syntax errors on their declarations, which do not count. The 5.054
 // release of Verilator accepts the design.
@@ -28,13 +28,12 @@ endinterface
 
 module test_illegal_virtual_interface_component_in_always_ff;
   vff_if bus ();
-  virtual vff_if v;
+  virtual vff_if v = bus;
   int n;
 
   always_ff @(posedge v.clk) n <= n + 1;  // illegal: component in a sensitivity list
 
   initial begin
-    v = bus;
     fork
       @(posedge v.clk) $display("initial saw the edge");
       #1 bus.clk = 1'b1;

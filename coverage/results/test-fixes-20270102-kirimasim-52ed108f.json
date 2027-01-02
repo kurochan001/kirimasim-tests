@@ -1,0 +1,45 @@
+{
+ "simulator": "kirimasim",
+ "name": "kirimasim",
+ "version": "kirimasim 0.7.6 (commit 52ed108f77e2), built with AppleClang 21.0.0.21000101",
+ "tests": {
+  "ch25/test_illegal_virtual_interface_component_in_always_event_control": {
+   "status": "fail",
+   "reason": "the design was accepted, but it is illegal",
+   "inputs_sha256": "ebe4cb85ea0b05d638e0a26cb24e007a781d4a6b91bc17e283e0294c67c58160"
+  },
+  "ch25/test_illegal_virtual_interface_component_in_always_ff": {
+   "status": "fail",
+   "reason": "the design was accepted, but it is illegal",
+   "inputs_sha256": "9db675bed61c593c08a53195e2d06086a88c014fbc6bb8b8e43e2d0ea3b67dd0"
+  },
+  "ch37/test_vpi_assertion_objects": {
+   "status": "pass",
+   "inputs_sha256": "7f0d4a0af853ca43d7d376baca36868b262a7f621761017576178bad6156679c"
+  },
+  "ch37/test_vpi_instance_assertion_members": {
+   "status": "pass",
+   "inputs_sha256": "e05fcb9ec05230fe58d5a41fd5ab1d52d466f8eaca4c759037e2c0c5c53abb4d"
+  },
+  "ch37/test_vpi_module_default_decay_time": {
+   "status": "fail",
+   "reason": "output differs: line 1 is 'leaf: default decay time 0', expected 'leaf: default decay time 120'",
+   "inputs_sha256": "e43e4fec25dfefe435019517b494da254feba46c41c14ca38813c15e1b1a1adb"
+  },
+  "ch37/test_vpi_module_relations": {
+   "status": "pass",
+   "inputs_sha256": "bcbe1d503771374a278975796b857b6ce9cf81498be63ed1c59b4ae54675ad71"
+  },
+  "ch37/test_vpi_ref_obj_actual_port_insts": {
+   "status": "pass",
+   "inputs_sha256": "a42800a9cbc67360d360bea61fd7c40e3b6ecc2a9d6cf04051cfc64d4a474c13"
+  }
+ },
+ "generated_at": "2027-01-02T00:29:37.206464+00:00",
+ "runner_sha256": "d94f90fbcfafdc1d1e9593c6230dcee2019db9e9d54463e5cbbb8946b19e5a7a",
+ "runner_changed": false,
+ "configuration": {
+  "negative_timing_qualified": false,
+  "allow_system": false
+ }
+}
